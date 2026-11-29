@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-28T08:25:51Z",
+ "generated_utc": "2026-11-29T07:56:43Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -14,22 +14,13 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "GRAMUSDT",
-     "symbol": "GRAM",
-     "score": -0.031872,
-     "px": 1.217,
-     "atr_pct": 5.04,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "RENDERUSDT",
-     "symbol": "RENDER",
-     "score": -0.041865,
-     "px": 1.591,
-     "atr_pct": 6.62,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.020116,
+     "px": 0.0499,
+     "atr_pct": 4.08,
+     "stop_pct": 10.2,
+     "tp_pct": 30.6
     },
     {
      "ticker": "CRVUSDT",
@@ -37,6 +28,15 @@
      "score": -0.044135,
      "px": 0.2793,
      "atr_pct": 8.74,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "ICPUSDT",
+     "symbol": "ICP",
+     "score": -0.045206,
+     "px": 2.534,
+     "atr_pct": 5.77,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -93,20 +93,20 @@
      "tp_pct": 36.0
     },
     {
+     "ticker": "TRUMPUSDT",
+     "symbol": "TRUMP",
+     "score": -0.445625,
+     "px": 0.887,
+     "atr_pct": 8.72,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "ENAUSDT",
      "symbol": "ENA",
      "score": -0.440331,
      "px": 0.1013,
      "atr_pct": 11.33,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "PUMPUSDT",
-     "symbol": "PUMP",
-     "score": -0.398058,
-     "px": 0.0026,
-     "atr_pct": 11.72,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -163,20 +163,20 @@
      "tp_pct": 9.93
     },
     {
-     "ticker": "GRAMUSDT",
-     "symbol": "GRAM",
-     "score": -0.135266,
-     "px": 1.074,
-     "atr_pct": 7.8,
+     "ticker": "AVAXUSDT",
+     "symbol": "AVAX",
+     "score": -0.188208,
+     "px": 7.311,
+     "atr_pct": 8.65,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
-     "ticker": "INJUSDT",
-     "symbol": "INJ",
-     "score": -0.157286,
-     "px": 6.992,
-     "atr_pct": 10.52,
+     "ticker": "AAVEUSDT",
+     "symbol": "AAVE",
+     "score": -0.192197,
+     "px": 109.74,
+     "atr_pct": 8.65,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -233,11 +233,11 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "XPLUSDT",
-     "symbol": "XPL",
-     "score": -0.450455,
-     "px": 0.0447,
-     "atr_pct": 11.84,
+     "ticker": "TRUMPUSDT",
+     "symbol": "TRUMP",
+     "score": -0.45081,
+     "px": 0.949,
+     "atr_pct": 12.36,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -294,15 +294,6 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "STRKUSDT",
-     "symbol": "STRK",
-     "score": -0.506404,
-     "px": 0.0428,
-     "atr_pct": 10.96,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "WLDUSDT",
      "symbol": "WLD",
      "score": -0.332993,
@@ -317,6 +308,15 @@
      "score": -0.244517,
      "px": 0.1619,
      "atr_pct": 7.36,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "NEARUSDT",
+     "symbol": "NEAR",
+     "score": -0.185066,
+     "px": 4.289,
+     "atr_pct": 9.54,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -714,29 +714,29 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "STRKUSDT",
-     "symbol": "STRK",
-     "score": -0.126719,
-     "px": 0.0428,
-     "atr_pct": 10.96,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ARBUSDT",
-     "symbol": "ARB",
-     "score": -0.078286,
-     "px": 0.1638,
-     "atr_pct": 7.86,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "NEARUSDT",
      "symbol": "NEAR",
      "score": -0.074855,
      "px": 4.289,
      "atr_pct": 9.54,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PUMPUSDT",
+     "symbol": "PUMP",
+     "score": -0.069713,
+     "px": 0.0042,
+     "atr_pct": 10.13,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "ZECUSDT",
+     "symbol": "ZEC",
+     "score": -0.068064,
+     "px": 1234.56,
+     "atr_pct": 8.38,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -769,6 +769,189 @@
     "exec_n": 75,
     "exec_mean": -1.0324,
     "exec_t": -0.47
+   }
+  },
+  {
+   "rule": "crypto:SPIKE_DN:14d:short",
+   "status": "kandidat",
+   "universe": "crypto",
+   "family": "SPIKE_DN",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-11-28",
+   "valid_from_utc": "2026-11-29T00:00:00Z",
+   "valid_until_utc": "2026-11-30T06:00:00Z",
+   "hold_hours": 336,
+   "picks": [
+    {
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": 26.8173,
+     "px": 0.0169,
+     "atr_pct": 20.88,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "TRUMPUSDT",
+     "symbol": "TRUMP",
+     "score": 3.0721,
+     "px": 0.755,
+     "atr_pct": 10.4,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 3,
+    "mean": 12.0839,
+    "t": 0.97,
+    "abs_mean": 20.1263,
+    "stress_mean": 11.8139,
+    "median": 5.9775,
+    "mean_ex_best": null,
+    "sim_n": 3,
+    "sim_mean": -3.3082,
+    "pending": 1
+   },
+   "study": {
+    "n": 69,
+    "mean": 10.6532,
+    "median": 12.1051,
+    "mean_ex_best": 9.6931,
+    "t": 3.97,
+    "p": 7e-05,
+    "t_train": 1.44,
+    "t_test": 5.49,
+    "recent_mean": 23.0272,
+    "stress_mean": 10.3832,
+    "abs_mean": 9.6823,
+    "fdr": true,
+    "exec_n": 26,
+    "exec_mean": 2.9328,
+    "exec_t": 0.83
+   }
+  },
+  {
+   "rule": "crypto:SPIKE_DN:28d:short",
+   "status": "nagovestaj",
+   "universe": "crypto",
+   "family": "SPIKE_DN",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-11-28",
+   "valid_from_utc": "2026-11-29T00:00:00Z",
+   "valid_until_utc": "2026-11-30T06:00:00Z",
+   "hold_hours": 672,
+   "picks": [
+    {
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": 26.8173,
+     "px": 0.0169,
+     "atr_pct": 20.88,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "TRUMPUSDT",
+     "symbol": "TRUMP",
+     "score": 3.0721,
+     "px": 0.755,
+     "atr_pct": 10.4,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 1,
+    "mean": 11.5706,
+    "t": null,
+    "abs_mean": 25.3681,
+    "stress_mean": 11.3006,
+    "median": 11.5706,
+    "mean_ex_best": null,
+    "sim_n": 1,
+    "sim_mean": 25.3681,
+    "pending": 3
+   },
+   "study": {
+    "n": 37,
+    "mean": 17.6468,
+    "median": 16.8187,
+    "mean_ex_best": 16.2042,
+    "t": 3.38,
+    "p": 0.00072,
+    "t_train": 1.72,
+    "t_test": 4.21,
+    "recent_mean": 24.031,
+    "stress_mean": 17.3768,
+    "abs_mean": 10.5925,
+    "fdr": true,
+    "exec_n": 13,
+    "exec_mean": 0.2386,
+    "exec_t": 0.03
+   }
+  },
+  {
+   "rule": "crypto:SPIKE_DN:7d:short",
+   "status": "nagovestaj",
+   "universe": "crypto",
+   "family": "SPIKE_DN",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-11-28",
+   "valid_from_utc": "2026-11-29T00:00:00Z",
+   "valid_until_utc": "2026-11-30T06:00:00Z",
+   "hold_hours": 168,
+   "picks": [
+    {
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": 26.8173,
+     "px": 0.0169,
+     "atr_pct": 20.88,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "TRUMPUSDT",
+     "symbol": "TRUMP",
+     "score": 3.0721,
+     "px": 0.755,
+     "atr_pct": 10.4,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 3,
+    "mean": 7.3979,
+    "t": 0.71,
+    "abs_mean": 15.1483,
+    "stress_mean": 7.1279,
+    "median": -1.5976,
+    "mean_ex_best": null,
+    "sim_n": 3,
+    "sim_mean": -4.498,
+    "pending": 1
+   },
+   "study": {
+    "n": 129,
+    "mean": 4.9938,
+    "median": 6.3793,
+    "mean_ex_best": 4.4747,
+    "t": 2.47,
+    "p": 0.01351,
+    "t_train": 0.79,
+    "t_test": 2.7,
+    "recent_mean": 10.4416,
+    "stress_mean": 4.7238,
+    "abs_mean": 4.0344,
+    "fdr": true,
+    "exec_n": 47,
+    "exec_mean": -2.339,
+    "exec_t": -0.66
    }
   }
  ]
