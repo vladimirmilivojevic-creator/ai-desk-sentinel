@@ -1,7 +1,7 @@
 {
-  "_comment": "Pragovi su POCETNI i kalibrišu se u senci (README). Menja ih samo vlasnik repoa.",
-  "mode": "shadow",
-  "fire_enabled": false,
+  "_comment": "Pragovi su POCETNI i kalibrišu se u senci (README). Menja ih samo vlasnik repoa. Od 2026-11-30 (vlasnik: vise AI-ja) straza budi event desk na N3 (desk-shock); u novembru je bilo oko 6 N3 dogadjaja.",
+  "mode": "live",
+  "fire_enabled": true,
   "sigma_mult": 4.0,
   "stale_minutes": 20,
   "weights": {

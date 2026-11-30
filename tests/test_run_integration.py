@@ -99,7 +99,8 @@ class IntegrationTest(unittest.TestCase):
         self.assertIn(ev["tier"], ("N2", "N3"))
         self.assertEqual(data, canon(ev))  # deterministicki bajtovi
         self.assertEqual(len(sha12(data)), 12)
-        self.assertFalse(ev["brain_fired"])  # senka: fire_enabled=false
+        live = json.load(open(os.path.join(os.path.dirname(__file__), "..", "config", "sentinel.json"), encoding="utf-8"))["fire_enabled"]
+        self.assertEqual(ev["brain_fired"], bool(live and ev["tier"] == "N3"))  # mozak se budi samo na N3 i samo kad je fire_enabled (od 2026-11-30 ukljuceno)
         self.assertTrue(ev["instruments"])
         # status i puls postoje
         st = json.load(open(os.path.join(self.state, "status", "latest.json"), encoding="utf-8"))
