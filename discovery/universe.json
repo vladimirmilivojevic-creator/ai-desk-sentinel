@@ -1,419 +1,407 @@
 {
- "generated_utc": "2026-12-01T10:03:36Z",
+ "generated_utc": "2026-12-01T16:38:26Z",
  "universes": {
   "stocks": [
    {
     "sym": "xyz:TSLA",
     "yahoo": "TSLA",
-    "vol24": 59655908.0,
+    "vol24": 35921053.0,
     "bars": 1506
    },
    {
     "sym": "xyz:NVDA",
     "yahoo": "NVDA",
-    "vol24": 226121745.0,
+    "vol24": 302015749.0,
     "bars": 1506
    },
    {
     "sym": "xyz:HOOD",
     "yahoo": "HOOD",
-    "vol24": 6262010.0,
+    "vol24": 6381981.0,
     "bars": 1341
    },
    {
     "sym": "xyz:INTC",
     "yahoo": "INTC",
-    "vol24": 16946321.0,
+    "vol24": 20108171.0,
     "bars": 1506
    },
    {
     "sym": "xyz:PLTR",
     "yahoo": "PLTR",
-    "vol24": 2571922.0,
+    "vol24": 3530957.0,
     "bars": 1506
    },
    {
     "sym": "xyz:COIN",
     "yahoo": "COIN",
-    "vol24": 6641911.0,
+    "vol24": 6611690.0,
     "bars": 1415
    },
    {
     "sym": "xyz:META",
     "yahoo": "META",
-    "vol24": 18133737.0,
+    "vol24": 33524196.0,
     "bars": 1506
    },
    {
     "sym": "xyz:AAPL",
     "yahoo": "AAPL",
-    "vol24": 33347726.0,
+    "vol24": 28824309.0,
     "bars": 1506
    },
    {
     "sym": "xyz:MSFT",
     "yahoo": "MSFT",
-    "vol24": 14701250.0,
+    "vol24": 11653093.0,
     "bars": 1506
    },
    {
     "sym": "xyz:ORCL",
     "yahoo": "ORCL",
-    "vol24": 6233684.0,
+    "vol24": 7833892.0,
     "bars": 1506
    },
    {
     "sym": "xyz:GOOGL",
     "yahoo": "GOOGL",
-    "vol24": 139843330.0,
+    "vol24": 130103892.0,
     "bars": 1506
    },
    {
     "sym": "xyz:AMZN",
     "yahoo": "AMZN",
-    "vol24": 16268569.0,
+    "vol24": 70309537.0,
     "bars": 1506
    },
    {
     "sym": "xyz:AMD",
     "yahoo": "AMD",
-    "vol24": 18192454.0,
+    "vol24": 21480302.0,
     "bars": 1506
    },
    {
     "sym": "xyz:MU",
     "yahoo": "MU",
-    "vol24": 110634026.0,
+    "vol24": 120862167.0,
     "bars": 1506
-   },
-   {
-    "sym": "xyz:SNDK",
-    "yahoo": "SNDK",
-    "vol24": 131883427.0,
-    "bars": 451
    },
    {
     "sym": "xyz:MSTR",
     "yahoo": "MSTR",
-    "vol24": 34353713.0,
+    "vol24": 32055891.0,
     "bars": 1506
    },
    {
     "sym": "xyz:NFLX",
     "yahoo": "NFLX",
-    "vol24": 2127399.0,
+    "vol24": 1808187.0,
     "bars": 1506
    },
    {
     "sym": "xyz:COST",
     "yahoo": "COST",
-    "vol24": 1939947.0,
+    "vol24": 3080839.0,
     "bars": 1506
    },
    {
     "sym": "xyz:LLY",
     "yahoo": "LLY",
-    "vol24": 1288230.0,
+    "vol24": 910305.0,
     "bars": 1506
    },
    {
     "sym": "xyz:TSM",
     "yahoo": "TSM",
-    "vol24": 3418514.0,
+    "vol24": 4071956.0,
     "bars": 1506
    },
    {
     "sym": "xyz:RIVN",
     "yahoo": "RIVN",
-    "vol24": 271751.0,
+    "vol24": 269357.0,
     "bars": 1268
    },
    {
     "sym": "xyz:BABA",
     "yahoo": "BABA",
-    "vol24": 1685526.0,
+    "vol24": 1246956.0,
     "bars": 1506
    },
    {
     "sym": "xyz:USAR",
     "yahoo": "USAR",
-    "vol24": 7218271.0,
+    "vol24": 6903101.0,
     "bars": 848
    },
    {
     "sym": "xyz:CRWV",
     "yahoo": "CRWV",
-    "vol24": 12140390.0,
+    "vol24": 12500293.0,
     "bars": 421
    },
    {
     "sym": "xyz:URNM",
     "yahoo": "URNM",
-    "vol24": 346752.0,
+    "vol24": 457935.0,
     "bars": 1506
    },
    {
     "sym": "xyz:GME",
     "yahoo": "GME",
-    "vol24": 1803815.0,
+    "vol24": 1538227.0,
     "bars": 1506
    },
    {
     "sym": "xyz:EWY",
     "yahoo": "EWY",
-    "vol24": 22592791.0,
+    "vol24": 20935468.0,
     "bars": 1506
    },
    {
     "sym": "xyz:EWJ",
     "yahoo": "EWJ",
-    "vol24": 344930.0,
+    "vol24": 388973.0,
     "bars": 1506
    },
    {
     "sym": "xyz:HIMS",
     "yahoo": "HIMS",
-    "vol24": 925048.0,
+    "vol24": 756691.0,
     "bars": 1506
    },
    {
     "sym": "xyz:DKNG",
     "yahoo": "DKNG",
-    "vol24": 267063.0,
+    "vol24": 140935.0,
     "bars": 1506
    },
    {
     "sym": "xyz:LITE",
     "yahoo": "LITE",
-    "vol24": 3380795.0,
+    "vol24": 3468343.0,
     "bars": 1506
    },
    {
     "sym": "xyz:XLE",
     "yahoo": "XLE",
-    "vol24": 210214.0,
+    "vol24": 215107.0,
     "bars": 1506
    },
    {
     "sym": "xyz:BX",
     "yahoo": "BX",
-    "vol24": 178344.0,
+    "vol24": 141514.0,
     "bars": 1506
    },
    {
     "sym": "xyz:MRVL",
     "yahoo": "MRVL",
-    "vol24": 7445376.0,
+    "vol24": 8853920.0,
     "bars": 1506
    },
    {
     "sym": "xyz:RKLB",
     "yahoo": "RKLB",
-    "vol24": 10658185.0,
+    "vol24": 8195814.0,
     "bars": 1506
    },
    {
     "sym": "xyz:EWZ",
     "yahoo": "EWZ",
-    "vol24": 1401680.0,
+    "vol24": 738372.0,
     "bars": 1506
    },
    {
     "sym": "xyz:ZM",
     "yahoo": "ZM",
-    "vol24": 3734106.0,
+    "vol24": 331618.0,
     "bars": 1506
    },
    {
     "sym": "xyz:EBAY",
     "yahoo": "EBAY",
-    "vol24": 778975.0,
+    "vol24": 374144.0,
     "bars": 1506
    },
    {
     "sym": "xyz:ARM",
     "yahoo": "ARM",
-    "vol24": 16229621.0,
+    "vol24": 13343374.0,
     "bars": 806
    },
    {
     "sym": "xyz:EWT",
     "yahoo": "EWT",
-    "vol24": 332475.0,
+    "vol24": 304301.0,
     "bars": 1506
    },
    {
     "sym": "xyz:ASML",
     "yahoo": "ASML",
-    "vol24": 955258.0,
+    "vol24": 643375.0,
     "bars": 1506
    },
    {
     "sym": "xyz:BB",
     "yahoo": "BB",
-    "vol24": 1526676.0,
+    "vol24": 2041800.0,
     "bars": 1506
    },
    {
     "sym": "xyz:DELL",
     "yahoo": "DELL",
-    "vol24": 2833410.0,
+    "vol24": 2565062.0,
     "bars": 1506
    },
    {
     "sym": "xyz:IBM",
     "yahoo": "IBM",
-    "vol24": 1285375.0,
+    "vol24": 936485.0,
     "bars": 1506
    },
    {
     "sym": "xyz:AVGO",
     "yahoo": "AVGO",
-    "vol24": 7854340.0,
+    "vol24": 7863954.0,
     "bars": 1506
    },
    {
     "sym": "xyz:NOW",
     "yahoo": "NOW",
-    "vol24": 285097.0,
+    "vol24": 332493.0,
     "bars": 1506
    },
    {
     "sym": "xyz:NBIS",
     "yahoo": "NBIS",
-    "vol24": 47843138.0,
+    "vol24": 45824316.0,
     "bars": 529
    },
    {
     "sym": "xyz:WDC",
     "yahoo": "WDC",
-    "vol24": 2493135.0,
+    "vol24": 2250579.0,
     "bars": 1506
    },
    {
     "sym": "xyz:NOK",
     "yahoo": "NOK",
-    "vol24": 393383.0,
+    "vol24": 255041.0,
     "bars": 1506
    },
    {
     "sym": "xyz:SMH",
     "yahoo": "SMH",
-    "vol24": 1305652.0,
-    "bars": 1506
-   },
-   {
-    "sym": "xyz:BE",
-    "yahoo": "BE",
-    "vol24": 28788577.0,
+    "vol24": 1334389.0,
     "bars": 1506
    },
    {
     "sym": "xyz:QCOM",
     "yahoo": "QCOM",
-    "vol24": 1957611.0,
+    "vol24": 2557249.0,
     "bars": 1506
    },
    {
     "sym": "xyz:AMAT",
     "yahoo": "AMAT",
-    "vol24": 490824.0,
+    "vol24": 382684.0,
     "bars": 1506
    },
    {
     "sym": "xyz:KSTR",
     "yahoo": "KSTR",
-    "vol24": 79182.0,
+    "vol24": 104335.0,
     "bars": 1465
    },
    {
     "sym": "xyz:KORU",
     "yahoo": "KORU",
-    "vol24": 22840158.0,
+    "vol24": 26751160.0,
     "bars": 1506
    },
    {
     "sym": "xyz:SOXL",
     "yahoo": "SOXL",
-    "vol24": 292405265.0,
+    "vol24": 305645948.0,
     "bars": 1506
    },
    {
     "sym": "xyz:IREN",
     "yahoo": "IREN",
-    "vol24": 5439146.0,
+    "vol24": 6263651.0,
     "bars": 1263
    },
    {
     "sym": "xyz:NET",
     "yahoo": "NET",
-    "vol24": 1410447.0,
+    "vol24": 1610578.0,
     "bars": 1506
    },
    {
     "sym": "xyz:CRWD",
     "yahoo": "CRWD",
-    "vol24": 2665796.0,
+    "vol24": 2692547.0,
     "bars": 1506
    },
    {
     "sym": "xyz:RDDT",
     "yahoo": "RDDT",
-    "vol24": 186973.0,
+    "vol24": 202211.0,
     "bars": 676
    },
    {
     "sym": "xyz:AAOI",
     "yahoo": "AAOI",
-    "vol24": 2133029.0,
+    "vol24": 1592865.0,
     "bars": 1506
    },
    {
     "sym": "xyz:MRNA",
     "yahoo": "MRNA",
-    "vol24": 17483352.0,
+    "vol24": 13712127.0,
     "bars": 1506
    },
    {
     "sym": "xyz:TLT",
     "yahoo": "TLT",
-    "vol24": 1069615.0,
+    "vol24": 1919355.0,
     "bars": 1506
    },
    {
     "sym": "xyz:LRCX",
     "yahoo": "LRCX",
-    "vol24": 99979.0,
+    "vol24": 63138.0,
     "bars": 1506
    },
    {
     "sym": "xyz:GLW",
     "yahoo": "GLW",
-    "vol24": 65984.0,
+    "vol24": 64475.0,
     "bars": 1506
    },
    {
     "sym": "xyz:TTWO",
     "yahoo": "TTWO",
-    "vol24": 1152428.0,
+    "vol24": 1083018.0,
     "bars": 1506
    },
    {
     "sym": "xyz:MUU",
     "yahoo": "MUU",
-    "vol24": 1462577.0,
+    "vol24": 1852426.0,
     "bars": 536
    },
    {
     "sym": "xyz:PANW",
     "yahoo": "PANW",
-    "vol24": 516884.0,
+    "vol24": 461494.0,
     "bars": 1506
    },
    {
     "sym": "xyz:TQQQ",
     "yahoo": "TQQQ",
-    "vol24": 303204.0,
+    "vol24": 300392.0,
     "bars": 1506
    }
   ],
@@ -600,8 +588,8 @@
    },
    {
     "sym": "TRUMPUSDT",
-    "ex": "TRUMP",
-    "tradable": true,
+    "ex": null,
+    "tradable": false,
     "bars": 681
    },
    {
@@ -624,8 +612,8 @@
    },
    {
     "sym": "WLFIUSDT",
-    "ex": "WLFI",
-    "tradable": true,
+    "ex": null,
+    "tradable": false,
     "bars": 456
    },
    {
@@ -710,8 +698,8 @@
    },
    {
     "sym": "APTUSDT",
-    "ex": null,
-    "tradable": false,
+    "ex": "APT",
+    "tradable": true,
     "bars": 1504
    },
    {
@@ -752,8 +740,8 @@
    },
    {
     "sym": "BERAUSDT",
-    "ex": null,
-    "tradable": false,
+    "ex": "BERA",
+    "tradable": true,
     "bars": 663
    },
    {
@@ -1010,8 +998,8 @@
    },
    {
     "sym": "METUSDT",
-    "ex": "MET",
-    "tradable": true,
+    "ex": null,
+    "tradable": false,
     "bars": 383
    },
    {

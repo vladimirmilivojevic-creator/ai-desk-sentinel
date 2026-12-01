@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T10:03:36Z",
+ "generated_utc": "2026-12-01T16:38:26Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -84,29 +84,29 @@
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.677824,
-     "px": 0.0154,
-     "atr_pct": 23.7,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "TRUMPUSDT",
-     "symbol": "TRUMP",
-     "score": -0.378497,
-     "px": 0.711,
-     "atr_pct": 11.28,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "ARBUSDT",
      "symbol": "ARB",
      "score": -0.369926,
      "px": 0.1102,
      "atr_pct": 7.45,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PEPEUSDT",
+     "symbol": "kPEPE",
+     "score": -0.355019,
+     "px": 0.0,
+     "atr_pct": 8.62,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "ZECUSDT",
+     "symbol": "ZEC",
+     "score": -0.354279,
+     "px": 751.58,
+     "atr_pct": 12.53,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -224,29 +224,29 @@
    "hold_hours": 336,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.677824,
-     "px": 0.0154,
-     "atr_pct": 23.7,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "TRUMPUSDT",
-     "symbol": "TRUMP",
-     "score": -0.378497,
-     "px": 0.711,
-     "atr_pct": 11.28,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "ARBUSDT",
      "symbol": "ARB",
      "score": -0.369926,
      "px": 0.1102,
      "atr_pct": 7.45,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PEPEUSDT",
+     "symbol": "kPEPE",
+     "score": -0.355019,
+     "px": 0.0,
+     "atr_pct": 8.62,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "ZECUSDT",
+     "symbol": "ZEC",
+     "score": -0.354279,
+     "px": 751.58,
+     "atr_pct": 12.53,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -294,29 +294,29 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.677824,
-     "px": 0.0154,
-     "atr_pct": 23.7,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "TRUMPUSDT",
-     "symbol": "TRUMP",
-     "score": -0.378497,
-     "px": 0.711,
-     "atr_pct": 11.28,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "ARBUSDT",
      "symbol": "ARB",
      "score": -0.369926,
      "px": 0.1102,
      "atr_pct": 7.45,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PEPEUSDT",
+     "symbol": "kPEPE",
+     "score": -0.355019,
+     "px": 0.0,
+     "atr_pct": 8.62,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "ZECUSDT",
+     "symbol": "ZEC",
+     "score": -0.354279,
+     "px": 751.58,
+     "atr_pct": 12.53,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -434,15 +434,6 @@
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.073416,
-     "px": 0.0154,
-     "atr_pct": 23.7,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "ZROUSDT",
      "symbol": "ZRO",
      "score": -0.060937,
@@ -457,6 +448,15 @@
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PUMPUSDT",
+     "symbol": "PUMP",
+     "score": -0.05836,
+     "px": 0.0027,
+     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -574,15 +574,6 @@
    "hold_hours": 336,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.073416,
-     "px": 0.0154,
-     "atr_pct": 23.7,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "ZROUSDT",
      "symbol": "ZRO",
      "score": -0.060937,
@@ -597,6 +588,15 @@
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PUMPUSDT",
+     "symbol": "PUMP",
+     "score": -0.05836,
+     "px": 0.0027,
+     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -714,15 +714,6 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.073416,
-     "px": 0.0154,
-     "atr_pct": 23.7,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "ZROUSDT",
      "symbol": "ZRO",
      "score": -0.060937,
@@ -737,6 +728,15 @@
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PUMPUSDT",
+     "symbol": "PUMP",
+     "score": -0.05836,
+     "px": 0.0027,
+     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
