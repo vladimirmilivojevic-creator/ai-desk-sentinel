@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-30T08:59:04Z",
+ "updated_utc": "2026-12-01T10:03:36Z",
  "rules": {
   "stocks:SPIKE_UP:10d:long": {
    "universe": "stocks",
@@ -47,7 +47,7 @@
     "mean": null,
     "t": null,
     "stress_mean": null,
-    "pending": 1
+    "pending": 2
    }
   },
   "crypto:BRK20:1w:short": {

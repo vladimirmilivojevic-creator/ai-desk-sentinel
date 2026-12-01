@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T08:59:04Z",
+ "generated_utc": "2026-12-01T10:03:36Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -32,11 +32,11 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "LDOUSDT",
-     "symbol": "LDO",
-     "score": -0.042341,
-     "px": 0.2337,
-     "atr_pct": 7.21,
+     "ticker": "CRVUSDT",
+     "symbol": "CRV",
+     "score": -0.042601,
+     "px": 0.1701,
+     "atr_pct": 7.8,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -84,11 +84,11 @@
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "INITUSDT",
-     "symbol": "INIT",
-     "score": -0.666861,
-     "px": 0.0916,
-     "atr_pct": 23.59,
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.677824,
+     "px": 0.0154,
+     "atr_pct": 23.7,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -224,11 +224,11 @@
    "hold_hours": 336,
    "picks": [
     {
-     "ticker": "INITUSDT",
-     "symbol": "INIT",
-     "score": -0.666861,
-     "px": 0.0916,
-     "atr_pct": 23.59,
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.677824,
+     "px": 0.0154,
+     "atr_pct": 23.7,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -294,11 +294,11 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "INITUSDT",
-     "symbol": "INIT",
-     "score": -0.666861,
-     "px": 0.0916,
-     "atr_pct": 23.59,
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.677824,
+     "px": 0.0154,
+     "atr_pct": 23.7,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -434,11 +434,11 @@
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "INITUSDT",
-     "symbol": "INIT",
-     "score": -0.171809,
-     "px": 0.0916,
-     "atr_pct": 23.59,
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.073416,
+     "px": 0.0154,
+     "atr_pct": 23.7,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -574,11 +574,11 @@
    "hold_hours": 336,
    "picks": [
     {
-     "ticker": "INITUSDT",
-     "symbol": "INIT",
-     "score": -0.171809,
-     "px": 0.0916,
-     "atr_pct": 23.59,
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.073416,
+     "px": 0.0154,
+     "atr_pct": 23.7,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -714,11 +714,11 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "INITUSDT",
-     "symbol": "INIT",
-     "score": -0.171809,
-     "px": 0.0916,
-     "atr_pct": 23.59,
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.073416,
+     "px": 0.0154,
+     "atr_pct": 23.7,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -769,6 +769,53 @@
     "exec_n": 78,
     "exec_mean": -3.2198,
     "exec_t": -1.19
+   }
+  },
+  {
+   "rule": "stocks:SPIKE_UP:10d:long",
+   "status": "nagovestaj",
+   "universe": "stocks",
+   "family": "SPIKE_UP",
+   "kind": "event",
+   "side": "long",
+   "signal_date": "2026-11-30",
+   "valid_from_utc": "2026-12-01T14:30:00Z",
+   "valid_until_utc": "2026-12-02T20:30:00Z",
+   "hold_hours": 336,
+   "picks": [
+    {
+     "ticker": "MRNA",
+     "symbol": "xyz:MRNA",
+     "score": 4.0231,
+     "px": 243.8,
+     "atr_pct": 6.58,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 0,
+    "mean": null,
+    "t": null,
+    "stress_mean": null,
+    "pending": 2
+   },
+   "study": {
+    "n": 96,
+    "mean": 5.0715,
+    "median": 1.0794,
+    "mean_ex_best": 3.8745,
+    "t": 2.69,
+    "p": 0.00715,
+    "t_train": 2.24,
+    "t_test": 1.47,
+    "recent_mean": -1.3999,
+    "stress_mean": 4.8015,
+    "abs_mean": 7.0083,
+    "fdr": true,
+    "exec_n": null,
+    "exec_mean": null,
+    "exec_t": null
    }
   }
  ]
