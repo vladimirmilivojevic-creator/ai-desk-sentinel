@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T16:38:26Z",
+ "generated_utc": "2026-12-02T17:40:48Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -14,20 +14,11 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "ALGOUSDT",
-     "symbol": "ALGO",
-     "score": -0.035353,
-     "px": 0.0786,
-     "atr_pct": 6.33,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "DOTUSDT",
-     "symbol": "DOT",
-     "score": -0.038356,
-     "px": 0.632,
-     "atr_pct": 6.59,
+     "ticker": "BONKUSDT",
+     "symbol": "kBONK",
+     "score": -0.042385,
+     "px": 0.0,
+     "atr_pct": 7.63,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -37,6 +28,15 @@
      "score": -0.042601,
      "px": 0.1701,
      "atr_pct": 7.8,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "SKYUSDT",
+     "symbol": "SKY",
+     "score": -0.047393,
+     "px": 0.0469,
+     "atr_pct": 12.37,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -84,29 +84,29 @@
    "hold_hours": 168,
    "picks": [
     {
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.677824,
+     "px": 0.0154,
+     "atr_pct": 23.7,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "TRUMPUSDT",
+     "symbol": "TRUMP",
+     "score": -0.378497,
+     "px": 0.711,
+     "atr_pct": 11.28,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "ARBUSDT",
      "symbol": "ARB",
      "score": -0.369926,
      "px": 0.1102,
      "atr_pct": 7.45,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "PEPEUSDT",
-     "symbol": "kPEPE",
-     "score": -0.355019,
-     "px": 0.0,
-     "atr_pct": 8.62,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ZECUSDT",
-     "symbol": "ZEC",
-     "score": -0.354279,
-     "px": 751.58,
-     "atr_pct": 12.53,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -163,20 +163,20 @@
      "tp_pct": 13.2
     },
     {
-     "ticker": "BCHUSDT",
-     "symbol": "BCH",
-     "score": -0.11814,
-     "px": 210.5,
-     "atr_pct": 5.87,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "XPLUSDT",
      "symbol": "XPL",
      "score": -0.119052,
      "px": 0.0461,
      "atr_pct": 6.79,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "LINKUSDT",
+     "symbol": "LINK",
+     "score": -0.14133,
+     "px": 9.156,
+     "atr_pct": 5.81,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -224,29 +224,29 @@
    "hold_hours": 336,
    "picks": [
     {
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.677824,
+     "px": 0.0154,
+     "atr_pct": 23.7,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "TRUMPUSDT",
+     "symbol": "TRUMP",
+     "score": -0.378497,
+     "px": 0.711,
+     "atr_pct": 11.28,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "ARBUSDT",
      "symbol": "ARB",
      "score": -0.369926,
      "px": 0.1102,
      "atr_pct": 7.45,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "PEPEUSDT",
-     "symbol": "kPEPE",
-     "score": -0.355019,
-     "px": 0.0,
-     "atr_pct": 8.62,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ZECUSDT",
-     "symbol": "ZEC",
-     "score": -0.354279,
-     "px": 751.58,
-     "atr_pct": 12.53,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -294,29 +294,29 @@
    "hold_hours": 672,
    "picks": [
     {
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.677824,
+     "px": 0.0154,
+     "atr_pct": 23.7,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "TRUMPUSDT",
+     "symbol": "TRUMP",
+     "score": -0.378497,
+     "px": 0.711,
+     "atr_pct": 11.28,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "ARBUSDT",
      "symbol": "ARB",
      "score": -0.369926,
      "px": 0.1102,
      "atr_pct": 7.45,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "PEPEUSDT",
-     "symbol": "kPEPE",
-     "score": -0.355019,
-     "px": 0.0,
-     "atr_pct": 8.62,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ZECUSDT",
-     "symbol": "ZEC",
-     "score": -0.354279,
-     "px": 751.58,
-     "atr_pct": 12.53,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -434,6 +434,15 @@
    "hold_hours": 168,
    "picks": [
     {
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.073416,
+     "px": 0.0154,
+     "atr_pct": 23.7,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "ZROUSDT",
      "symbol": "ZRO",
      "score": -0.060937,
@@ -448,15 +457,6 @@
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "PUMPUSDT",
-     "symbol": "PUMP",
-     "score": -0.05836,
-     "px": 0.0027,
-     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -574,6 +574,15 @@
    "hold_hours": 336,
    "picks": [
     {
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.073416,
+     "px": 0.0154,
+     "atr_pct": 23.7,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "ZROUSDT",
      "symbol": "ZRO",
      "score": -0.060937,
@@ -588,15 +597,6 @@
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "PUMPUSDT",
-     "symbol": "PUMP",
-     "score": -0.05836,
-     "px": 0.0027,
-     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -714,6 +714,15 @@
    "hold_hours": 672,
    "picks": [
     {
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.073416,
+     "px": 0.0154,
+     "atr_pct": 23.7,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "ZROUSDT",
      "symbol": "ZRO",
      "score": -0.060937,
@@ -728,15 +737,6 @@
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "PUMPUSDT",
-     "symbol": "PUMP",
-     "score": -0.05836,
-     "px": 0.0027,
-     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -769,53 +769,6 @@
     "exec_n": 78,
     "exec_mean": -3.2198,
     "exec_t": -1.19
-   }
-  },
-  {
-   "rule": "stocks:SPIKE_UP:10d:long",
-   "status": "nagovestaj",
-   "universe": "stocks",
-   "family": "SPIKE_UP",
-   "kind": "event",
-   "side": "long",
-   "signal_date": "2026-11-30",
-   "valid_from_utc": "2026-12-01T14:30:00Z",
-   "valid_until_utc": "2026-12-02T20:30:00Z",
-   "hold_hours": 336,
-   "picks": [
-    {
-     "ticker": "MRNA",
-     "symbol": "xyz:MRNA",
-     "score": 4.0231,
-     "px": 243.8,
-     "atr_pct": 6.58,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 0,
-    "mean": null,
-    "t": null,
-    "stress_mean": null,
-    "pending": 2
-   },
-   "study": {
-    "n": 96,
-    "mean": 5.0715,
-    "median": 1.0794,
-    "mean_ex_best": 3.8745,
-    "t": 2.69,
-    "p": 0.00715,
-    "t_train": 2.24,
-    "t_test": 1.47,
-    "recent_mean": -1.3999,
-    "stress_mean": 4.8015,
-    "abs_mean": 7.0083,
-    "fdr": true,
-    "exec_n": null,
-    "exec_mean": null,
-    "exec_t": null
    }
   }
  ]
