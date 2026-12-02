@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T17:40:48Z",
+ "generated_utc": "2026-12-02T22:01:59Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -163,20 +163,20 @@
      "tp_pct": 13.2
     },
     {
+     "ticker": "BCHUSDT",
+     "symbol": "BCH",
+     "score": -0.11814,
+     "px": 210.5,
+     "atr_pct": 5.87,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "XPLUSDT",
      "symbol": "XPL",
      "score": -0.119052,
      "px": 0.0461,
      "atr_pct": 6.79,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "LINKUSDT",
-     "symbol": "LINK",
-     "score": -0.14133,
-     "px": 9.156,
-     "atr_pct": 5.81,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
