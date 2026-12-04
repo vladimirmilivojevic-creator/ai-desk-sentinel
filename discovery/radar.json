@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T02:52:49Z",
+ "generated_utc": "2026-12-04T01:28:23Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -14,29 +14,29 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "BONKUSDT",
-     "symbol": "kBONK",
-     "score": -0.042385,
+     "ticker": "SHIBUSDT",
+     "symbol": "kSHIB",
+     "score": -0.026555,
      "px": 0.0,
-     "atr_pct": 7.63,
+     "atr_pct": 5.44,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
-     "ticker": "CRVUSDT",
-     "symbol": "CRV",
-     "score": -0.042601,
-     "px": 0.1701,
-     "atr_pct": 7.8,
+     "ticker": "POLUSDT",
+     "symbol": "POL",
+     "score": -0.030124,
+     "px": 0.0756,
+     "atr_pct": 4.94,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
-     "ticker": "ICPUSDT",
-     "symbol": "ICP",
-     "score": -0.047001,
-     "px": 1.921,
-     "atr_pct": 9.04,
+     "ticker": "ALGOUSDT",
+     "symbol": "ALGO",
+     "score": -0.035353,
+     "px": 0.0786,
+     "atr_pct": 6.33,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -78,17 +78,26 @@
    "family": "SPIKE_DN",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-02",
-   "valid_from_utc": "2026-12-03T00:00:00Z",
-   "valid_until_utc": "2026-12-04T06:00:00Z",
+   "signal_date": "2026-12-03",
+   "valid_from_utc": "2026-12-04T00:00:00Z",
+   "valid_until_utc": "2026-12-05T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "APEUSDT",
-     "symbol": "APE",
-     "score": 9.1916,
-     "px": 0.0574,
-     "atr_pct": 9.71,
+     "ticker": "MEMEUSDT",
+     "symbol": "MEME",
+     "score": 5.5761,
+     "px": 0.0005,
+     "atr_pct": 19.62,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "EIGENUSDT",
+     "symbol": "EIGEN",
+     "score": 4.2793,
+     "px": 0.0911,
+     "atr_pct": 10.44,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -103,7 +112,7 @@
     "mean_ex_best": 15.5,
     "sim_n": 5,
     "sim_mean": 25.5851,
-    "pending": 2
+    "pending": 3
    },
    "study": {
     "n": 273,
@@ -130,17 +139,17 @@
    "family": "SPIKE_UP",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-02",
-   "valid_from_utc": "2026-12-03T00:00:00Z",
-   "valid_until_utc": "2026-12-04T06:00:00Z",
+   "signal_date": "2026-12-03",
+   "valid_from_utc": "2026-12-04T00:00:00Z",
+   "valid_until_utc": "2026-12-05T06:00:00Z",
    "hold_hours": 72,
    "picks": [
     {
-     "ticker": "MEMEUSDT",
-     "symbol": "MEME",
-     "score": 120.0275,
-     "px": 0.0006,
-     "atr_pct": 12.37,
+     "ticker": "ALGOUSDT",
+     "symbol": "ALGO",
+     "score": 27.5187,
+     "px": 0.094,
+     "atr_pct": 7.47,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -155,7 +164,7 @@
     "mean_ex_best": 5.3022,
     "sim_n": 8,
     "sim_mean": 1.4696,
-    "pending": 1
+    "pending": 2
    },
    "study": {
     "n": 322,
@@ -182,31 +191,31 @@
    "family": "SPIKE_UP",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-02",
-   "valid_from_utc": "2026-12-03T00:00:00Z",
-   "valid_until_utc": "2026-12-04T06:00:00Z",
+   "signal_date": "2026-12-03",
+   "valid_from_utc": "2026-12-04T00:00:00Z",
+   "valid_until_utc": "2026-12-05T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "MEMEUSDT",
-     "symbol": "MEME",
-     "score": 120.0275,
-     "px": 0.0006,
-     "atr_pct": 12.37,
+     "ticker": "ALGOUSDT",
+     "symbol": "ALGO",
+     "score": 27.5187,
+     "px": 0.094,
+     "atr_pct": 7.47,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 8,
-    "mean": 11.225,
-    "t": 1.35,
-    "abs_mean": 19.0607,
-    "stress_mean": 10.955,
+    "mean": 7.7076,
+    "t": 1.37,
+    "abs_mean": 15.788,
+    "stress_mean": 7.4376,
     "median": 2.9527,
     "mean_ex_best": 4.0526,
     "sim_n": 8,
-    "sim_mean": 5.4758,
+    "sim_mean": 3.9976,
     "pending": 2
    },
    "study": {
@@ -925,6 +934,162 @@
     "exec_n": 78,
     "exec_mean": -1.5604,
     "exec_t": -0.68
+   }
+  },
+  {
+   "rule": "crypto:SPIKE_DN:14d:short",
+   "status": "kandidat",
+   "universe": "crypto",
+   "family": "SPIKE_DN",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-12-03",
+   "valid_from_utc": "2026-12-04T00:00:00Z",
+   "valid_until_utc": "2026-12-05T06:00:00Z",
+   "hold_hours": 336,
+   "picks": [
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": 4.4992,
+     "px": 52853.16,
+     "atr_pct": 6.56,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 3,
+    "mean": 12.0839,
+    "t": 0.97,
+    "abs_mean": 20.1263,
+    "stress_mean": 11.8139,
+    "median": 5.9775,
+    "mean_ex_best": null,
+    "sim_n": 3,
+    "sim_mean": -3.3082,
+    "pending": 2
+   },
+   "study": {
+    "n": 69,
+    "mean": 10.3961,
+    "median": 12.1051,
+    "mean_ex_best": 9.4322,
+    "t": 3.86,
+    "p": 0.00011,
+    "t_train": 1.46,
+    "t_test": 5.09,
+    "recent_mean": 20.6229,
+    "stress_mean": 10.1261,
+    "abs_mean": 9.4027,
+    "fdr": true,
+    "exec_n": 25,
+    "exec_mean": 5.0681,
+    "exec_t": 1.14
+   }
+  },
+  {
+   "rule": "crypto:SPIKE_DN:28d:short",
+   "status": "nagovestaj",
+   "universe": "crypto",
+   "family": "SPIKE_DN",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-12-03",
+   "valid_from_utc": "2026-12-04T00:00:00Z",
+   "valid_until_utc": "2026-12-05T06:00:00Z",
+   "hold_hours": 672,
+   "picks": [
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": 4.4992,
+     "px": 52853.16,
+     "atr_pct": 6.56,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 1,
+    "mean": 11.5706,
+    "t": null,
+    "abs_mean": 25.3681,
+    "stress_mean": 11.3006,
+    "median": 11.5706,
+    "mean_ex_best": null,
+    "sim_n": 1,
+    "sim_mean": 25.3681,
+    "pending": 3
+   },
+   "study": {
+    "n": 36,
+    "mean": 17.8236,
+    "median": 19.6162,
+    "mean_ex_best": 16.3448,
+    "t": 3.33,
+    "p": 0.00087,
+    "t_train": 1.66,
+    "t_test": 4.21,
+    "recent_mean": 24.031,
+    "stress_mean": 17.5536,
+    "abs_mean": 10.3585,
+    "fdr": true,
+    "exec_n": 11,
+    "exec_mean": 4.4746,
+    "exec_t": 1.16
+   }
+  },
+  {
+   "rule": "crypto:SPIKE_DN:7d:short",
+   "status": "nagovestaj",
+   "universe": "crypto",
+   "family": "SPIKE_DN",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-12-03",
+   "valid_from_utc": "2026-12-04T00:00:00Z",
+   "valid_until_utc": "2026-12-05T06:00:00Z",
+   "hold_hours": 168,
+   "picks": [
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": 4.4992,
+     "px": 52853.16,
+     "atr_pct": 6.56,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 3,
+    "mean": 7.3979,
+    "t": 0.71,
+    "abs_mean": 15.1483,
+    "stress_mean": 7.1279,
+    "median": -1.5976,
+    "mean_ex_best": null,
+    "sim_n": 3,
+    "sim_mean": -4.498,
+    "pending": 2
+   },
+   "study": {
+    "n": 129,
+    "mean": 4.9557,
+    "median": 6.3593,
+    "mean_ex_best": 4.4363,
+    "t": 2.45,
+    "p": 0.01429,
+    "t_train": 0.78,
+    "t_test": 2.68,
+    "recent_mean": 10.0492,
+    "stress_mean": 4.6857,
+    "abs_mean": 3.9444,
+    "fdr": true,
+    "exec_n": 49,
+    "exec_mean": 0.5856,
+    "exec_t": 0.17
    }
   }
  ]
