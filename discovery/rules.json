@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T01:28:23Z",
+ "updated_utc": "2026-12-05T02:31:03Z",
  "rules": {
   "stocks:SPIKE_UP:10d:long": {
    "universe": "stocks",
@@ -669,7 +669,7 @@
     "mean_ex_best": null,
     "sim_n": 3,
     "sim_mean": -4.498,
-    "pending": 2
+    "pending": 3
    }
   },
   "crypto:SPIKE_DN:14d:short": {
@@ -715,7 +715,7 @@
     "mean_ex_best": null,
     "sim_n": 3,
     "sim_mean": -3.3082,
-    "pending": 2
+    "pending": 3
    }
   },
   "crypto:SPIKE_DN:28d:short": {
@@ -761,7 +761,7 @@
     "mean_ex_best": null,
     "sim_n": 1,
     "sim_mean": 25.3681,
-    "pending": 3
+    "pending": 4
    }
   },
   "alts:LOWVOL:4w:long": {
@@ -1034,15 +1034,15 @@
     ]
    ],
    "forward": {
-    "n": 5,
-    "mean": 18.0411,
-    "t": 6.64,
-    "abs_mean": 25.5851,
-    "stress_mean": 17.7711,
-    "median": 16.695,
-    "mean_ex_best": 15.5,
-    "sim_n": 5,
-    "sim_mean": 25.5851,
+    "n": 6,
+    "mean": 20.899,
+    "t": 5.78,
+    "abs_mean": 31.1227,
+    "stress_mean": 20.629,
+    "median": 17.5631,
+    "mean_ex_best": 18.0411,
+    "sim_n": 6,
+    "sim_mean": 27.2492,
     "pending": 3
    }
   }

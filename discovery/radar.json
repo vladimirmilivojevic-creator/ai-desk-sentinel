@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T01:28:23Z",
+ "generated_utc": "2026-12-05T02:31:03Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -78,40 +78,49 @@
    "family": "SPIKE_DN",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-03",
-   "valid_from_utc": "2026-12-04T00:00:00Z",
-   "valid_until_utc": "2026-12-05T06:00:00Z",
+   "signal_date": "2026-12-04",
+   "valid_from_utc": "2026-12-05T00:00:00Z",
+   "valid_until_utc": "2026-12-06T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "MEMEUSDT",
-     "symbol": "MEME",
-     "score": 5.5761,
-     "px": 0.0005,
-     "atr_pct": 19.62,
+     "ticker": "XPLUSDT",
+     "symbol": "XPL",
+     "score": 4.1068,
+     "px": 0.0301,
+     "atr_pct": 15.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
-     "ticker": "EIGENUSDT",
-     "symbol": "EIGEN",
-     "score": 4.2793,
-     "px": 0.0911,
-     "atr_pct": 10.44,
+     "ticker": "DOTUSDT",
+     "symbol": "DOT",
+     "score": 3.9818,
+     "px": 0.508,
+     "atr_pct": 10.55,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "AEROUSDT",
+     "symbol": "AERO",
+     "score": 3.1682,
+     "px": 0.3114,
+     "atr_pct": 10.73,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
    ],
    "forward": {
-    "n": 5,
-    "mean": 18.0411,
-    "t": 6.64,
-    "abs_mean": 25.5851,
-    "stress_mean": 17.7711,
-    "median": 16.695,
-    "mean_ex_best": 15.5,
-    "sim_n": 5,
-    "sim_mean": 25.5851,
+    "n": 6,
+    "mean": 20.899,
+    "t": 5.78,
+    "abs_mean": 31.1227,
+    "stress_mean": 20.629,
+    "median": 17.5631,
+    "mean_ex_best": 18.0411,
+    "sim_n": 6,
+    "sim_mean": 27.2492,
     "pending": 3
    },
    "study": {
@@ -130,110 +139,6 @@
     "exec_n": 7,
     "exec_mean": -2.2809,
     "exec_t": -0.44
-   }
-  },
-  {
-   "rule": "alts:SPIKE_UP:3d:short",
-   "status": "kandidat",
-   "universe": "alts",
-   "family": "SPIKE_UP",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-03",
-   "valid_from_utc": "2026-12-04T00:00:00Z",
-   "valid_until_utc": "2026-12-05T06:00:00Z",
-   "hold_hours": 72,
-   "picks": [
-    {
-     "ticker": "ALGOUSDT",
-     "symbol": "ALGO",
-     "score": 27.5187,
-     "px": 0.094,
-     "atr_pct": 7.47,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 8,
-    "mean": 7.4392,
-    "t": 1.63,
-    "abs_mean": 11.8638,
-    "stress_mean": 7.1692,
-    "median": 7.0358,
-    "mean_ex_best": 5.3022,
-    "sim_n": 8,
-    "sim_mean": 1.4696,
-    "pending": 2
-   },
-   "study": {
-    "n": 322,
-    "mean": 1.9137,
-    "median": 2.7414,
-    "mean_ex_best": 1.8051,
-    "t": 3.99,
-    "p": 7e-05,
-    "t_train": 4.79,
-    "t_test": 1.1,
-    "recent_mean": 4.4572,
-    "stress_mean": 1.6437,
-    "abs_mean": 2.3721,
-    "fdr": true,
-    "exec_n": 28,
-    "exec_mean": -4.875,
-    "exec_t": -1.07
-   }
-  },
-  {
-   "rule": "alts:SPIKE_UP:7d:short",
-   "status": "kandidat",
-   "universe": "alts",
-   "family": "SPIKE_UP",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-03",
-   "valid_from_utc": "2026-12-04T00:00:00Z",
-   "valid_until_utc": "2026-12-05T06:00:00Z",
-   "hold_hours": 168,
-   "picks": [
-    {
-     "ticker": "ALGOUSDT",
-     "symbol": "ALGO",
-     "score": 27.5187,
-     "px": 0.094,
-     "atr_pct": 7.47,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 8,
-    "mean": 7.7076,
-    "t": 1.37,
-    "abs_mean": 15.788,
-    "stress_mean": 7.4376,
-    "median": 2.9527,
-    "mean_ex_best": 4.0526,
-    "sim_n": 8,
-    "sim_mean": 3.9976,
-    "pending": 2
-   },
-   "study": {
-    "n": 321,
-    "mean": 1.9902,
-    "median": 3.6439,
-    "mean_ex_best": 1.8608,
-    "t": 3.25,
-    "p": 0.00115,
-    "t_train": 2.46,
-    "t_test": 2.12,
-    "recent_mean": 6.6251,
-    "stress_mean": 1.7202,
-    "abs_mean": 2.2969,
-    "fdr": true,
-    "exec_n": 28,
-    "exec_mean": -3.9627,
-    "exec_t": -0.65
    }
   },
   {
@@ -258,20 +163,20 @@
      "tp_pct": 36.0
     },
     {
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": -0.666861,
+     "px": 0.0916,
+     "atr_pct": 23.59,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "TRUMPUSDT",
      "symbol": "TRUMP",
      "score": -0.378497,
      "px": 0.711,
      "atr_pct": 11.28,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ARBUSDT",
-     "symbol": "ARB",
-     "score": -0.369926,
-     "px": 0.1102,
-     "atr_pct": 7.45,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -398,20 +303,20 @@
      "tp_pct": 36.0
     },
     {
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": -0.666861,
+     "px": 0.0916,
+     "atr_pct": 23.59,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "TRUMPUSDT",
      "symbol": "TRUMP",
      "score": -0.378497,
      "px": 0.711,
      "atr_pct": 11.28,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ARBUSDT",
-     "symbol": "ARB",
-     "score": -0.369926,
-     "px": 0.1102,
-     "atr_pct": 7.45,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -468,20 +373,20 @@
      "tp_pct": 36.0
     },
     {
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": -0.666861,
+     "px": 0.0916,
+     "atr_pct": 23.59,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "TRUMPUSDT",
      "symbol": "TRUMP",
      "score": -0.378497,
      "px": 0.711,
      "atr_pct": 11.28,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ARBUSDT",
-     "symbol": "ARB",
-     "score": -0.369926,
-     "px": 0.1102,
-     "atr_pct": 7.45,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -599,6 +504,15 @@
    "hold_hours": 168,
    "picks": [
     {
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": -0.171809,
+     "px": 0.0916,
+     "atr_pct": 23.59,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
      "score": -0.073416,
@@ -613,15 +527,6 @@
      "score": -0.060937,
      "px": 1.14,
      "atr_pct": 11.73,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "NEARUSDT",
-     "symbol": "NEAR",
-     "score": -0.059584,
-     "px": 2.962,
-     "atr_pct": 9.21,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -739,6 +644,15 @@
    "hold_hours": 336,
    "picks": [
     {
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": -0.171809,
+     "px": 0.0916,
+     "atr_pct": 23.59,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
      "score": -0.073416,
@@ -753,15 +667,6 @@
      "score": -0.060937,
      "px": 1.14,
      "atr_pct": 11.73,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "NEARUSDT",
-     "symbol": "NEAR",
-     "score": -0.059584,
-     "px": 2.962,
-     "atr_pct": 9.21,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -879,6 +784,15 @@
    "hold_hours": 672,
    "picks": [
     {
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": -0.171809,
+     "px": 0.0916,
+     "atr_pct": 23.59,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
      "score": -0.073416,
@@ -893,15 +807,6 @@
      "score": -0.060937,
      "px": 1.14,
      "atr_pct": 11.73,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "NEARUSDT",
-     "symbol": "NEAR",
-     "score": -0.059584,
-     "px": 2.962,
-     "atr_pct": 9.21,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -943,17 +848,35 @@
    "family": "SPIKE_DN",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-03",
-   "valid_from_utc": "2026-12-04T00:00:00Z",
-   "valid_until_utc": "2026-12-05T06:00:00Z",
+   "signal_date": "2026-12-04",
+   "valid_from_utc": "2026-12-05T00:00:00Z",
+   "valid_until_utc": "2026-12-06T06:00:00Z",
    "hold_hours": 336,
    "picks": [
     {
-     "ticker": "BTCUSDT",
-     "symbol": "BTC",
-     "score": 4.4992,
-     "px": 52853.16,
-     "atr_pct": 6.56,
+     "ticker": "SOLUSDT",
+     "symbol": "SOL",
+     "score": 3.1637,
+     "px": 57.61,
+     "atr_pct": 9.22,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "BNBUSDT",
+     "symbol": "BNB",
+     "score": 3.1415,
+     "px": 430.47,
+     "atr_pct": 7.92,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "FILUSDT",
+     "symbol": "FIL",
+     "score": 3.0012,
+     "px": 0.397,
+     "atr_pct": 12.38,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -968,7 +891,7 @@
     "mean_ex_best": null,
     "sim_n": 3,
     "sim_mean": -3.3082,
-    "pending": 2
+    "pending": 3
    },
    "study": {
     "n": 69,
@@ -995,17 +918,35 @@
    "family": "SPIKE_DN",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-03",
-   "valid_from_utc": "2026-12-04T00:00:00Z",
-   "valid_until_utc": "2026-12-05T06:00:00Z",
+   "signal_date": "2026-12-04",
+   "valid_from_utc": "2026-12-05T00:00:00Z",
+   "valid_until_utc": "2026-12-06T06:00:00Z",
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "BTCUSDT",
-     "symbol": "BTC",
-     "score": 4.4992,
-     "px": 52853.16,
-     "atr_pct": 6.56,
+     "ticker": "SOLUSDT",
+     "symbol": "SOL",
+     "score": 3.1637,
+     "px": 57.61,
+     "atr_pct": 9.22,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "BNBUSDT",
+     "symbol": "BNB",
+     "score": 3.1415,
+     "px": 430.47,
+     "atr_pct": 7.92,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "FILUSDT",
+     "symbol": "FIL",
+     "score": 3.0012,
+     "px": 0.397,
+     "atr_pct": 12.38,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -1020,7 +961,7 @@
     "mean_ex_best": null,
     "sim_n": 1,
     "sim_mean": 25.3681,
-    "pending": 3
+    "pending": 4
    },
    "study": {
     "n": 36,
@@ -1047,17 +988,35 @@
    "family": "SPIKE_DN",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-03",
-   "valid_from_utc": "2026-12-04T00:00:00Z",
-   "valid_until_utc": "2026-12-05T06:00:00Z",
+   "signal_date": "2026-12-04",
+   "valid_from_utc": "2026-12-05T00:00:00Z",
+   "valid_until_utc": "2026-12-06T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "BTCUSDT",
-     "symbol": "BTC",
-     "score": 4.4992,
-     "px": 52853.16,
-     "atr_pct": 6.56,
+     "ticker": "SOLUSDT",
+     "symbol": "SOL",
+     "score": 3.1637,
+     "px": 57.61,
+     "atr_pct": 9.22,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "BNBUSDT",
+     "symbol": "BNB",
+     "score": 3.1415,
+     "px": 430.47,
+     "atr_pct": 7.92,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "FILUSDT",
+     "symbol": "FIL",
+     "score": 3.0012,
+     "px": 0.397,
+     "atr_pct": 12.38,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -1072,7 +1031,7 @@
     "mean_ex_best": null,
     "sim_n": 3,
     "sim_mean": -4.498,
-    "pending": 2
+    "pending": 3
    },
    "study": {
     "n": 129,
