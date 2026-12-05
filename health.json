@@ -1,0 +1,317 @@
+{
+ "hl_ctx_main": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 284
+ },
+ "hl_ctx_xyz": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 414
+ },
+ "hl_candles_BRENT": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 274
+ },
+ "yahoo_BRENT": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 180
+ },
+ "hl_candles_WTI": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 272
+ },
+ "yahoo_WTI": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 182
+ },
+ "hl_candles_GOLD": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 268
+ },
+ "yahoo_GOLD": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 182
+ },
+ "hl_candles_SP500": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 171
+ },
+ "yahoo_SP500": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 57
+ },
+ "hl_candles_NASDAQ": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 165
+ },
+ "yahoo_NASDAQ": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 127
+ },
+ "hl_candles_BTC": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 170
+ },
+ "yahoo_BTC": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 77
+ },
+ "hl_candles_ETH": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 175
+ },
+ "yahoo_ETH": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 69
+ },
+ "yahoo_VIX": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 64
+ },
+ "yahoo_DXY": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 114
+ },
+ "gnews_0": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 241
+ },
+ "gnews_1": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 202
+ },
+ "gnews_2": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 302
+ },
+ "gnews_3": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 203
+ },
+ "rss_BBC": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 16
+ },
+ "rss_Al Jazeera": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 59
+ },
+ "official_Federal Reserve": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 27
+ },
+ "official_EIA": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 60
+ },
+ "polymarket": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 23
+ },
+ "hl_vol_BRENT": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T14:25:25Z",
+  "last_err": null,
+  "ms": 365
+ },
+ "hl_vol_WTI": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T14:25:25Z",
+  "last_err": null,
+  "ms": 227
+ },
+ "hl_vol_GOLD": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T14:25:25Z",
+  "last_err": null,
+  "ms": 239
+ },
+ "hl_vol_SP500": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T14:25:25Z",
+  "last_err": null,
+  "ms": 491
+ },
+ "hl_vol_NASDAQ": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T14:25:25Z",
+  "last_err": null,
+  "ms": 260
+ },
+ "hl_vol_BTC": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T14:25:25Z",
+  "last_err": null,
+  "ms": 496
+ },
+ "hl_vol_ETH": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T14:25:25Z",
+  "last_err": null,
+  "ms": 351
+ },
+ "yahoo_OVX": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 71
+ },
+ "yahoo_GVZ": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 88
+ },
+ "rss_Guardian": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 21
+ },
+ "rss_France 24": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 53
+ },
+ "rss_CNBC": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 113
+ },
+ "rss_OilPrice": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 152
+ },
+ "rss_NPR": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 50
+ },
+ "rss_Kyiv Independent": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 114
+ },
+ "rss_MarketWatch": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 12
+ },
+ "official_State Department": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 22
+ },
+ "official_Bank of England": {
+  "fails": 0,
+  "ok": true,
+  "last_ok": "2026-12-05T18:55:30Z",
+  "last_err": null,
+  "ms": 138
+ }
+}

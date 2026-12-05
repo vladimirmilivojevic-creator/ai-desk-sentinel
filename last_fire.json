@@ -1,0 +1,13 @@
+{
+ "ts": "2026-12-05T17:30:42Z",
+ "payload": {
+  "v": 1,
+  "tier": "N2",
+  "event_ids": [
+   "EV-20261205T1730Z-CRYPTO"
+  ],
+  "sha12": {
+   "EV-20261205T1730Z-CRYPTO": "caed5a581f41"
+  }
+ }
+}

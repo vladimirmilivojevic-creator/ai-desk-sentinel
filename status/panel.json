@@ -1,0 +1,246 @@
+{
+ "v": 1,
+ "updated": "2026-12-05T18:55:29Z",
+ "mode": "live",
+ "fire_enabled": true,
+ "instruments": [
+  {
+   "key": "BRENT",
+   "name": "Brent",
+   "px": 91.195,
+   "ch24": -0.3736194107300972,
+   "m60": -0.10734667499152639,
+   "m240": -0.13906835154727792,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "WTI",
+   "name": "WTI",
+   "px": 82.956,
+   "ch24": -0.23931212795381684,
+   "m60": -0.07588624290825186,
+   "m240": -0.2273137290275895,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "GOLD",
+   "name": "Zlato",
+   "px": 3784.7,
+   "ch24": 0.4432059447982972,
+   "m60": -0.05545579381008858,
+   "m240": -0.060734090308955935,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "SP500",
+   "name": "SP500",
+   "px": 7276.5,
+   "ch24": -0.29460126061934266,
+   "m60": -0.02473104983307106,
+   "m240": 0.2949649212278249,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "NASDAQ",
+   "name": "Nasdaq",
+   "px": 26825.0,
+   "ch24": -0.3825014854426656,
+   "m60": -0.0074551757557661524,
+   "m240": 0.5208723675335314,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "BTC",
+   "name": "BTC",
+   "px": 43662.0,
+   "ch24": -10.870230877579768,
+   "m60": -1.8831460674157308,
+   "m240": 1.7785962376745346,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "ETH",
+   "name": "ETH",
+   "px": 1329.47,
+   "ch24": -13.721201894996437,
+   "m60": -2.136915715863086,
+   "m240": 1.5560308608968176,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "VIX",
+   "name": "VIX",
+   "px": 20.0,
+   "ch24": 0.0,
+   "m60": 0.0,
+   "m240": 0.0,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-bafer"
+  },
+  {
+   "key": "DXY",
+   "name": "DXY",
+   "px": 97.15,
+   "ch24": 0.0,
+   "m60": 0.0,
+   "m240": 0.0,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-bafer"
+  },
+  {
+   "key": "OVX",
+   "name": "OVX",
+   "px": 41.45000076293945,
+   "ch24": null,
+   "m60": null,
+   "m240": null,
+   "stale": true,
+   "hot": false,
+   "provider": "yahoo"
+  },
+  {
+   "key": "GVZ",
+   "name": "GVZ",
+   "px": 30.260000228881836,
+   "ch24": null,
+   "m60": null,
+   "m240": null,
+   "stale": true,
+   "hot": false,
+   "provider": "yahoo"
+  }
+ ],
+ "themes": {
+  "CRYPTO": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "EQUITY": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "GOLD": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "OIL": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  }
+ },
+ "scheduled": [],
+ "degraded": [],
+ "headlines_scored": 2,
+ "heartbeat": {
+  "ts": "2026-12-05T18:55:29Z",
+  "interval_min": 5
+ },
+ "events": [
+  {
+   "id": "EV-20261205T1730Z-CRYPTO",
+   "ts": "2026-12-05T17:30:38Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC +4,0%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261205T1310Z-CRYPTO",
+   "ts": "2026-12-05T13:10:36Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -4,8%/60m, ETH -8,4%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261204T2310Z-CRYPTO",
+   "ts": "2026-12-04T23:10:32Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -10,2%/60m, ETH -9,4%/60m | ocena 3,0 (P 2,0, PX 1,0) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261204T1410Z-GOLD",
+   "ts": "2026-12-04T14:10:31Z",
+   "theme": "GOLD",
+   "tier": "N2",
+   "text": "N2 GOLD | Zlato +2,5%/60m | ocena 3,0 (P 2,0, PX 1,0) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261204T0300Z-EQUITY",
+   "ts": "2026-12-04T03:00:47Z",
+   "theme": "EQUITY",
+   "tier": "N2",
+   "text": "N2 EQUITY | Nasdaq -1,6%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (limit po danu)",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261203T1605Z-CRYPTO",
+   "ts": "2026-12-03T16:05:37Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC +4,1%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261203T1225Z-GOLD",
+   "ts": "2026-12-03T12:25:26Z",
+   "theme": "GOLD",
+   "tier": "N2",
+   "text": "N2 GOLD | Zlato +0,4%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (razmak manji od 20 min)",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261203T1210Z-CRYPTO",
+   "ts": "2026-12-03T12:10:30Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -2,4%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261203T0955Z-CRYPTO",
+   "ts": "2026-12-03T09:55:32Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -5,6%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261127T1500Z-CRYPTO",
+   "ts": "2026-11-27T15:00:49Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -4,0%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  }
+ ],
+ "signals": {
+  "open": 19,
+  "closed": 87
+ },
+ "sources_ok": 45,
+ "sources_total": 45
+}
