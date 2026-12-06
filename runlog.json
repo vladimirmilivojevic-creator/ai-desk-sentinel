@@ -1,0 +1,8730 @@
+{
+ "lines": [
+  {
+   "ts": "2026-12-05T07:35:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.12,
+    "WTI": 0.24,
+    "GOLD": -0.1,
+    "SP500": 0.01,
+    "NASDAQ": 0.03,
+    "BTC": 0.84,
+    "ETH": 0.71,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T07:40:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.23,
+    "GOLD": -0.1,
+    "SP500": 0.03,
+    "NASDAQ": 0.06,
+    "BTC": 0.77,
+    "ETH": 0.53,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T07:45:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.22,
+    "GOLD": -0.1,
+    "SP500": 0.08,
+    "NASDAQ": 0.08,
+    "BTC": 0.71,
+    "ETH": 0.47,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 10,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T07:50:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.23,
+    "GOLD": -0.16,
+    "SP500": 0.01,
+    "NASDAQ": -0.04,
+    "BTC": -0.29,
+    "ETH": 0.02,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T07:55:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.18,
+    "WTI": 0.3,
+    "GOLD": -0.13,
+    "SP500": -0.02,
+    "NASDAQ": -0.08,
+    "BTC": -0.82,
+    "ETH": -0.3,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:00:53Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.14,
+    "GOLD": -0.15,
+    "SP500": -0.01,
+    "NASDAQ": 0.01,
+    "BTC": -0.36,
+    "ETH": 0.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:05:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.04,
+    "GOLD": -0.09,
+    "SP500": 0.02,
+    "NASDAQ": -0.01,
+    "BTC": -0.32,
+    "ETH": -0.04,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:10:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": -0.07,
+    "GOLD": -0.1,
+    "SP500": 0.02,
+    "NASDAQ": -0.02,
+    "BTC": -0.13,
+    "ETH": 0.01,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:15:33Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.08,
+    "WTI": -0.07,
+    "GOLD": -0.0,
+    "SP500": 0.08,
+    "NASDAQ": 0.05,
+    "BTC": 0.14,
+    "ETH": 0.28,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:20:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.12,
+    "GOLD": -0.02,
+    "SP500": 0.07,
+    "NASDAQ": 0.06,
+    "BTC": -0.03,
+    "ETH": 0.2,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:25:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.1,
+    "WTI": -0.15,
+    "GOLD": -0.04,
+    "SP500": 0.05,
+    "NASDAQ": 0.03,
+    "BTC": -0.05,
+    "ETH": -0.04,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:30:39Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.1,
+    "GOLD": 0.01,
+    "SP500": 0.02,
+    "NASDAQ": -0.01,
+    "BTC": -0.19,
+    "ETH": -0.21,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:35:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.09,
+    "GOLD": 0.06,
+    "SP500": 0.02,
+    "NASDAQ": -0.01,
+    "BTC": -0.2,
+    "ETH": -0.52,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:40:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.09,
+    "GOLD": 0.06,
+    "SP500": 0.03,
+    "NASDAQ": 0.02,
+    "BTC": -0.13,
+    "ETH": -0.44,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:45:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.04,
+    "GOLD": 0.1,
+    "SP500": 0.1,
+    "NASDAQ": 0.13,
+    "BTC": 0.8,
+    "ETH": 0.18,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:50:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.03,
+    "GOLD": 0.15,
+    "SP500": 0.11,
+    "NASDAQ": 0.14,
+    "BTC": 0.94,
+    "ETH": 0.21,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:55:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.04,
+    "GOLD": 0.16,
+    "SP500": 0.12,
+    "NASDAQ": 0.14,
+    "BTC": 1.3,
+    "ETH": 0.4,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T08:59:09Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.08,
+    "WTI": -0.05,
+    "GOLD": 0.16,
+    "SP500": 0.11,
+    "NASDAQ": 0.11,
+    "BTC": 1.1,
+    "ETH": 0.18,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:00:46Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.09,
+    "WTI": 0.07,
+    "GOLD": 0.18,
+    "SP500": 0.1,
+    "NASDAQ": 0.05,
+    "BTC": 0.75,
+    "ETH": -0.06,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.15,
+    "WTI": 0.21,
+    "GOLD": 0.15,
+    "SP500": 0.09,
+    "NASDAQ": 0.07,
+    "BTC": 0.78,
+    "ETH": 0.38,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:10:35Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.14,
+    "GOLD": 0.11,
+    "SP500": 0.06,
+    "NASDAQ": 0.06,
+    "BTC": 0.62,
+    "ETH": 0.21,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 9,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.15,
+    "WTI": 0.17,
+    "GOLD": 0.04,
+    "SP500": -0.04,
+    "NASDAQ": -0.07,
+    "BTC": 0.14,
+    "ETH": -0.15,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:20:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.12,
+    "WTI": 0.16,
+    "GOLD": 0.08,
+    "SP500": -0.11,
+    "NASDAQ": -0.18,
+    "BTC": -0.63,
+    "ETH": -1.25,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:25:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.14,
+    "WTI": 0.17,
+    "GOLD": 0.11,
+    "SP500": -0.12,
+    "NASDAQ": -0.21,
+    "BTC": -0.63,
+    "ETH": -0.88,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 10,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:30:48Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.04,
+    "GOLD": 0.07,
+    "SP500": -0.17,
+    "NASDAQ": -0.26,
+    "BTC": -1.43,
+    "ETH": -1.48,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:35:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": 0.0,
+    "GOLD": 0.05,
+    "SP500": -0.12,
+    "NASDAQ": -0.18,
+    "BTC": -1.26,
+    "ETH": -1.28,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:40:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.06,
+    "GOLD": 0.06,
+    "SP500": -0.14,
+    "NASDAQ": -0.25,
+    "BTC": -1.46,
+    "ETH": -1.37,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:45:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.07,
+    "GOLD": 0.04,
+    "SP500": -0.15,
+    "NASDAQ": -0.25,
+    "BTC": -1.68,
+    "ETH": -1.39,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:50:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.13,
+    "WTI": -0.1,
+    "GOLD": 0.02,
+    "SP500": -0.13,
+    "NASDAQ": -0.21,
+    "BTC": -1.41,
+    "ETH": -1.07,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T09:55:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.1,
+    "GOLD": 0.02,
+    "SP500": -0.14,
+    "NASDAQ": -0.25,
+    "BTC": -1.69,
+    "ETH": -1.27,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:00:45Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": -0.1,
+    "GOLD": 0.01,
+    "SP500": -0.15,
+    "NASDAQ": -0.25,
+    "BTC": -1.79,
+    "ETH": -1.3,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:05:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.05,
+    "GOLD": 0.03,
+    "SP500": -0.11,
+    "NASDAQ": -0.17,
+    "BTC": -0.74,
+    "ETH": -0.49,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 9,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:10:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.04,
+    "GOLD": 0.09,
+    "SP500": -0.08,
+    "NASDAQ": -0.15,
+    "BTC": -0.95,
+    "ETH": -0.25,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 9,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:15:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.08,
+    "WTI": -0.06,
+    "GOLD": 0.1,
+    "SP500": -0.02,
+    "NASDAQ": -0.05,
+    "BTC": -0.69,
+    "ETH": 0.14,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:20:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.03,
+    "GOLD": 0.09,
+    "SP500": 0.02,
+    "NASDAQ": -0.0,
+    "BTC": -0.3,
+    "ETH": 1.12,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 9,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:25:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.02,
+    "GOLD": 0.06,
+    "SP500": 0.07,
+    "NASDAQ": 0.1,
+    "BTC": 0.21,
+    "ETH": 1.27,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 10,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:30:40Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": 0.0,
+    "GOLD": 0.02,
+    "SP500": -0.03,
+    "NASDAQ": -0.09,
+    "BTC": -2.84,
+    "ETH": -0.32,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 12,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:35:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.08,
+    "WTI": -0.13,
+    "GOLD": 0.0,
+    "SP500": -0.19,
+    "NASDAQ": -0.34,
+    "BTC": -3.51,
+    "ETH": -0.45,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 10,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:40:39Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.03,
+    "GOLD": 0.08,
+    "SP500": -0.03,
+    "NASDAQ": -0.09,
+    "BTC": -0.07,
+    "ETH": 1.12,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 10,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:45:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.03,
+    "GOLD": 0.04,
+    "SP500": -0.02,
+    "NASDAQ": -0.11,
+    "BTC": -0.32,
+    "ETH": 1.02,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 10,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:50:33Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.03,
+    "GOLD": 0.02,
+    "SP500": -0.05,
+    "NASDAQ": -0.19,
+    "BTC": -0.9,
+    "ETH": 0.27,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T10:55:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.09,
+    "GOLD": -0.03,
+    "SP500": -0.16,
+    "NASDAQ": -0.21,
+    "BTC": -1.82,
+    "ETH": -0.19,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:00:53Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": 0.0,
+    "GOLD": -0.0,
+    "SP500": -0.06,
+    "NASDAQ": -0.09,
+    "BTC": -0.3,
+    "ETH": 0.73,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 10,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:05:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.1,
+    "GOLD": -0.03,
+    "SP500": -0.11,
+    "NASDAQ": -0.19,
+    "BTC": -2.04,
+    "ETH": -0.32,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 11,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:10:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.15,
+    "GOLD": -0.08,
+    "SP500": -0.16,
+    "NASDAQ": -0.22,
+    "BTC": -2.19,
+    "ETH": -0.68,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 10,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:15:36Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.11,
+    "GOLD": -0.09,
+    "SP500": -0.1,
+    "NASDAQ": -0.12,
+    "BTC": -1.25,
+    "ETH": -0.24,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:20:35Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.08,
+    "WTI": -0.12,
+    "GOLD": -0.07,
+    "SP500": -0.09,
+    "NASDAQ": -0.1,
+    "BTC": -2.07,
+    "ETH": -0.87,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 9,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:25:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.1,
+    "GOLD": -0.06,
+    "SP500": -0.1,
+    "NASDAQ": -0.1,
+    "BTC": -1.77,
+    "ETH": -0.78,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:30:39Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": -0.01,
+    "GOLD": -0.05,
+    "SP500": 0.02,
+    "NASDAQ": 0.13,
+    "BTC": 0.69,
+    "ETH": 0.65,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:35:26Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.21,
+    "WTI": 0.14,
+    "GOLD": 0.0,
+    "SP500": 0.25,
+    "NASDAQ": 0.4,
+    "BTC": 3.52,
+    "ETH": 2.07,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:40:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": -0.02,
+    "GOLD": -0.11,
+    "SP500": -0.04,
+    "NASDAQ": 0.08,
+    "BTC": -1.96,
+    "ETH": -1.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:45:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.08,
+    "WTI": -0.02,
+    "GOLD": -0.06,
+    "SP500": -0.02,
+    "NASDAQ": 0.16,
+    "BTC": -1.25,
+    "ETH": -0.5,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:50:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.08,
+    "WTI": -0.06,
+    "GOLD": -0.06,
+    "SP500": -0.02,
+    "NASDAQ": 0.13,
+    "BTC": -1.39,
+    "ETH": -1.29,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T11:55:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.05,
+    "GOLD": -0.07,
+    "SP500": -0.02,
+    "NASDAQ": 0.1,
+    "BTC": -1.08,
+    "ETH": -1.47,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:00:49Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.08,
+    "GOLD": -0.08,
+    "SP500": -0.07,
+    "NASDAQ": 0.06,
+    "BTC": -1.75,
+    "ETH": -1.74,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": -0.05,
+    "GOLD": -0.11,
+    "SP500": -0.04,
+    "NASDAQ": 0.06,
+    "BTC": -1.41,
+    "ETH": -1.71,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:10:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.09,
+    "GOLD": -0.08,
+    "SP500": -0.01,
+    "NASDAQ": 0.1,
+    "BTC": -2.19,
+    "ETH": -2.18,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:15:37Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.1,
+    "WTI": -0.19,
+    "GOLD": -0.08,
+    "SP500": -0.14,
+    "NASDAQ": -0.1,
+    "BTC": -3.13,
+    "ETH": -3.63,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:20:33Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": -0.14,
+    "GOLD": -0.11,
+    "SP500": -0.12,
+    "NASDAQ": -0.08,
+    "BTC": -2.87,
+    "ETH": -3.37,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:25:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.1,
+    "WTI": -0.15,
+    "GOLD": -0.11,
+    "SP500": -0.23,
+    "NASDAQ": -0.13,
+    "BTC": -4.14,
+    "ETH": -4.75,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:30:42Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.15,
+    "WTI": -0.17,
+    "GOLD": -0.12,
+    "SP500": -0.34,
+    "NASDAQ": -0.41,
+    "BTC": -4.31,
+    "ETH": -5.17,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:35:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.15,
+    "WTI": -0.19,
+    "GOLD": -0.09,
+    "SP500": -0.42,
+    "NASDAQ": -0.45,
+    "BTC": -4.73,
+    "ETH": -5.67,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:40:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.12,
+    "WTI": -0.18,
+    "GOLD": -0.09,
+    "SP500": -0.35,
+    "NASDAQ": -0.41,
+    "BTC": -3.52,
+    "ETH": -5.05,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:45:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.18,
+    "GOLD": -0.09,
+    "SP500": -0.34,
+    "NASDAQ": -0.41,
+    "BTC": -3.11,
+    "ETH": -4.75,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:50:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.14,
+    "GOLD": -0.06,
+    "SP500": -0.14,
+    "NASDAQ": -0.34,
+    "BTC": -3.21,
+    "ETH": -4.58,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T12:55:26Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.12,
+    "GOLD": -0.05,
+    "SP500": -0.23,
+    "NASDAQ": -0.39,
+    "BTC": -4.13,
+    "ETH": -6.43,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:00:47Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.24,
+    "WTI": -0.24,
+    "GOLD": -0.06,
+    "SP500": -0.39,
+    "NASDAQ": -0.67,
+    "BTC": -4.66,
+    "ETH": -7.37,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:05:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.21,
+    "WTI": -0.21,
+    "GOLD": -0.05,
+    "SP500": -0.4,
+    "NASDAQ": -0.65,
+    "BTC": -3.72,
+    "ETH": -7.06,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:10:36Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.2,
+    "WTI": -0.18,
+    "GOLD": -0.02,
+    "SP500": -0.47,
+    "NASDAQ": -0.82,
+    "BTC": -4.81,
+    "ETH": -8.43,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N2",
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:15:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.13,
+    "WTI": -0.12,
+    "GOLD": -0.01,
+    "SP500": -0.41,
+    "NASDAQ": -0.68,
+    "BTC": -2.85,
+    "ETH": -6.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:20:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.17,
+    "WTI": -0.15,
+    "GOLD": -0.02,
+    "SP500": -0.49,
+    "NASDAQ": -0.8,
+    "BTC": -2.76,
+    "ETH": -6.07,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N2",
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:25:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.14,
+    "WTI": -0.08,
+    "GOLD": -0.02,
+    "SP500": -0.13,
+    "NASDAQ": -0.38,
+    "BTC": -1.35,
+    "ETH": -4.02,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:30:42Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.19,
+    "WTI": -0.11,
+    "GOLD": 0.0,
+    "SP500": -0.06,
+    "NASDAQ": -0.21,
+    "BTC": -0.25,
+    "ETH": -3.13,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:35:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.26,
+    "WTI": -0.21,
+    "GOLD": -0.02,
+    "SP500": -0.1,
+    "NASDAQ": -0.38,
+    "BTC": -1.58,
+    "ETH": -4.1,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:40:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.24,
+    "WTI": -0.16,
+    "GOLD": -0.01,
+    "SP500": -0.1,
+    "NASDAQ": -0.28,
+    "BTC": -1.1,
+    "ETH": -3.58,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:45:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.21,
+    "WTI": -0.12,
+    "GOLD": 0.02,
+    "SP500": -0.01,
+    "NASDAQ": -0.12,
+    "BTC": -0.41,
+    "ETH": -2.83,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:50:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.17,
+    "WTI": -0.11,
+    "GOLD": 0.02,
+    "SP500": 0.05,
+    "NASDAQ": 0.13,
+    "BTC": 1.36,
+    "ETH": -0.94,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T13:55:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.06,
+    "GOLD": 0.04,
+    "SP500": 0.07,
+    "NASDAQ": 0.12,
+    "BTC": 1.2,
+    "ETH": 0.08,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:00:47Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.15,
+    "GOLD": 0.07,
+    "SP500": 0.32,
+    "NASDAQ": 0.37,
+    "BTC": 2.18,
+    "ETH": 0.67,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.13,
+    "WTI": 0.16,
+    "GOLD": 0.06,
+    "SP500": 0.36,
+    "NASDAQ": 0.5,
+    "BTC": 2.28,
+    "ETH": 1.98,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:10:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.23,
+    "WTI": 0.25,
+    "GOLD": 0.08,
+    "SP500": 0.46,
+    "NASDAQ": 0.72,
+    "BTC": 4.93,
+    "ETH": 4.17,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N2",
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:15:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.2,
+    "WTI": 0.22,
+    "GOLD": 0.09,
+    "SP500": 0.45,
+    "NASDAQ": 0.72,
+    "BTC": 3.68,
+    "ETH": 3.77,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:20:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.2,
+    "WTI": 0.26,
+    "GOLD": 0.11,
+    "SP500": 0.53,
+    "NASDAQ": 0.83,
+    "BTC": 4.59,
+    "ETH": 4.16,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N2",
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:25:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.25,
+    "WTI": 0.31,
+    "GOLD": 0.1,
+    "SP500": 0.38,
+    "NASDAQ": 0.69,
+    "BTC": 5.17,
+    "ETH": 4.42,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:30:41Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.3,
+    "WTI": 0.34,
+    "GOLD": 0.11,
+    "SP500": 0.31,
+    "NASDAQ": 0.61,
+    "BTC": 3.49,
+    "ETH": 3.3,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:35:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.38,
+    "WTI": 0.47,
+    "GOLD": 0.09,
+    "SP500": 0.31,
+    "NASDAQ": 0.63,
+    "BTC": 4.0,
+    "ETH": 4.23,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:40:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.29,
+    "WTI": 0.31,
+    "GOLD": 0.08,
+    "SP500": 0.19,
+    "NASDAQ": 0.41,
+    "BTC": 2.18,
+    "ETH": 2.59,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:45:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.24,
+    "WTI": 0.29,
+    "GOLD": 0.04,
+    "SP500": 0.14,
+    "NASDAQ": 0.32,
+    "BTC": 1.62,
+    "ETH": 1.67,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 9,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:50:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.25,
+    "WTI": 0.31,
+    "GOLD": 0.11,
+    "SP500": 0.1,
+    "NASDAQ": 0.23,
+    "BTC": 2.77,
+    "ETH": 2.37,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T14:55:26Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.15,
+    "WTI": 0.22,
+    "GOLD": 0.09,
+    "SP500": 0.07,
+    "NASDAQ": 0.11,
+    "BTC": 2.04,
+    "ETH": 1.34,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:00:48Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.13,
+    "WTI": 0.22,
+    "GOLD": 0.08,
+    "SP500": -0.05,
+    "NASDAQ": 0.06,
+    "BTC": 1.51,
+    "ETH": 0.97,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.14,
+    "GOLD": 0.05,
+    "SP500": -0.16,
+    "NASDAQ": -0.04,
+    "BTC": 0.78,
+    "ETH": 0.54,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:10:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": 0.05,
+    "GOLD": 0.01,
+    "SP500": -0.17,
+    "NASDAQ": -0.16,
+    "BTC": -0.79,
+    "ETH": -0.82,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": 0.02,
+    "GOLD": 0.0,
+    "SP500": -0.24,
+    "NASDAQ": -0.19,
+    "BTC": -1.2,
+    "ETH": -1.27,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:20:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": 0.01,
+    "GOLD": 0.0,
+    "SP500": -0.14,
+    "NASDAQ": -0.16,
+    "BTC": -1.48,
+    "ETH": -1.64,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:25:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.08,
+    "WTI": -0.08,
+    "GOLD": 0.02,
+    "SP500": -0.18,
+    "NASDAQ": -0.17,
+    "BTC": -2.02,
+    "ETH": -1.7,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:30:43Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": -0.07,
+    "GOLD": 0.01,
+    "SP500": -0.18,
+    "NASDAQ": -0.22,
+    "BTC": -1.36,
+    "ETH": -1.84,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:35:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.13,
+    "GOLD": 0.01,
+    "SP500": -0.21,
+    "NASDAQ": -0.25,
+    "BTC": -1.56,
+    "ETH": -2.0,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:40:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.09,
+    "GOLD": 0.02,
+    "SP500": -0.22,
+    "NASDAQ": -0.3,
+    "BTC": -1.13,
+    "ETH": -1.1,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:45:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.13,
+    "GOLD": 0.02,
+    "SP500": -0.16,
+    "NASDAQ": -0.22,
+    "BTC": -0.35,
+    "ETH": -0.92,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:50:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.14,
+    "GOLD": 0.0,
+    "SP500": -0.22,
+    "NASDAQ": -0.27,
+    "BTC": -1.25,
+    "ETH": -1.54,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T15:55:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.13,
+    "WTI": -0.19,
+    "GOLD": -0.0,
+    "SP500": -0.23,
+    "NASDAQ": -0.28,
+    "BTC": -1.79,
+    "ETH": -1.84,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:00:44Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.16,
+    "WTI": -0.22,
+    "GOLD": 0.02,
+    "SP500": -0.18,
+    "NASDAQ": -0.26,
+    "BTC": -1.66,
+    "ETH": -1.85,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:05:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.12,
+    "WTI": -0.17,
+    "GOLD": 0.04,
+    "SP500": -0.09,
+    "NASDAQ": -0.22,
+    "BTC": -1.3,
+    "ETH": -1.59,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:10:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": -0.07,
+    "GOLD": 0.0,
+    "SP500": -0.06,
+    "NASDAQ": -0.16,
+    "BTC": -1.07,
+    "ETH": -1.18,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.0,
+    "WTI": -0.11,
+    "GOLD": -0.01,
+    "SP500": 0.03,
+    "NASDAQ": -0.18,
+    "BTC": 0.17,
+    "ETH": -0.25,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:20:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.13,
+    "WTI": -0.24,
+    "GOLD": -0.03,
+    "SP500": -0.16,
+    "NASDAQ": -0.33,
+    "BTC": -0.94,
+    "ETH": -1.19,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:25:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.13,
+    "WTI": -0.21,
+    "GOLD": -0.03,
+    "SP500": -0.13,
+    "NASDAQ": -0.29,
+    "BTC": -0.69,
+    "ETH": -1.17,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:30:41Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.2,
+    "WTI": -0.25,
+    "GOLD": -0.03,
+    "SP500": -0.14,
+    "NASDAQ": -0.33,
+    "BTC": -1.21,
+    "ETH": -2.0,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:35:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.22,
+    "WTI": -0.26,
+    "GOLD": -0.05,
+    "SP500": -0.08,
+    "NASDAQ": -0.17,
+    "BTC": -1.08,
+    "ETH": -2.36,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:40:36Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.2,
+    "WTI": -0.23,
+    "GOLD": -0.06,
+    "SP500": 0.01,
+    "NASDAQ": 0.0,
+    "BTC": 0.7,
+    "ETH": -1.08,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:45:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.14,
+    "WTI": -0.19,
+    "GOLD": -0.03,
+    "SP500": 0.05,
+    "NASDAQ": 0.11,
+    "BTC": 0.18,
+    "ETH": -0.6,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:50:35Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.11,
+    "GOLD": -0.02,
+    "SP500": 0.09,
+    "NASDAQ": 0.15,
+    "BTC": 1.11,
+    "ETH": 0.32,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T16:55:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.08,
+    "WTI": -0.08,
+    "GOLD": -0.02,
+    "SP500": 0.11,
+    "NASDAQ": 0.23,
+    "BTC": 1.73,
+    "ETH": 0.75,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:00:46Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": -0.05,
+    "GOLD": -0.01,
+    "SP500": 0.14,
+    "NASDAQ": 0.32,
+    "BTC": 2.71,
+    "ETH": 2.16,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.04,
+    "GOLD": -0.02,
+    "SP500": 0.07,
+    "NASDAQ": 0.3,
+    "BTC": 2.33,
+    "ETH": 2.27,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:10:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.06,
+    "GOLD": 0.01,
+    "SP500": 0.09,
+    "NASDAQ": 0.33,
+    "BTC": 2.2,
+    "ETH": 2.12,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:15:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.04,
+    "GOLD": 0.03,
+    "SP500": 0.09,
+    "NASDAQ": 0.36,
+    "BTC": 2.09,
+    "ETH": 1.72,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:20:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.01,
+    "GOLD": 0.03,
+    "SP500": 0.13,
+    "NASDAQ": 0.36,
+    "BTC": 2.12,
+    "ETH": 1.73,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:25:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.08,
+    "WTI": 0.1,
+    "GOLD": 0.04,
+    "SP500": 0.36,
+    "NASDAQ": 0.69,
+    "BTC": 4.71,
+    "ETH": 4.27,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:30:38Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.19,
+    "WTI": 0.23,
+    "GOLD": 0.05,
+    "SP500": 0.42,
+    "NASDAQ": 0.76,
+    "BTC": 4.0,
+    "ETH": 4.9,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N2",
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 0,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:35:26Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.27,
+    "WTI": 0.34,
+    "GOLD": 0.06,
+    "SP500": 0.46,
+    "NASDAQ": 0.85,
+    "BTC": 4.34,
+    "ETH": 5.91,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N2",
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 0,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:40:39Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.28,
+    "WTI": 0.38,
+    "GOLD": 0.06,
+    "SP500": 0.46,
+    "NASDAQ": 0.83,
+    "BTC": 4.23,
+    "ETH": 6.1,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N2",
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 0,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:45:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.22,
+    "WTI": 0.31,
+    "GOLD": 0.02,
+    "SP500": 0.4,
+    "NASDAQ": 0.78,
+    "BTC": 4.27,
+    "ETH": 5.51,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N2",
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:49:41Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.25,
+    "WTI": 0.35,
+    "GOLD": 0.01,
+    "SP500": 0.48,
+    "NASDAQ": 0.75,
+    "BTC": 4.45,
+    "ETH": 5.92,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N2",
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:50:40Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.2,
+    "WTI": 0.29,
+    "GOLD": 0.01,
+    "SP500": 0.42,
+    "NASDAQ": 0.6,
+    "BTC": 3.89,
+    "ETH": 4.99,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T17:55:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.15,
+    "WTI": 0.16,
+    "GOLD": 0.01,
+    "SP500": 0.4,
+    "NASDAQ": 0.54,
+    "BTC": 3.55,
+    "ETH": 4.7,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:00:44Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.17,
+    "GOLD": -0.03,
+    "SP500": 0.36,
+    "NASDAQ": 0.46,
+    "BTC": 2.41,
+    "ETH": 3.17,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.1,
+    "WTI": 0.15,
+    "GOLD": -0.04,
+    "SP500": 0.39,
+    "NASDAQ": 0.56,
+    "BTC": 2.35,
+    "ETH": 2.92,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:10:38Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.08,
+    "WTI": 0.16,
+    "GOLD": -0.03,
+    "SP500": 0.49,
+    "NASDAQ": 0.73,
+    "BTC": 3.23,
+    "ETH": 3.14,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1",
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.16,
+    "GOLD": -0.04,
+    "SP500": 0.54,
+    "NASDAQ": 0.77,
+    "BTC": 2.94,
+    "ETH": 2.89,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:20:35Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.14,
+    "GOLD": -0.05,
+    "SP500": 0.42,
+    "NASDAQ": 0.58,
+    "BTC": 1.58,
+    "ETH": 2.05,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:25:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.0,
+    "WTI": 0.03,
+    "GOLD": -0.07,
+    "SP500": 0.23,
+    "NASDAQ": 0.29,
+    "BTC": -1.32,
+    "ETH": -0.83,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:30:39Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.09,
+    "GOLD": -0.08,
+    "SP500": 0.22,
+    "NASDAQ": 0.25,
+    "BTC": -0.86,
+    "ETH": -1.51,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:35:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.14,
+    "WTI": -0.13,
+    "GOLD": -0.06,
+    "SP500": 0.13,
+    "NASDAQ": 0.07,
+    "BTC": -1.29,
+    "ETH": -2.02,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:40:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.14,
+    "WTI": -0.16,
+    "GOLD": -0.07,
+    "SP500": 0.06,
+    "NASDAQ": -0.02,
+    "BTC": -1.99,
+    "ETH": -2.57,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:45:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.17,
+    "WTI": -0.21,
+    "GOLD": -0.08,
+    "SP500": 0.05,
+    "NASDAQ": -0.13,
+    "BTC": -3.03,
+    "ETH": -3.4,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:50:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.16,
+    "WTI": -0.24,
+    "GOLD": -0.07,
+    "SP500": -0.05,
+    "NASDAQ": -0.12,
+    "BTC": -2.42,
+    "ETH": -2.99,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T18:55:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.08,
+    "GOLD": -0.06,
+    "SP500": -0.02,
+    "NASDAQ": -0.01,
+    "BTC": -1.88,
+    "ETH": -2.14,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:00:47Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": -0.16,
+    "GOLD": 0.02,
+    "SP500": -0.02,
+    "NASDAQ": -0.05,
+    "BTC": -1.97,
+    "ETH": -2.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:05:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.12,
+    "GOLD": -0.01,
+    "SP500": -0.11,
+    "NASDAQ": -0.23,
+    "BTC": -1.76,
+    "ETH": -1.95,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:10:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.17,
+    "GOLD": 0.0,
+    "SP500": -0.15,
+    "NASDAQ": -0.25,
+    "BTC": -2.17,
+    "ETH": -1.75,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:15:38Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": -0.17,
+    "GOLD": -0.0,
+    "SP500": -0.23,
+    "NASDAQ": -0.31,
+    "BTC": -1.92,
+    "ETH": -1.35,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:20:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.11,
+    "GOLD": 0.02,
+    "SP500": -0.2,
+    "NASDAQ": -0.23,
+    "BTC": -1.8,
+    "ETH": -1.35,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:25:26Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.08,
+    "GOLD": 0.0,
+    "SP500": -0.29,
+    "NASDAQ": -0.41,
+    "BTC": -1.67,
+    "ETH": -1.81,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:30:38Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.1,
+    "GOLD": 0.01,
+    "SP500": -0.36,
+    "NASDAQ": -0.6,
+    "BTC": -1.73,
+    "ETH": -1.62,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:35:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": -0.04,
+    "GOLD": 0.02,
+    "SP500": -0.37,
+    "NASDAQ": -0.5,
+    "BTC": -0.79,
+    "ETH": -0.87,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:40:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.01,
+    "GOLD": 0.06,
+    "SP500": -0.3,
+    "NASDAQ": -0.45,
+    "BTC": -0.75,
+    "ETH": -0.84,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:45:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.07,
+    "GOLD": 0.04,
+    "SP500": -0.3,
+    "NASDAQ": -0.44,
+    "BTC": -1.16,
+    "ETH": -1.31,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:50:33Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.1,
+    "GOLD": 0.04,
+    "SP500": -0.29,
+    "NASDAQ": -0.42,
+    "BTC": -1.42,
+    "ETH": -1.56,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T19:55:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.11,
+    "WTI": -0.1,
+    "GOLD": 0.03,
+    "SP500": -0.24,
+    "NASDAQ": -0.34,
+    "BTC": -1.48,
+    "ETH": -1.75,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:00:47Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.08,
+    "WTI": -0.06,
+    "GOLD": 0.03,
+    "SP500": -0.24,
+    "NASDAQ": -0.35,
+    "BTC": -0.78,
+    "ETH": -1.23,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:05:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.06,
+    "GOLD": 0.03,
+    "SP500": -0.23,
+    "NASDAQ": -0.31,
+    "BTC": -0.46,
+    "ETH": -0.98,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:10:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.02,
+    "GOLD": 0.04,
+    "SP500": -0.2,
+    "NASDAQ": -0.28,
+    "BTC": 0.13,
+    "ETH": -0.78,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:15:33Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": -0.0,
+    "GOLD": 0.04,
+    "SP500": -0.2,
+    "NASDAQ": -0.29,
+    "BTC": -0.37,
+    "ETH": -1.01,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:20:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": -0.0,
+    "GOLD": 0.04,
+    "SP500": -0.15,
+    "NASDAQ": -0.2,
+    "BTC": 0.31,
+    "ETH": -0.08,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:25:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.05,
+    "GOLD": 0.03,
+    "SP500": -0.03,
+    "NASDAQ": 0.04,
+    "BTC": 0.64,
+    "ETH": 0.67,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:30:36Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": -0.05,
+    "GOLD": 0.04,
+    "SP500": 0.01,
+    "NASDAQ": 0.09,
+    "BTC": 0.06,
+    "ETH": 0.31,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:35:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.03,
+    "GOLD": 0.05,
+    "SP500": 0.08,
+    "NASDAQ": 0.15,
+    "BTC": 0.21,
+    "ETH": 0.35,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:40:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.04,
+    "GOLD": 0.04,
+    "SP500": 0.03,
+    "NASDAQ": 0.1,
+    "BTC": 0.51,
+    "ETH": 0.49,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:45:34Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.03,
+    "GOLD": 0.05,
+    "SP500": 0.06,
+    "NASDAQ": 0.11,
+    "BTC": 0.52,
+    "ETH": 0.7,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:50:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.0,
+    "GOLD": 0.06,
+    "SP500": 0.02,
+    "NASDAQ": 0.12,
+    "BTC": 0.95,
+    "ETH": 1.25,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T20:55:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.03,
+    "GOLD": 0.06,
+    "SP500": -0.03,
+    "NASDAQ": 0.04,
+    "BTC": 0.63,
+    "ETH": 1.0,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:00:44Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.01,
+    "GOLD": 0.05,
+    "SP500": -0.0,
+    "NASDAQ": 0.07,
+    "BTC": 0.04,
+    "ETH": 0.55,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.02,
+    "GOLD": 0.05,
+    "SP500": 0.01,
+    "NASDAQ": 0.06,
+    "BTC": -0.01,
+    "ETH": 0.86,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:10:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.02,
+    "GOLD": 0.03,
+    "SP500": -0.0,
+    "NASDAQ": -0.0,
+    "BTC": -0.27,
+    "ETH": 0.77,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:15:36Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": -0.01,
+    "GOLD": 0.05,
+    "SP500": -0.0,
+    "NASDAQ": 0.02,
+    "BTC": 0.19,
+    "ETH": 1.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:20:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": 0.05,
+    "GOLD": 0.06,
+    "SP500": 0.01,
+    "NASDAQ": 0.03,
+    "BTC": 0.18,
+    "ETH": 0.99,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:25:26Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.09,
+    "GOLD": 0.06,
+    "SP500": 0.05,
+    "NASDAQ": 0.06,
+    "BTC": 0.5,
+    "ETH": 1.39,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:30:40Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.12,
+    "GOLD": 0.05,
+    "SP500": 0.05,
+    "NASDAQ": 0.07,
+    "BTC": 0.8,
+    "ETH": 1.46,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:35:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.15,
+    "GOLD": 0.05,
+    "SP500": 0.06,
+    "NASDAQ": 0.1,
+    "BTC": 1.18,
+    "ETH": 1.67,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:40:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.12,
+    "WTI": 0.21,
+    "GOLD": 0.04,
+    "SP500": 0.06,
+    "NASDAQ": 0.04,
+    "BTC": 1.01,
+    "ETH": 1.54,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:45:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.19,
+    "WTI": 0.26,
+    "GOLD": 0.03,
+    "SP500": 0.03,
+    "NASDAQ": 0.04,
+    "BTC": 1.24,
+    "ETH": 1.75,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:50:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.19,
+    "WTI": 0.27,
+    "GOLD": 0.02,
+    "SP500": 0.06,
+    "NASDAQ": 0.11,
+    "BTC": 1.11,
+    "ETH": 1.67,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T21:55:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.2,
+    "WTI": 0.26,
+    "GOLD": 0.02,
+    "SP500": 0.12,
+    "NASDAQ": 0.12,
+    "BTC": 0.93,
+    "ETH": 1.44,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:00:45Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.15,
+    "WTI": 0.23,
+    "GOLD": 0.02,
+    "SP500": 0.08,
+    "NASDAQ": 0.13,
+    "BTC": 1.05,
+    "ETH": 1.52,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.16,
+    "WTI": 0.26,
+    "GOLD": 0.02,
+    "SP500": 0.07,
+    "NASDAQ": 0.13,
+    "BTC": 1.2,
+    "ETH": 1.38,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:10:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.16,
+    "WTI": 0.24,
+    "GOLD": 0.02,
+    "SP500": 0.11,
+    "NASDAQ": 0.19,
+    "BTC": 1.14,
+    "ETH": 1.45,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.19,
+    "GOLD": 0.0,
+    "SP500": 0.09,
+    "NASDAQ": 0.12,
+    "BTC": 0.71,
+    "ETH": 0.97,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 7,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:20:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.14,
+    "GOLD": -0.0,
+    "SP500": 0.09,
+    "NASDAQ": 0.08,
+    "BTC": 0.35,
+    "ETH": 0.5,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:25:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.12,
+    "GOLD": -0.01,
+    "SP500": 0.03,
+    "NASDAQ": 0.07,
+    "BTC": 0.1,
+    "ETH": 0.25,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:30:39Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.07,
+    "GOLD": -0.0,
+    "SP500": 0.08,
+    "NASDAQ": 0.12,
+    "BTC": 0.14,
+    "ETH": 0.36,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:35:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": 0.02,
+    "GOLD": -0.0,
+    "SP500": 0.02,
+    "NASDAQ": 0.01,
+    "BTC": -0.93,
+    "ETH": -0.51,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:40:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": 0.0,
+    "GOLD": -0.0,
+    "SP500": 0.0,
+    "NASDAQ": 0.08,
+    "BTC": -0.74,
+    "ETH": -0.3,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:45:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.01,
+    "GOLD": 0.0,
+    "SP500": 0.03,
+    "NASDAQ": 0.08,
+    "BTC": -0.73,
+    "ETH": -0.45,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:50:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.04,
+    "GOLD": -0.0,
+    "SP500": -0.0,
+    "NASDAQ": 0.0,
+    "BTC": -1.13,
+    "ETH": -1.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T22:55:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.04,
+    "GOLD": 0.0,
+    "SP500": -0.03,
+    "NASDAQ": -0.01,
+    "BTC": -1.05,
+    "ETH": -0.78,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:00:50Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.08,
+    "GOLD": -0.03,
+    "SP500": -0.06,
+    "NASDAQ": -0.1,
+    "BTC": -2.13,
+    "ETH": -1.87,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:05:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.08,
+    "WTI": -0.07,
+    "GOLD": -0.01,
+    "SP500": -0.15,
+    "NASDAQ": -0.27,
+    "BTC": -2.23,
+    "ETH": -2.0,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:10:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": -0.08,
+    "GOLD": 0.01,
+    "SP500": -0.13,
+    "NASDAQ": -0.22,
+    "BTC": -1.35,
+    "ETH": -1.15,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:15:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.05,
+    "GOLD": 0.0,
+    "SP500": -0.12,
+    "NASDAQ": -0.23,
+    "BTC": -1.85,
+    "ETH": -1.42,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:20:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.05,
+    "GOLD": -0.05,
+    "SP500": -0.17,
+    "NASDAQ": -0.25,
+    "BTC": -1.74,
+    "ETH": -1.25,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:25:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.06,
+    "GOLD": -0.06,
+    "SP500": -0.19,
+    "NASDAQ": -0.32,
+    "BTC": -2.36,
+    "ETH": -1.67,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:29:33Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.08,
+    "GOLD": -0.06,
+    "SP500": -0.2,
+    "NASDAQ": -0.36,
+    "BTC": -2.45,
+    "ETH": -1.82,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:30:38Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.08,
+    "GOLD": -0.07,
+    "SP500": -0.21,
+    "NASDAQ": -0.38,
+    "BTC": -2.61,
+    "ETH": -2.04,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:35:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.09,
+    "GOLD": -0.06,
+    "SP500": -0.19,
+    "NASDAQ": -0.31,
+    "BTC": -1.58,
+    "ETH": -1.36,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:40:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.14,
+    "GOLD": -0.05,
+    "SP500": -0.15,
+    "NASDAQ": -0.29,
+    "BTC": -1.43,
+    "ETH": -1.0,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:45:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.13,
+    "GOLD": -0.04,
+    "SP500": -0.14,
+    "NASDAQ": -0.24,
+    "BTC": -1.31,
+    "ETH": -0.85,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:50:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.13,
+    "GOLD": -0.04,
+    "SP500": -0.13,
+    "NASDAQ": -0.16,
+    "BTC": -0.96,
+    "ETH": -0.19,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-05T23:55:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.12,
+    "GOLD": -0.04,
+    "SP500": -0.12,
+    "NASDAQ": -0.15,
+    "BTC": -0.55,
+    "ETH": -0.14,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:00:45Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": -0.05,
+    "GOLD": 0.01,
+    "SP500": -0.03,
+    "NASDAQ": -0.07,
+    "BTC": 0.45,
+    "ETH": 0.64,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:05:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": -0.01,
+    "GOLD": -0.01,
+    "SP500": 0.06,
+    "NASDAQ": 0.09,
+    "BTC": 0.94,
+    "ETH": 1.35,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:10:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.15,
+    "WTI": 0.07,
+    "GOLD": -0.04,
+    "SP500": 0.08,
+    "NASDAQ": 0.06,
+    "BTC": 0.33,
+    "ETH": 0.74,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.05,
+    "GOLD": 0.0,
+    "SP500": 0.08,
+    "NASDAQ": 0.07,
+    "BTC": 0.54,
+    "ETH": 0.66,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:20:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.07,
+    "GOLD": 0.05,
+    "SP500": 0.14,
+    "NASDAQ": 0.09,
+    "BTC": 1.22,
+    "ETH": 1.19,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:25:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.05,
+    "GOLD": 0.11,
+    "SP500": 0.19,
+    "NASDAQ": 0.16,
+    "BTC": 1.47,
+    "ETH": 1.51,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:30:37Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.1,
+    "GOLD": 0.08,
+    "SP500": 0.17,
+    "NASDAQ": 0.16,
+    "BTC": 1.43,
+    "ETH": 1.56,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:35:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.1,
+    "GOLD": 0.08,
+    "SP500": 0.17,
+    "NASDAQ": 0.2,
+    "BTC": 1.39,
+    "ETH": 1.85,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:40:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.11,
+    "GOLD": 0.08,
+    "SP500": 0.18,
+    "NASDAQ": 0.16,
+    "BTC": 0.9,
+    "ETH": 1.28,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:45:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": 0.07,
+    "GOLD": 0.07,
+    "SP500": 0.17,
+    "NASDAQ": 0.13,
+    "BTC": 0.98,
+    "ETH": 1.13,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:50:33Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.0,
+    "WTI": 0.06,
+    "GOLD": 0.08,
+    "SP500": 0.15,
+    "NASDAQ": 0.11,
+    "BTC": 0.63,
+    "ETH": 0.55,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T00:55:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": 0.07,
+    "GOLD": 0.08,
+    "SP500": 0.14,
+    "NASDAQ": 0.1,
+    "BTC": 0.48,
+    "ETH": 0.66,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:00:48Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": 0.05,
+    "GOLD": 0.05,
+    "SP500": 0.13,
+    "NASDAQ": 0.1,
+    "BTC": 0.1,
+    "ETH": 0.29,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:05:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.1,
+    "WTI": -0.04,
+    "GOLD": 0.04,
+    "SP500": 0.1,
+    "NASDAQ": 0.07,
+    "BTC": -0.59,
+    "ETH": -0.24,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:10:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.17,
+    "WTI": -0.1,
+    "GOLD": 0.04,
+    "SP500": 0.09,
+    "NASDAQ": 0.08,
+    "BTC": -0.53,
+    "ETH": -0.24,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:15:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.12,
+    "WTI": -0.05,
+    "GOLD": 0.05,
+    "SP500": 0.1,
+    "NASDAQ": 0.2,
+    "BTC": 0.11,
+    "ETH": 0.26,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:20:36Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.06,
+    "GOLD": 0.03,
+    "SP500": 0.08,
+    "NASDAQ": 0.27,
+    "BTC": 0.31,
+    "ETH": 0.58,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:25:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": -0.06,
+    "GOLD": 0.01,
+    "SP500": 0.07,
+    "NASDAQ": 0.26,
+    "BTC": 0.88,
+    "ETH": 1.01,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:30:36Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.07,
+    "GOLD": -0.04,
+    "SP500": 0.08,
+    "NASDAQ": 0.22,
+    "BTC": 0.6,
+    "ETH": 0.75,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 2,
+   "movers": 1,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:35:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.04,
+    "GOLD": -0.05,
+    "SP500": 0.1,
+    "NASDAQ": 0.24,
+    "BTC": 0.87,
+    "ETH": 0.92,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:40:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": 0.01,
+    "GOLD": -0.07,
+    "SP500": 0.03,
+    "NASDAQ": 0.19,
+    "BTC": 0.63,
+    "ETH": 0.87,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:45:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.0,
+    "WTI": 0.0,
+    "GOLD": -0.09,
+    "SP500": 0.04,
+    "NASDAQ": 0.16,
+    "BTC": 0.27,
+    "ETH": 0.63,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:50:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.0,
+    "GOLD": -0.05,
+    "SP500": -0.0,
+    "NASDAQ": 0.14,
+    "BTC": 0.57,
+    "ETH": 1.03,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 3,
+   "movers": 1,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T01:55:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.0,
+    "GOLD": -0.06,
+    "SP500": -0.1,
+    "NASDAQ": -0.11,
+    "BTC": 0.38,
+    "ETH": 0.83,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 2,
+   "movers": 1,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:00:45Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.01,
+    "GOLD": -0.05,
+    "SP500": -0.06,
+    "NASDAQ": -0.04,
+    "BTC": 0.99,
+    "ETH": 1.41,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:05:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.04,
+    "GOLD": -0.05,
+    "SP500": -0.05,
+    "NASDAQ": 0.01,
+    "BTC": 1.28,
+    "ETH": 1.71,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:10:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.07,
+    "GOLD": -0.02,
+    "SP500": -0.03,
+    "NASDAQ": 0.0,
+    "BTC": 1.67,
+    "ETH": 2.03,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.05,
+    "GOLD": -0.05,
+    "SP500": -0.07,
+    "NASDAQ": -0.18,
+    "BTC": 1.11,
+    "ETH": 1.84,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:20:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.05,
+    "GOLD": -0.04,
+    "SP500": -0.19,
+    "NASDAQ": -0.34,
+    "BTC": 0.0,
+    "ETH": 0.76,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:25:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.09,
+    "WTI": 0.06,
+    "GOLD": -0.03,
+    "SP500": -0.18,
+    "NASDAQ": -0.34,
+    "BTC": 0.31,
+    "ETH": 0.9,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:30:38Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.09,
+    "WTI": 0.06,
+    "GOLD": -0.03,
+    "SP500": -0.18,
+    "NASDAQ": -0.22,
+    "BTC": 0.39,
+    "ETH": 1.18,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:35:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.06,
+    "GOLD": -0.01,
+    "SP500": -0.18,
+    "NASDAQ": -0.28,
+    "BTC": 0.33,
+    "ETH": 0.97,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:40:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.09,
+    "WTI": 0.1,
+    "GOLD": 0.03,
+    "SP500": -0.14,
+    "NASDAQ": -0.21,
+    "BTC": 0.5,
+    "ETH": 1.12,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "EQUITY": "N1",
+    "GOLD": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 2,
+   "movers": 1,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:45:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.1,
+    "WTI": 0.1,
+    "GOLD": 0.05,
+    "SP500": -0.12,
+    "NASDAQ": -0.21,
+    "BTC": 0.65,
+    "ETH": 1.32,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:50:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.1,
+    "WTI": 0.09,
+    "GOLD": 0.02,
+    "SP500": -0.06,
+    "NASDAQ": -0.09,
+    "BTC": 1.03,
+    "ETH": 1.74,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T02:55:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.1,
+    "WTI": 0.11,
+    "GOLD": 0.0,
+    "SP500": 0.05,
+    "NASDAQ": 0.09,
+    "BTC": 0.88,
+    "ETH": 1.78,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:00:48Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.08,
+    "GOLD": -0.01,
+    "SP500": -0.01,
+    "NASDAQ": -0.04,
+    "BTC": 0.39,
+    "ETH": 1.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.05,
+    "GOLD": -0.03,
+    "SP500": -0.07,
+    "NASDAQ": -0.08,
+    "BTC": -0.12,
+    "ETH": 0.98,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:10:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.06,
+    "GOLD": -0.01,
+    "SP500": 0.0,
+    "NASDAQ": 0.06,
+    "BTC": 1.06,
+    "ETH": 2.0,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.08,
+    "WTI": 0.07,
+    "GOLD": -0.02,
+    "SP500": 0.04,
+    "NASDAQ": 0.09,
+    "BTC": 1.21,
+    "ETH": 1.7,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:20:34Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.1,
+    "GOLD": 0.02,
+    "SP500": 0.11,
+    "NASDAQ": 0.19,
+    "BTC": 1.21,
+    "ETH": 1.79,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:25:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.09,
+    "GOLD": 0.03,
+    "SP500": 0.12,
+    "NASDAQ": 0.24,
+    "BTC": 1.9,
+    "ETH": 2.83,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:30:40Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.1,
+    "GOLD": 0.03,
+    "SP500": 0.12,
+    "NASDAQ": 0.18,
+    "BTC": 2.09,
+    "ETH": 3.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:35:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.1,
+    "WTI": 0.1,
+    "GOLD": -0.01,
+    "SP500": 0.12,
+    "NASDAQ": 0.17,
+    "BTC": 1.39,
+    "ETH": 2.51,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:40:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.08,
+    "GOLD": 0.0,
+    "SP500": 0.1,
+    "NASDAQ": 0.15,
+    "BTC": 1.26,
+    "ETH": 2.52,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:45:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.08,
+    "WTI": 0.1,
+    "GOLD": -0.01,
+    "SP500": 0.1,
+    "NASDAQ": 0.15,
+    "BTC": 1.26,
+    "ETH": 2.45,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:50:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.11,
+    "GOLD": -0.04,
+    "SP500": 0.1,
+    "NASDAQ": 0.14,
+    "BTC": 0.8,
+    "ETH": 1.87,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T03:55:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.09,
+    "GOLD": 0.01,
+    "SP500": 0.09,
+    "NASDAQ": 0.14,
+    "BTC": 0.82,
+    "ETH": 1.39,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:00:50Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.09,
+    "WTI": 0.1,
+    "GOLD": 0.01,
+    "SP500": 0.07,
+    "NASDAQ": 0.15,
+    "BTC": 1.0,
+    "ETH": 1.73,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:05:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.14,
+    "WTI": 0.16,
+    "GOLD": 0.03,
+    "SP500": 0.09,
+    "NASDAQ": 0.13,
+    "BTC": 1.25,
+    "ETH": 1.6,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:10:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.17,
+    "GOLD": 0.0,
+    "SP500": 0.03,
+    "NASDAQ": 0.04,
+    "BTC": 0.04,
+    "ETH": 0.38,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:11:54Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.11,
+    "WTI": 0.17,
+    "GOLD": 0.0,
+    "SP500": 0.03,
+    "NASDAQ": 0.04,
+    "BTC": -0.03,
+    "ETH": 0.34,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.1,
+    "WTI": 0.12,
+    "GOLD": 0.03,
+    "SP500": 0.07,
+    "NASDAQ": 0.09,
+    "BTC": 0.15,
+    "ETH": 0.7,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:20:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.1,
+    "GOLD": -0.02,
+    "SP500": 0.06,
+    "NASDAQ": 0.06,
+    "BTC": 0.31,
+    "ETH": 0.69,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:25:21Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.07,
+    "GOLD": 0.0,
+    "SP500": 0.03,
+    "NASDAQ": -0.01,
+    "BTC": -0.04,
+    "ETH": 0.25,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:30:37Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.09,
+    "GOLD": 0.05,
+    "SP500": 0.01,
+    "NASDAQ": -0.04,
+    "BTC": -0.16,
+    "ETH": -0.16,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:35:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.05,
+    "GOLD": 0.05,
+    "SP500": 0.01,
+    "NASDAQ": -0.03,
+    "BTC": -0.27,
+    "ETH": -0.1,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:40:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.04,
+    "GOLD": 0.02,
+    "SP500": 0.02,
+    "NASDAQ": 0.01,
+    "BTC": -0.26,
+    "ETH": -0.24,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:45:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.02,
+    "GOLD": 0.03,
+    "SP500": -0.03,
+    "NASDAQ": -0.03,
+    "BTC": -0.34,
+    "ETH": -0.46,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:50:36Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.0,
+    "GOLD": 0.02,
+    "SP500": -0.01,
+    "NASDAQ": -0.07,
+    "BTC": 0.22,
+    "ETH": 0.23,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T04:55:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.0,
+    "GOLD": 0.02,
+    "SP500": -0.02,
+    "NASDAQ": -0.05,
+    "BTC": 0.32,
+    "ETH": 0.5,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T05:00:43Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.04,
+    "GOLD": 0.01,
+    "SP500": -0.05,
+    "NASDAQ": -0.06,
+    "BTC": -0.35,
+    "ETH": -0.16,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T05:05:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.1,
+    "GOLD": 0.01,
+    "SP500": -0.05,
+    "NASDAQ": -0.09,
+    "BTC": -0.53,
+    "ETH": -0.45,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": []
+  },
+  {
+   "ts": "2026-12-06T05:10:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": -0.09,
+    "GOLD": 0.01,
+    "SP500": -0.06,
+    "NASDAQ": -0.07,
+    "BTC": -0.74,
+    "ETH": -0.8,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T05:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.11,
+    "GOLD": 0.0,
+    "SP500": -0.04,
+    "NASDAQ": -0.06,
+    "BTC": -0.49,
+    "ETH": -0.44,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T05:20:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.11,
+    "GOLD": 0.0,
+    "SP500": -0.05,
+    "NASDAQ": -0.08,
+    "BTC": -0.85,
+    "ETH": -0.73,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T05:25:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.11,
+    "GOLD": -0.01,
+    "SP500": -0.03,
+    "NASDAQ": -0.08,
+    "BTC": -1.01,
+    "ETH": -0.87,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T05:30:38Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.1,
+    "GOLD": 0.01,
+    "SP500": 0.01,
+    "NASDAQ": -0.06,
+    "BTC": -0.82,
+    "ETH": -0.77,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T05:35:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.1,
+    "GOLD": 0.01,
+    "SP500": 0.02,
+    "NASDAQ": -0.03,
+    "BTC": -0.52,
+    "ETH": -0.62,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T05:40:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.1,
+    "GOLD": 0.01,
+    "SP500": 0.0,
+    "NASDAQ": -0.03,
+    "BTC": -0.82,
+    "ETH": -0.81,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T05:45:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.02,
+    "GOLD": 0.01,
+    "SP500": 0.06,
+    "NASDAQ": 0.01,
+    "BTC": -0.31,
+    "ETH": -0.19,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 6,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T05:50:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.02,
+    "GOLD": 0.0,
+    "SP500": 0.02,
+    "NASDAQ": 0.03,
+    "BTC": -0.72,
+    "ETH": -0.83,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T05:55:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.01,
+    "GOLD": -0.01,
+    "SP500": 0.04,
+    "NASDAQ": 0.06,
+    "BTC": -0.66,
+    "ETH": -0.73,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:00:49Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.02,
+    "GOLD": 0.01,
+    "SP500": 0.08,
+    "NASDAQ": 0.07,
+    "BTC": -0.22,
+    "ETH": -0.22,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.01,
+    "GOLD": 0.01,
+    "SP500": 0.08,
+    "NASDAQ": 0.09,
+    "BTC": -0.07,
+    "ETH": 0.07,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:10:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": 0.0,
+    "GOLD": 0.01,
+    "SP500": 0.05,
+    "NASDAQ": 0.02,
+    "BTC": 0.18,
+    "ETH": 0.19,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:15:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": 0.02,
+    "GOLD": 0.02,
+    "SP500": 0.03,
+    "NASDAQ": -0.01,
+    "BTC": 0.22,
+    "ETH": 0.42,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:20:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": 0.01,
+    "GOLD": 0.02,
+    "SP500": -0.03,
+    "NASDAQ": -0.06,
+    "BTC": -0.13,
+    "ETH": 0.22,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:25:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": 0.01,
+    "GOLD": 0.01,
+    "SP500": -0.02,
+    "NASDAQ": -0.03,
+    "BTC": -0.21,
+    "ETH": 0.14,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:30:38Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": 0.01,
+    "GOLD": 0.0,
+    "SP500": -0.06,
+    "NASDAQ": -0.05,
+    "BTC": -0.2,
+    "ETH": 0.24,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:35:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": 0.01,
+    "GOLD": 0.01,
+    "SP500": -0.06,
+    "NASDAQ": -0.03,
+    "BTC": -0.1,
+    "ETH": 0.39,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:40:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": 0.02,
+    "GOLD": 0.0,
+    "SP500": -0.06,
+    "NASDAQ": -0.06,
+    "BTC": -0.14,
+    "ETH": 0.27,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:45:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": -0.02,
+    "GOLD": -0.0,
+    "SP500": -0.06,
+    "NASDAQ": -0.05,
+    "BTC": -0.55,
+    "ETH": 0.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:50:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": -0.03,
+    "GOLD": 0.01,
+    "SP500": -0.04,
+    "NASDAQ": -0.05,
+    "BTC": -0.34,
+    "ETH": 0.42,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T06:55:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": -0.04,
+    "GOLD": 0.01,
+    "SP500": -0.1,
+    "NASDAQ": -0.1,
+    "BTC": -0.68,
+    "ETH": 0.31,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:00:44Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": -0.02,
+    "GOLD": 0.0,
+    "SP500": -0.09,
+    "NASDAQ": -0.09,
+    "BTC": -0.86,
+    "ETH": 0.06,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:05:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.03,
+    "GOLD": 0.01,
+    "SP500": -0.09,
+    "NASDAQ": -0.05,
+    "BTC": -0.78,
+    "ETH": 0.0,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:10:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.03,
+    "GOLD": 0.01,
+    "SP500": -0.08,
+    "NASDAQ": -0.05,
+    "BTC": -1.45,
+    "ETH": -0.53,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:15:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": -0.02,
+    "GOLD": 0.0,
+    "SP500": -0.07,
+    "NASDAQ": -0.03,
+    "BTC": -0.38,
+    "ETH": 0.33,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:20:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": -0.03,
+    "GOLD": 0.01,
+    "SP500": 0.01,
+    "NASDAQ": 0.05,
+    "BTC": -0.39,
+    "ETH": 0.21,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:25:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": -0.04,
+    "GOLD": 0.01,
+    "SP500": -0.05,
+    "NASDAQ": -0.06,
+    "BTC": -0.7,
+    "ETH": -0.24,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:30:39Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": -0.03,
+    "GOLD": -0.01,
+    "SP500": -0.02,
+    "NASDAQ": -0.01,
+    "BTC": -0.52,
+    "ETH": -0.06,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:35:26Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.03,
+    "GOLD": -0.01,
+    "SP500": 0.04,
+    "NASDAQ": 0.04,
+    "BTC": -0.2,
+    "ETH": 0.11,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:40:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": -0.02,
+    "GOLD": 0.0,
+    "SP500": 0.06,
+    "NASDAQ": 0.08,
+    "BTC": 0.1,
+    "ETH": 0.42,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:45:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": -0.01,
+    "GOLD": 0.02,
+    "SP500": 0.04,
+    "NASDAQ": 0.03,
+    "BTC": 0.37,
+    "ETH": 0.52,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:50:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.02,
+    "GOLD": 0.02,
+    "SP500": 0.03,
+    "NASDAQ": 0.04,
+    "BTC": 0.58,
+    "ETH": 0.76,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T07:55:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.02,
+    "GOLD": 0.02,
+    "SP500": 0.05,
+    "NASDAQ": 0.04,
+    "BTC": 0.53,
+    "ETH": 0.46,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:00:45Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.04,
+    "GOLD": 0.02,
+    "SP500": 0.04,
+    "NASDAQ": 0.04,
+    "BTC": 0.94,
+    "ETH": 0.82,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.02,
+    "GOLD": 0.04,
+    "SP500": 0.06,
+    "NASDAQ": 0.07,
+    "BTC": 1.23,
+    "ETH": 1.45,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:10:42Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.03,
+    "GOLD": 0.03,
+    "SP500": 0.07,
+    "NASDAQ": 0.07,
+    "BTC": 1.08,
+    "ETH": 0.98,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:15:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.01,
+    "GOLD": 0.04,
+    "SP500": 0.04,
+    "NASDAQ": 0.05,
+    "BTC": 0.42,
+    "ETH": 0.36,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:20:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.0,
+    "WTI": 0.01,
+    "GOLD": 0.03,
+    "SP500": 0.04,
+    "NASDAQ": 0.04,
+    "BTC": 0.53,
+    "ETH": 0.47,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:25:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": 0.01,
+    "GOLD": 0.03,
+    "SP500": 0.08,
+    "NASDAQ": 0.11,
+    "BTC": 0.6,
+    "ETH": 0.64,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:30:40Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.03,
+    "GOLD": 0.02,
+    "SP500": 0.05,
+    "NASDAQ": 0.04,
+    "BTC": 0.63,
+    "ETH": 0.53,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:35:21Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.03,
+    "GOLD": 0.02,
+    "SP500": -0.02,
+    "NASDAQ": 0.01,
+    "BTC": 0.44,
+    "ETH": 0.34,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:40:37Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.02,
+    "GOLD": 0.02,
+    "SP500": -0.03,
+    "NASDAQ": 0.02,
+    "BTC": 0.12,
+    "ETH": 0.11,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:45:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.01,
+    "GOLD": -0.01,
+    "SP500": -0.02,
+    "NASDAQ": 0.01,
+    "BTC": 0.05,
+    "ETH": 0.08,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:50:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.02,
+    "GOLD": -0.02,
+    "SP500": 0.0,
+    "NASDAQ": 0.0,
+    "BTC": -0.06,
+    "ETH": -0.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T08:55:26Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.05,
+    "GOLD": -0.02,
+    "SP500": 0.01,
+    "NASDAQ": -0.0,
+    "BTC": 0.28,
+    "ETH": 0.19,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:00:45Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.06,
+    "GOLD": -0.02,
+    "SP500": -0.01,
+    "NASDAQ": -0.01,
+    "BTC": -0.32,
+    "ETH": -0.47,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:05:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": 0.02,
+    "GOLD": -0.02,
+    "SP500": -0.02,
+    "NASDAQ": -0.03,
+    "BTC": -0.83,
+    "ETH": -1.16,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:10:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.02,
+    "GOLD": 0.02,
+    "SP500": -0.01,
+    "NASDAQ": -0.0,
+    "BTC": -0.07,
+    "ETH": -0.34,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:15:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.0,
+    "GOLD": 0.02,
+    "SP500": 0.02,
+    "NASDAQ": 0.03,
+    "BTC": 0.2,
+    "ETH": -0.01,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:20:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": -0.01,
+    "GOLD": 0.02,
+    "SP500": 0.01,
+    "NASDAQ": 0.03,
+    "BTC": 0.36,
+    "ETH": 0.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:25:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": -0.01,
+    "GOLD": 0.05,
+    "SP500": -0.01,
+    "NASDAQ": -0.0,
+    "BTC": 0.35,
+    "ETH": 0.06,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:30:39Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": -0.01,
+    "GOLD": 0.11,
+    "SP500": -0.01,
+    "NASDAQ": -0.02,
+    "BTC": 0.18,
+    "ETH": -0.08,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:35:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.0,
+    "GOLD": 0.12,
+    "SP500": -0.02,
+    "NASDAQ": -0.02,
+    "BTC": 0.24,
+    "ETH": -0.13,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:40:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.0,
+    "GOLD": 0.14,
+    "SP500": -0.04,
+    "NASDAQ": -0.01,
+    "BTC": 0.63,
+    "ETH": 0.3,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:45:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.02,
+    "GOLD": 0.14,
+    "SP500": -0.05,
+    "NASDAQ": -0.01,
+    "BTC": 0.73,
+    "ETH": 0.17,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:50:35Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.02,
+    "GOLD": 0.18,
+    "SP500": -0.05,
+    "NASDAQ": 0.01,
+    "BTC": 0.8,
+    "ETH": 0.01,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T09:55:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.0,
+    "GOLD": 0.18,
+    "SP500": -0.03,
+    "NASDAQ": 0.03,
+    "BTC": 1.37,
+    "ETH": 0.5,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:00:46Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.01,
+    "GOLD": 0.15,
+    "SP500": -0.0,
+    "NASDAQ": 0.04,
+    "BTC": 1.53,
+    "ETH": 0.87,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.01,
+    "GOLD": 0.12,
+    "SP500": 0.0,
+    "NASDAQ": 0.03,
+    "BTC": 2.32,
+    "ETH": 1.55,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:10:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.1,
+    "GOLD": 0.11,
+    "SP500": 0.0,
+    "NASDAQ": 0.01,
+    "BTC": 1.83,
+    "ETH": 0.83,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:15:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.09,
+    "GOLD": 0.06,
+    "SP500": 0.0,
+    "NASDAQ": 0.02,
+    "BTC": 1.85,
+    "ETH": 0.96,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:20:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.09,
+    "GOLD": 0.05,
+    "SP500": 0.01,
+    "NASDAQ": 0.07,
+    "BTC": 2.24,
+    "ETH": 1.35,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:25:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.06,
+    "GOLD": 0.02,
+    "SP500": 0.02,
+    "NASDAQ": 0.09,
+    "BTC": 2.18,
+    "ETH": 1.33,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:30:42Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.05,
+    "GOLD": -0.02,
+    "SP500": 0.03,
+    "NASDAQ": 0.09,
+    "BTC": 1.9,
+    "ETH": 1.23,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:35:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.04,
+    "GOLD": -0.05,
+    "SP500": 0.03,
+    "NASDAQ": 0.12,
+    "BTC": 1.76,
+    "ETH": 1.42,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:40:36Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": 0.01,
+    "GOLD": -0.07,
+    "SP500": 0.05,
+    "NASDAQ": 0.1,
+    "BTC": 1.05,
+    "ETH": 0.53,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:45:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": 0.01,
+    "GOLD": -0.07,
+    "SP500": 0.06,
+    "NASDAQ": 0.11,
+    "BTC": 1.24,
+    "ETH": 0.69,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:50:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.0,
+    "WTI": -0.02,
+    "GOLD": -0.12,
+    "SP500": 0.05,
+    "NASDAQ": 0.12,
+    "BTC": 1.03,
+    "ETH": 0.61,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T10:55:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": 0.0,
+    "GOLD": -0.13,
+    "SP500": 0.05,
+    "NASDAQ": 0.11,
+    "BTC": 0.41,
+    "ETH": 0.19,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:00:51Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.0,
+    "WTI": -0.02,
+    "GOLD": -0.08,
+    "SP500": 0.1,
+    "NASDAQ": 0.21,
+    "BTC": 0.98,
+    "ETH": 0.56,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:05:26Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": -0.04,
+    "GOLD": -0.07,
+    "SP500": 0.1,
+    "NASDAQ": 0.23,
+    "BTC": 1.2,
+    "ETH": 0.3,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:10:36Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.03,
+    "GOLD": -0.07,
+    "SP500": 0.11,
+    "NASDAQ": 0.23,
+    "BTC": 0.93,
+    "ETH": 0.41,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:15:41Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.05,
+    "GOLD": -0.03,
+    "SP500": 0.13,
+    "NASDAQ": 0.22,
+    "BTC": 0.66,
+    "ETH": 0.06,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:20:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.03,
+    "GOLD": -0.02,
+    "SP500": 0.14,
+    "NASDAQ": 0.16,
+    "BTC": 0.34,
+    "ETH": -0.23,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:25:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": -0.04,
+    "GOLD": -0.02,
+    "SP500": 0.12,
+    "NASDAQ": 0.18,
+    "BTC": 0.15,
+    "ETH": -0.41,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:30:40Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": -0.05,
+    "GOLD": -0.03,
+    "SP500": 0.13,
+    "NASDAQ": 0.2,
+    "BTC": 0.62,
+    "ETH": -0.25,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:35:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.05,
+    "WTI": -0.03,
+    "GOLD": 0.01,
+    "SP500": 0.1,
+    "NASDAQ": 0.13,
+    "BTC": 0.38,
+    "ETH": -0.71,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:40:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.0,
+    "GOLD": 0.02,
+    "SP500": 0.09,
+    "NASDAQ": 0.11,
+    "BTC": 0.64,
+    "ETH": -0.43,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:45:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": 0.01,
+    "GOLD": 0.0,
+    "SP500": 0.08,
+    "NASDAQ": 0.08,
+    "BTC": 0.72,
+    "ETH": -0.13,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:50:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": 0.01,
+    "GOLD": -0.01,
+    "SP500": 0.08,
+    "NASDAQ": 0.07,
+    "BTC": 0.85,
+    "ETH": -0.09,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T11:55:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": 0.01,
+    "GOLD": 0.03,
+    "SP500": 0.07,
+    "NASDAQ": -0.02,
+    "BTC": 0.46,
+    "ETH": -0.48,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:00:53Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.02,
+    "GOLD": 0.0,
+    "SP500": -0.03,
+    "NASDAQ": -0.11,
+    "BTC": 0.03,
+    "ETH": -0.56,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:05:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.09,
+    "WTI": -0.03,
+    "GOLD": -0.01,
+    "SP500": -0.04,
+    "NASDAQ": -0.18,
+    "BTC": -0.55,
+    "ETH": -0.8,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:10:26Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.08,
+    "WTI": -0.04,
+    "GOLD": 0.0,
+    "SP500": -0.04,
+    "NASDAQ": -0.16,
+    "BTC": -0.07,
+    "ETH": -0.61,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:15:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.0,
+    "GOLD": -0.02,
+    "SP500": -0.07,
+    "NASDAQ": -0.18,
+    "BTC": 0.02,
+    "ETH": -0.4,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:20:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.06,
+    "WTI": -0.03,
+    "GOLD": -0.02,
+    "SP500": -0.13,
+    "NASDAQ": -0.19,
+    "BTC": 0.39,
+    "ETH": -0.05,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:25:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": 0.0,
+    "GOLD": -0.02,
+    "SP500": -0.07,
+    "NASDAQ": -0.16,
+    "BTC": 0.65,
+    "ETH": 0.18,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 5,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:30:37Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.07,
+    "WTI": 0.02,
+    "GOLD": -0.02,
+    "SP500": -0.07,
+    "NASDAQ": -0.15,
+    "BTC": 1.51,
+    "ETH": 0.68,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 8,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:35:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.04,
+    "WTI": 0.03,
+    "GOLD": -0.02,
+    "SP500": -0.01,
+    "NASDAQ": -0.03,
+    "BTC": 3.01,
+    "ETH": 2.23,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "OIL": "N1"
+   },
+   "head_n": 7,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:40:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.03,
+    "WTI": 0.05,
+    "GOLD": -0.03,
+    "SP500": 0.05,
+    "NASDAQ": 0.12,
+    "BTC": 4.32,
+    "ETH": 3.05,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1",
+    "OIL": "N1"
+   },
+   "head_n": 6,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:45:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.04,
+    "GOLD": -0.01,
+    "SP500": 0.12,
+    "NASDAQ": 0.14,
+    "BTC": 4.2,
+    "ETH": 2.83,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {
+    "CRYPTO": "N1"
+   },
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:50:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.03,
+    "WTI": 0.04,
+    "GOLD": -0.01,
+    "SP500": 0.11,
+    "NASDAQ": 0.11,
+    "BTC": 3.52,
+    "ETH": 2.51,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T12:55:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.03,
+    "GOLD": -0.02,
+    "SP500": 0.13,
+    "NASDAQ": 0.16,
+    "BTC": 3.65,
+    "ETH": 2.48,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:00:48Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.07,
+    "GOLD": -0.01,
+    "SP500": 0.16,
+    "NASDAQ": 0.18,
+    "BTC": 2.89,
+    "ETH": 1.73,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:05:22Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.1,
+    "GOLD": -0.01,
+    "SP500": 0.16,
+    "NASDAQ": 0.26,
+    "BTC": 3.99,
+    "ETH": 2.34,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:10:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.11,
+    "GOLD": -0.01,
+    "SP500": 0.09,
+    "NASDAQ": 0.19,
+    "BTC": 3.28,
+    "ETH": 1.8,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:15:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.08,
+    "GOLD": 0.0,
+    "SP500": 0.1,
+    "NASDAQ": 0.28,
+    "BTC": 3.35,
+    "ETH": 1.84,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:20:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.1,
+    "WTI": 0.11,
+    "GOLD": 0.02,
+    "SP500": 0.14,
+    "NASDAQ": 0.28,
+    "BTC": 2.69,
+    "ETH": 1.24,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:25:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.09,
+    "WTI": 0.12,
+    "GOLD": 0.03,
+    "SP500": 0.11,
+    "NASDAQ": 0.26,
+    "BTC": 2.5,
+    "ETH": 1.13,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:27:44Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.09,
+    "WTI": 0.13,
+    "GOLD": 0.03,
+    "SP500": 0.12,
+    "NASDAQ": 0.26,
+    "BTC": 2.63,
+    "ETH": 1.15,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:30:38Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.08,
+    "WTI": 0.13,
+    "GOLD": 0.03,
+    "SP500": 0.11,
+    "NASDAQ": 0.25,
+    "BTC": 1.72,
+    "ETH": 0.82,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:35:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.08,
+    "WTI": 0.11,
+    "GOLD": 0.04,
+    "SP500": 0.06,
+    "NASDAQ": 0.16,
+    "BTC": 0.19,
+    "ETH": -0.78,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:40:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.05,
+    "GOLD": 0.03,
+    "SP500": 0.02,
+    "NASDAQ": -0.07,
+    "BTC": -1.72,
+    "ETH": -1.99,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:45:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.08,
+    "GOLD": -0.02,
+    "SP500": -0.05,
+    "NASDAQ": -0.14,
+    "BTC": -2.57,
+    "ETH": -2.42,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:50:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.08,
+    "GOLD": -0.02,
+    "SP500": -0.04,
+    "NASDAQ": -0.07,
+    "BTC": -2.16,
+    "ETH": -2.27,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T13:55:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.07,
+    "WTI": 0.11,
+    "GOLD": -0.02,
+    "SP500": -0.03,
+    "NASDAQ": -0.06,
+    "BTC": -1.2,
+    "ETH": -1.22,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:00:45Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.07,
+    "GOLD": -0.02,
+    "SP500": -0.06,
+    "NASDAQ": -0.09,
+    "BTC": -1.01,
+    "ETH": -1.26,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:05:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.03,
+    "GOLD": -0.01,
+    "SP500": -0.05,
+    "NASDAQ": -0.08,
+    "BTC": -1.59,
+    "ETH": -1.04,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:10:33Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.02,
+    "GOLD": -0.01,
+    "SP500": 0.04,
+    "NASDAQ": -0.02,
+    "BTC": -1.4,
+    "ETH": -0.82,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:15:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.05,
+    "WTI": 0.07,
+    "GOLD": -0.01,
+    "SP500": 0.08,
+    "NASDAQ": 0.05,
+    "BTC": -1.31,
+    "ETH": -0.52,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:20:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.01,
+    "WTI": 0.02,
+    "GOLD": -0.01,
+    "SP500": 0.05,
+    "NASDAQ": 0.03,
+    "BTC": -1.32,
+    "ETH": -0.45,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:25:28Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.01,
+    "GOLD": 0.02,
+    "SP500": 0.14,
+    "NASDAQ": 0.23,
+    "BTC": -1.25,
+    "ETH": -0.24,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:30:42Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": -0.0,
+    "GOLD": 0.02,
+    "SP500": 0.23,
+    "NASDAQ": 0.35,
+    "BTC": -1.54,
+    "ETH": -0.25,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:35:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": -0.01,
+    "GOLD": 0.03,
+    "SP500": 0.22,
+    "NASDAQ": 0.33,
+    "BTC": -0.49,
+    "ETH": 0.58,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:40:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.0,
+    "GOLD": 0.07,
+    "SP500": 0.37,
+    "NASDAQ": 0.66,
+    "BTC": 1.06,
+    "ETH": 1.65,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:45:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.0,
+    "GOLD": 0.09,
+    "SP500": 0.51,
+    "NASDAQ": 0.89,
+    "BTC": 0.69,
+    "ETH": 1.29,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:50:29Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.04,
+    "GOLD": 0.07,
+    "SP500": 0.46,
+    "NASDAQ": 0.87,
+    "BTC": 0.54,
+    "ETH": 1.39,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T14:55:25Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": -0.02,
+    "WTI": -0.05,
+    "GOLD": 0.07,
+    "SP500": 0.47,
+    "NASDAQ": 0.84,
+    "BTC": -0.36,
+    "ETH": 0.52,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:00:49Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.0,
+    "WTI": -0.01,
+    "GOLD": 0.07,
+    "SP500": 0.44,
+    "NASDAQ": 0.75,
+    "BTC": -0.16,
+    "ETH": 0.53,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:05:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.01,
+    "GOLD": 0.06,
+    "SP500": 0.36,
+    "NASDAQ": 0.58,
+    "BTC": 0.06,
+    "ETH": 0.23,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 0,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:10:35Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.01,
+    "GOLD": 0.06,
+    "SP500": 0.37,
+    "NASDAQ": 0.58,
+    "BTC": 0.08,
+    "ETH": 0.51,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:15:39Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.04,
+    "GOLD": 0.05,
+    "SP500": 0.32,
+    "NASDAQ": 0.48,
+    "BTC": -0.02,
+    "ETH": 0.06,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:20:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.02,
+    "GOLD": 0.02,
+    "SP500": 0.42,
+    "NASDAQ": 0.55,
+    "BTC": 0.52,
+    "ETH": 0.52,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:25:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": 0.02,
+    "GOLD": 0.01,
+    "SP500": 0.36,
+    "NASDAQ": 0.39,
+    "BTC": 0.81,
+    "ETH": 0.53,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 2,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:30:38Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.04,
+    "GOLD": 0.01,
+    "SP500": 0.25,
+    "NASDAQ": 0.25,
+    "BTC": 1.8,
+    "ETH": 1.03,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 4,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:35:23Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.03,
+    "GOLD": 0.01,
+    "SP500": 0.27,
+    "NASDAQ": 0.31,
+    "BTC": 1.15,
+    "ETH": 0.46,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:40:33Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.06,
+    "GOLD": -0.01,
+    "SP500": 0.1,
+    "NASDAQ": 0.09,
+    "BTC": 0.87,
+    "ETH": 0.31,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:45:31Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.04,
+    "GOLD": -0.01,
+    "SP500": -0.02,
+    "NASDAQ": -0.15,
+    "BTC": 0.94,
+    "ETH": 0.29,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:50:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.03,
+    "GOLD": 0.02,
+    "SP500": 0.05,
+    "NASDAQ": -0.06,
+    "BTC": 1.05,
+    "ETH": 0.53,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 3,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T15:55:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.04,
+    "WTI": 0.07,
+    "GOLD": 0.01,
+    "SP500": 0.03,
+    "NASDAQ": -0.06,
+    "BTC": 1.36,
+    "ETH": 0.78,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T16:00:46Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": 0.03,
+    "GOLD": 0.02,
+    "SP500": -0.0,
+    "NASDAQ": -0.03,
+    "BTC": 0.91,
+    "ETH": 0.81,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T16:05:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.0,
+    "GOLD": 0.03,
+    "SP500": 0.14,
+    "NASDAQ": 0.23,
+    "BTC": 1.29,
+    "ETH": 1.32,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T16:10:32Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.01,
+    "WTI": -0.01,
+    "GOLD": 0.05,
+    "SP500": 0.08,
+    "NASDAQ": 0.11,
+    "BTC": 0.66,
+    "ETH": 1.0,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T16:15:27Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.04,
+    "GOLD": 0.12,
+    "SP500": 0.07,
+    "NASDAQ": 0.13,
+    "BTC": 1.22,
+    "ETH": 1.79,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T16:20:30Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.02,
+    "WTI": -0.03,
+    "GOLD": 0.11,
+    "SP500": 0.06,
+    "NASDAQ": 0.18,
+    "BTC": 1.28,
+    "ETH": 1.61,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  },
+  {
+   "ts": "2026-12-06T16:25:24Z",
+   "mode": "live",
+   "moves": {
+    "BRENT": 0.06,
+    "WTI": 0.0,
+    "GOLD": 0.11,
+    "SP500": 0.05,
+    "NASDAQ": 0.13,
+    "BTC": 0.95,
+    "ETH": 1.61,
+    "VIX": 0.0,
+    "DXY": 0.0
+   },
+   "tiers": {},
+   "head_n": 1,
+   "movers": 0,
+   "degraded": [
+    "yahoo_BRENT",
+    "yahoo_DXY",
+    "yahoo_GOLD",
+    "yahoo_NASDAQ",
+    "yahoo_SP500",
+    "yahoo_WTI"
+   ]
+  }
+ ]
+}

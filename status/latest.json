@@ -1,0 +1,554 @@
+{
+ "v": 1,
+ "updated": "2026-12-06T16:25:24Z",
+ "mode": "live",
+ "fire_enabled": true,
+ "instruments": [
+  {
+   "key": "BRENT",
+   "name": "Brent",
+   "px": 91.5,
+   "ch24": 0.4390779363337094,
+   "m60": 0.05905124335674472,
+   "m240": 0.17407297927547472,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "WTI",
+   "name": "WTI",
+   "px": 83.287,
+   "ch24": 0.48743409384313097,
+   "m60": 0.0,
+   "m240": 0.16355786460777733,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "GOLD",
+   "name": "Zlato",
+   "px": 3799.0,
+   "ch24": 0.34602076124568004,
+   "m60": 0.11067776957942588,
+   "m240": 0.17931543694953422,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "SP500",
+   "name": "SP500",
+   "px": 7317.9,
+   "ch24": 1.105292971718308,
+   "m60": 0.05469038406322735,
+   "m240": 0.6644106965995267,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "NASDAQ",
+   "name": "Nasdaq",
+   "px": 27071.0,
+   "ch24": 1.732431416760627,
+   "m60": 0.12945702026927464,
+   "m240": 1.0187327412493508,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "BTC",
+   "name": "BTC",
+   "px": 46787.0,
+   "ch24": 10.219322009941333,
+   "m60": 0.94936026064254,
+   "m240": 3.070958077236585,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "ETH",
+   "name": "ETH",
+   "px": 1456.7,
+   "ch24": 13.17690933105431,
+   "m60": 1.611328125,
+   "m240": 3.136505239308973,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "VIX",
+   "name": "VIX",
+   "px": 20.0,
+   "ch24": 0.0,
+   "m60": 0.0,
+   "m240": 0.0,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-bafer"
+  },
+  {
+   "key": "DXY",
+   "name": "DXY",
+   "px": 97.15,
+   "ch24": 0.0,
+   "m60": 0.0,
+   "m240": 0.0,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-bafer"
+  },
+  {
+   "key": "OVX",
+   "name": "OVX",
+   "px": 41.45000076293945,
+   "ch24": null,
+   "m60": null,
+   "m240": null,
+   "stale": true,
+   "hot": false,
+   "provider": "yahoo"
+  },
+  {
+   "key": "GVZ",
+   "name": "GVZ",
+   "px": 30.260000228881836,
+   "ch24": null,
+   "m60": null,
+   "m240": null,
+   "stale": true,
+   "hot": false,
+   "provider": "yahoo"
+  }
+ ],
+ "themes": {
+  "CRYPTO": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "EQUITY": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "GOLD": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "OIL": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  }
+ },
+ "events": [
+  {
+   "id": "EV-20261205T1730Z-CRYPTO",
+   "ts": "2026-12-05T17:30:38Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC +4,0%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261205T1310Z-CRYPTO",
+   "ts": "2026-12-05T13:10:36Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -4,8%/60m, ETH -8,4%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261204T2310Z-CRYPTO",
+   "ts": "2026-12-04T23:10:32Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -10,2%/60m, ETH -9,4%/60m | ocena 3,0 (P 2,0, PX 1,0) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261204T1410Z-GOLD",
+   "ts": "2026-12-04T14:10:31Z",
+   "theme": "GOLD",
+   "tier": "N2",
+   "text": "N2 GOLD | Zlato +2,5%/60m | ocena 3,0 (P 2,0, PX 1,0) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261204T0300Z-EQUITY",
+   "ts": "2026-12-04T03:00:47Z",
+   "theme": "EQUITY",
+   "tier": "N2",
+   "text": "N2 EQUITY | Nasdaq -1,6%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (limit po danu)",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261203T1605Z-CRYPTO",
+   "ts": "2026-12-03T16:05:37Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC +4,1%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261203T1225Z-GOLD",
+   "ts": "2026-12-03T12:25:26Z",
+   "theme": "GOLD",
+   "tier": "N2",
+   "text": "N2 GOLD | Zlato +0,4%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (razmak manji od 20 min)",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261203T1210Z-CRYPTO",
+   "ts": "2026-12-03T12:10:30Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -2,4%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261203T0955Z-CRYPTO",
+   "ts": "2026-12-03T09:55:32Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -5,6%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak okinut",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261127T1500Z-CRYPTO",
+   "ts": "2026-11-27T15:00:49Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -4,0%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261125T1720Z-GOLD",
+   "ts": "2026-11-25T17:20:34Z",
+   "theme": "GOLD",
+   "tier": "N2",
+   "text": "N2 GOLD | Zlato +1,7%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261125T1720Z-EQUITY",
+   "ts": "2026-11-25T17:20:34Z",
+   "theme": "EQUITY",
+   "tier": "N2",
+   "text": "N2 EQUITY | SP500 +1,6%/60m, Nasdaq +2,2%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261125T1340Z-GOLD",
+   "ts": "2026-11-25T13:40:32Z",
+   "theme": "GOLD",
+   "tier": "N2",
+   "text": "N2 GOLD | Zlato -1,3%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261124T1550Z-GOLD",
+   "ts": "2026-11-24T15:50:30Z",
+   "theme": "GOLD",
+   "tier": "N2",
+   "text": "N2 GOLD | Zlato -1,3%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261123T1420Z-CRYPTO",
+   "ts": "2026-11-23T14:20:31Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | ETH +5,8%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261123T1408Z-GOLD",
+   "ts": "2026-11-23T14:08:34Z",
+   "theme": "GOLD",
+   "tier": "N2",
+   "text": "N2 GOLD | Zlato +1,3%/60m | ocena 5,0 (P 2,0, X 1,5, M 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261123T1400Z-EQUITY",
+   "ts": "2026-11-23T14:00:54Z",
+   "theme": "EQUITY",
+   "tier": "N3",
+   "text": "N3 EQUITY | SP500 +1,3%/60m, Nasdaq +2,9%/60m | ocena 5,0 (P 1,0, PX 1,0, X 1,5, M 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261123T0120Z-GOLD",
+   "ts": "2026-11-23T01:20:30Z",
+   "theme": "GOLD",
+   "tier": "N2",
+   "text": "N2 GOLD | Zlato +1,3%/60m | ocena 3,5 (P 2,0, M 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261121T0710Z-CRYPTO",
+   "ts": "2026-11-21T07:10:30Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC +5,1%/60m, ETH +5,4%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  },
+  {
+   "id": "EV-20261121T0415Z-CRYPTO",
+   "ts": "2026-11-21T04:15:28Z",
+   "theme": "CRYPTO",
+   "tier": "N2",
+   "text": "N2 CRYPTO | BTC -4,4%/60m | ocena 3,5 (P 2,0, X 1,5) | mozak se NE okida (fire_enabled=false (senka))",
+   "scheduled": false
+  }
+ ],
+ "sources": {
+  "hl_ctx_main": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "hl_ctx_xyz": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "hl_candles_BRENT": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "yahoo_BRENT": {
+   "ok": false,
+   "fails": 139,
+   "last_ok": "2026-12-06T04:55:25Z"
+  },
+  "hl_candles_WTI": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "yahoo_WTI": {
+   "ok": false,
+   "fails": 139,
+   "last_ok": "2026-12-06T04:55:25Z"
+  },
+  "hl_candles_GOLD": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "yahoo_GOLD": {
+   "ok": false,
+   "fails": 139,
+   "last_ok": "2026-12-06T04:55:25Z"
+  },
+  "hl_candles_SP500": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "yahoo_SP500": {
+   "ok": false,
+   "fails": 139,
+   "last_ok": "2026-12-06T04:55:25Z"
+  },
+  "hl_candles_NASDAQ": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "yahoo_NASDAQ": {
+   "ok": false,
+   "fails": 139,
+   "last_ok": "2026-12-06T04:55:25Z"
+  },
+  "hl_candles_BTC": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "yahoo_BTC": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "hl_candles_ETH": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "yahoo_ETH": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "yahoo_VIX": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "yahoo_DXY": {
+   "ok": false,
+   "fails": 139,
+   "last_ok": "2026-12-06T04:55:25Z"
+  },
+  "gnews_0": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "gnews_1": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "gnews_2": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "gnews_3": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "rss_BBC": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "rss_Al Jazeera": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "official_Federal Reserve": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "official_EIA": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "polymarket": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "hl_vol_BRENT": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T14:25:30Z"
+  },
+  "hl_vol_WTI": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T14:25:30Z"
+  },
+  "hl_vol_GOLD": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T14:25:30Z"
+  },
+  "hl_vol_SP500": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T14:25:30Z"
+  },
+  "hl_vol_NASDAQ": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T14:25:30Z"
+  },
+  "hl_vol_BTC": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T14:25:30Z"
+  },
+  "hl_vol_ETH": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T14:25:30Z"
+  },
+  "yahoo_OVX": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "yahoo_GVZ": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "rss_Guardian": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "rss_France 24": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "rss_CNBC": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "rss_OilPrice": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "rss_NPR": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "rss_Kyiv Independent": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "rss_MarketWatch": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "official_State Department": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  },
+  "official_Bank of England": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2026-12-06T16:25:25Z"
+  }
+ },
+ "heartbeat": {
+  "ts": "2026-12-06T16:25:24Z",
+  "interval_min": 5
+ },
+ "scheduled": [],
+ "degraded": [
+  "yahoo_BRENT",
+  "yahoo_DXY",
+  "yahoo_GOLD",
+  "yahoo_NASDAQ",
+  "yahoo_SP500",
+  "yahoo_WTI"
+ ],
+ "headlines_scored": 1
+}
