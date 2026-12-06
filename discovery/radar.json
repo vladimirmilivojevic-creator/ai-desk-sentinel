@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-05T08:26:07Z",
+ "generated_utc": "2026-12-06T08:10:16Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -14,29 +14,29 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "SHIBUSDT",
-     "symbol": "kSHIB",
-     "score": -0.026555,
-     "px": 0.0,
-     "atr_pct": 5.44,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "POLUSDT",
-     "symbol": "POL",
-     "score": -0.030124,
-     "px": 0.0756,
-     "atr_pct": 4.94,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "ALGOUSDT",
      "symbol": "ALGO",
      "score": -0.035353,
      "px": 0.0786,
      "atr_pct": 6.33,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "USUALUSDT",
+     "symbol": "USUAL",
+     "score": -0.036284,
+     "px": 0.0115,
+     "atr_pct": 9.79,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "DOTUSDT",
+     "symbol": "DOT",
+     "score": -0.038356,
+     "px": 0.632,
+     "atr_pct": 6.59,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -72,73 +72,107 @@
    }
   },
   {
-   "rule": "alts:SPIKE_DN:7d:short",
-   "status": "nagovestaj",
+   "rule": "alts:SPIKE_UP:3d:short",
+   "status": "kandidat",
    "universe": "alts",
-   "family": "SPIKE_DN",
+   "family": "SPIKE_UP",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-04",
-   "valid_from_utc": "2026-12-05T00:00:00Z",
-   "valid_until_utc": "2026-12-06T06:00:00Z",
-   "hold_hours": 168,
+   "signal_date": "2026-12-05",
+   "valid_from_utc": "2026-12-06T00:00:00Z",
+   "valid_until_utc": "2026-12-07T06:00:00Z",
+   "hold_hours": 72,
    "picks": [
     {
-     "ticker": "XPLUSDT",
-     "symbol": "XPL",
-     "score": 4.1068,
-     "px": 0.0301,
-     "atr_pct": 15.28,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "DOTUSDT",
-     "symbol": "DOT",
-     "score": 3.9818,
-     "px": 0.508,
-     "atr_pct": 10.55,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "AEROUSDT",
-     "symbol": "AERO",
-     "score": 3.1682,
-     "px": 0.3114,
-     "atr_pct": 10.73,
+     "ticker": "ZKUSDT",
+     "symbol": "ZK",
+     "score": 5.615,
+     "px": 0.0063,
+     "atr_pct": 10.77,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
    ],
    "forward": {
-    "n": 6,
-    "mean": 20.899,
-    "t": 5.78,
-    "abs_mean": 31.1227,
-    "stress_mean": 20.629,
-    "median": 17.5631,
-    "mean_ex_best": 18.0411,
-    "sim_n": 6,
-    "sim_mean": 27.2492,
+    "n": 9,
+    "mean": 8.1009,
+    "t": 1.99,
+    "abs_mean": 13.9747,
+    "stress_mean": 7.8309,
+    "median": 7.6341,
+    "mean_ex_best": 6.3136,
+    "sim_n": 9,
+    "sim_mean": 5.2585,
+    "pending": 2
+   },
+   "study": {
+    "n": 322,
+    "mean": 1.9137,
+    "median": 2.7414,
+    "mean_ex_best": 1.8051,
+    "t": 3.99,
+    "p": 7e-05,
+    "t_train": 4.79,
+    "t_test": 1.1,
+    "recent_mean": 4.4572,
+    "stress_mean": 1.6437,
+    "abs_mean": 2.3721,
+    "fdr": true,
+    "exec_n": 28,
+    "exec_mean": -4.875,
+    "exec_t": -1.07
+   }
+  },
+  {
+   "rule": "alts:SPIKE_UP:7d:short",
+   "status": "kandidat",
+   "universe": "alts",
+   "family": "SPIKE_UP",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-12-05",
+   "valid_from_utc": "2026-12-06T00:00:00Z",
+   "valid_until_utc": "2026-12-07T06:00:00Z",
+   "hold_hours": 168,
+   "picks": [
+    {
+     "ticker": "ZKUSDT",
+     "symbol": "ZK",
+     "score": 5.615,
+     "px": 0.0063,
+     "atr_pct": 10.77,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 8,
+    "mean": 7.7076,
+    "t": 1.37,
+    "abs_mean": 15.788,
+    "stress_mean": 7.4376,
+    "median": 2.9527,
+    "mean_ex_best": 4.0526,
+    "sim_n": 8,
+    "sim_mean": 3.9976,
     "pending": 3
    },
    "study": {
-    "n": 273,
-    "mean": 2.6986,
-    "median": 6.0942,
-    "mean_ex_best": 2.4187,
-    "t": 2.11,
-    "p": 0.03486,
-    "t_train": 0.88,
-    "t_test": 2.72,
-    "recent_mean": 6.567,
-    "stress_mean": 2.4286,
-    "abs_mean": 0.9423,
-    "fdr": false,
-    "exec_n": 7,
-    "exec_mean": -2.2809,
-    "exec_t": -0.44
+    "n": 321,
+    "mean": 1.9902,
+    "median": 3.6439,
+    "mean_ex_best": 1.8608,
+    "t": 3.25,
+    "p": 0.00115,
+    "t_train": 2.46,
+    "t_test": 2.12,
+    "recent_mean": 6.6251,
+    "stress_mean": 1.7202,
+    "abs_mean": 2.2969,
+    "fdr": true,
+    "exec_n": 28,
+    "exec_mean": -3.9627,
+    "exec_t": -0.65
    }
   },
   {
@@ -839,216 +873,6 @@
     "exec_n": 78,
     "exec_mean": -1.5604,
     "exec_t": -0.68
-   }
-  },
-  {
-   "rule": "crypto:SPIKE_DN:14d:short",
-   "status": "kandidat",
-   "universe": "crypto",
-   "family": "SPIKE_DN",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-04",
-   "valid_from_utc": "2026-12-05T00:00:00Z",
-   "valid_until_utc": "2026-12-06T06:00:00Z",
-   "hold_hours": 336,
-   "picks": [
-    {
-     "ticker": "SOLUSDT",
-     "symbol": "SOL",
-     "score": 3.1637,
-     "px": 57.61,
-     "atr_pct": 9.22,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "BNBUSDT",
-     "symbol": "BNB",
-     "score": 3.1415,
-     "px": 430.47,
-     "atr_pct": 7.92,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "FILUSDT",
-     "symbol": "FIL",
-     "score": 3.0012,
-     "px": 0.397,
-     "atr_pct": 12.38,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 3,
-    "mean": 12.0839,
-    "t": 0.97,
-    "abs_mean": 20.1263,
-    "stress_mean": 11.8139,
-    "median": 5.9775,
-    "mean_ex_best": null,
-    "sim_n": 3,
-    "sim_mean": -3.3082,
-    "pending": 3
-   },
-   "study": {
-    "n": 69,
-    "mean": 10.3961,
-    "median": 12.1051,
-    "mean_ex_best": 9.4322,
-    "t": 3.86,
-    "p": 0.00011,
-    "t_train": 1.46,
-    "t_test": 5.09,
-    "recent_mean": 20.6229,
-    "stress_mean": 10.1261,
-    "abs_mean": 9.4027,
-    "fdr": true,
-    "exec_n": 25,
-    "exec_mean": 5.0681,
-    "exec_t": 1.14
-   }
-  },
-  {
-   "rule": "crypto:SPIKE_DN:28d:short",
-   "status": "nagovestaj",
-   "universe": "crypto",
-   "family": "SPIKE_DN",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-04",
-   "valid_from_utc": "2026-12-05T00:00:00Z",
-   "valid_until_utc": "2026-12-06T06:00:00Z",
-   "hold_hours": 672,
-   "picks": [
-    {
-     "ticker": "SOLUSDT",
-     "symbol": "SOL",
-     "score": 3.1637,
-     "px": 57.61,
-     "atr_pct": 9.22,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "BNBUSDT",
-     "symbol": "BNB",
-     "score": 3.1415,
-     "px": 430.47,
-     "atr_pct": 7.92,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "FILUSDT",
-     "symbol": "FIL",
-     "score": 3.0012,
-     "px": 0.397,
-     "atr_pct": 12.38,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 1,
-    "mean": 11.5706,
-    "t": null,
-    "abs_mean": 25.3681,
-    "stress_mean": 11.3006,
-    "median": 11.5706,
-    "mean_ex_best": null,
-    "sim_n": 1,
-    "sim_mean": 25.3681,
-    "pending": 4
-   },
-   "study": {
-    "n": 36,
-    "mean": 17.8236,
-    "median": 19.6162,
-    "mean_ex_best": 16.3448,
-    "t": 3.33,
-    "p": 0.00087,
-    "t_train": 1.66,
-    "t_test": 4.21,
-    "recent_mean": 24.031,
-    "stress_mean": 17.5536,
-    "abs_mean": 10.3585,
-    "fdr": true,
-    "exec_n": 11,
-    "exec_mean": 4.4746,
-    "exec_t": 1.16
-   }
-  },
-  {
-   "rule": "crypto:SPIKE_DN:7d:short",
-   "status": "nagovestaj",
-   "universe": "crypto",
-   "family": "SPIKE_DN",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-04",
-   "valid_from_utc": "2026-12-05T00:00:00Z",
-   "valid_until_utc": "2026-12-06T06:00:00Z",
-   "hold_hours": 168,
-   "picks": [
-    {
-     "ticker": "SOLUSDT",
-     "symbol": "SOL",
-     "score": 3.1637,
-     "px": 57.61,
-     "atr_pct": 9.22,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "BNBUSDT",
-     "symbol": "BNB",
-     "score": 3.1415,
-     "px": 430.47,
-     "atr_pct": 7.92,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "FILUSDT",
-     "symbol": "FIL",
-     "score": 3.0012,
-     "px": 0.397,
-     "atr_pct": 12.38,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 3,
-    "mean": 7.3979,
-    "t": 0.71,
-    "abs_mean": 15.1483,
-    "stress_mean": 7.1279,
-    "median": -1.5976,
-    "mean_ex_best": null,
-    "sim_n": 3,
-    "sim_mean": -4.498,
-    "pending": 3
-   },
-   "study": {
-    "n": 129,
-    "mean": 4.9557,
-    "median": 6.3593,
-    "mean_ex_best": 4.4363,
-    "t": 2.45,
-    "p": 0.01429,
-    "t_train": 0.78,
-    "t_test": 2.68,
-    "recent_mean": 10.0492,
-    "stress_mean": 4.6857,
-    "abs_mean": 3.9444,
-    "fdr": true,
-    "exec_n": 49,
-    "exec_mean": 0.5856,
-    "exec_t": 0.17
    }
   }
  ]
