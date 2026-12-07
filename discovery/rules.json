@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-06T12:24:49Z",
+ "updated_utc": "2026-12-07T08:56:03Z",
  "rules": {
   "stocks:SPIKE_UP:10d:long": {
    "universe": "stocks",
@@ -100,15 +100,15 @@
     ]
    ],
    "forward": {
-    "n": 8,
-    "mean": 1.4103,
-    "t": 1.2,
-    "abs_mean": 8.6218,
-    "stress_mean": 1.1403,
-    "median": 0.3324,
-    "mean_ex_best": 0.6746,
-    "sim_n": 8,
-    "sim_mean": 6.2563,
+    "n": 9,
+    "mean": -1.2221,
+    "t": -0.43,
+    "abs_mean": 6.736,
+    "stress_mean": -1.4921,
+    "median": -0.0386,
+    "mean_ex_best": -2.1949,
+    "sim_n": 9,
+    "sim_mean": 4.1912,
     "pending": 1
    }
   },
@@ -368,16 +368,16 @@
     ]
    ],
    "forward": {
-    "n": 8,
-    "mean": 3.2695,
-    "t": 3.27,
-    "abs_mean": -3.942,
-    "stress_mean": 2.9995,
-    "median": 2.9699,
-    "mean_ex_best": 2.6289,
-    "sim_n": 8,
-    "sim_mean": -4.6577,
-    "pending": 1
+    "n": 9,
+    "mean": 2.5081,
+    "t": 2.15,
+    "abs_mean": -5.45,
+    "stress_mean": 2.2381,
+    "median": 2.8166,
+    "mean_ex_best": 1.8525,
+    "sim_n": 9,
+    "sim_mean": -5.2101,
+    "pending": 0
    }
   },
   "crypto:LOWVOL:1w:short": {
@@ -418,15 +418,15 @@
     ]
    ],
    "forward": {
-    "n": 8,
-    "mean": 1.4628,
-    "t": 1.06,
-    "abs_mean": 8.6744,
-    "stress_mean": 1.1928,
-    "median": 1.3173,
-    "mean_ex_best": 0.7117,
-    "sim_n": 8,
-    "sim_mean": 5.2983,
+    "n": 9,
+    "mean": 0.4766,
+    "t": 0.3,
+    "abs_mean": 8.4347,
+    "stress_mean": 0.2066,
+    "median": 0.5623,
+    "mean_ex_best": -0.304,
+    "sim_n": 9,
+    "sim_mean": 5.1174,
     "pending": 1
    }
   },
@@ -927,14 +927,14 @@
    ],
    "forward": {
     "n": 9,
-    "mean": 8.1009,
-    "t": 1.99,
-    "abs_mean": 13.9747,
-    "stress_mean": 7.8309,
-    "median": 7.6341,
-    "mean_ex_best": 6.3136,
+    "mean": 4.9912,
+    "t": 1.06,
+    "abs_mean": 10.4946,
+    "stress_mean": 4.7212,
+    "median": 6.4375,
+    "mean_ex_best": 2.8153,
     "sim_n": 9,
-    "sim_mean": 5.2585,
+    "sim_mean": 2.5918,
     "pending": 2
    }
   },
@@ -1013,7 +1013,7 @@
     "mean_ex_best": 4.0526,
     "sim_n": 8,
     "sim_mean": 3.9976,
-    "pending": 3
+    "pending": 4
    }
   },
   "alts:SPIKE_DN:7d:short": {

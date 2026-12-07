@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T12:24:49Z",
+ "generated_utc": "2026-12-07T08:56:03Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -23,20 +23,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "DOTUSDT",
-     "symbol": "DOT",
-     "score": -0.038356,
-     "px": 0.632,
-     "atr_pct": 6.59,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "MORPHOUSDT",
      "symbol": "MORPHO",
      "score": -0.039552,
      "px": 1.532,
      "atr_pct": 6.91,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "CRVUSDT",
+     "symbol": "CRV",
+     "score": -0.042601,
+     "px": 0.1701,
+     "atr_pct": 7.8,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -78,31 +78,31 @@
    "family": "SPIKE_UP",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-05",
-   "valid_from_utc": "2026-12-06T00:00:00Z",
-   "valid_until_utc": "2026-12-07T06:00:00Z",
+   "signal_date": "2026-12-06",
+   "valid_from_utc": "2026-12-07T00:00:00Z",
+   "valid_until_utc": "2026-12-08T06:00:00Z",
    "hold_hours": 72,
    "picks": [
     {
-     "ticker": "ZKUSDT",
-     "symbol": "ZK",
-     "score": 5.615,
-     "px": 0.0063,
-     "atr_pct": 10.77,
+     "ticker": "METUSDT",
+     "symbol": "MET",
+     "score": 3.3106,
+     "px": 0.1563,
+     "atr_pct": 15.02,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 9,
-    "mean": 8.1009,
-    "t": 1.99,
-    "abs_mean": 13.9747,
-    "stress_mean": 7.8309,
-    "median": 7.6341,
-    "mean_ex_best": 6.3136,
+    "mean": 4.9912,
+    "t": 1.06,
+    "abs_mean": 10.4946,
+    "stress_mean": 4.7212,
+    "median": 6.4375,
+    "mean_ex_best": 2.8153,
     "sim_n": 9,
-    "sim_mean": 5.2585,
+    "sim_mean": 2.5918,
     "pending": 2
    },
    "study": {
@@ -130,17 +130,17 @@
    "family": "SPIKE_UP",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-05",
-   "valid_from_utc": "2026-12-06T00:00:00Z",
-   "valid_until_utc": "2026-12-07T06:00:00Z",
+   "signal_date": "2026-12-06",
+   "valid_from_utc": "2026-12-07T00:00:00Z",
+   "valid_until_utc": "2026-12-08T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "ZKUSDT",
-     "symbol": "ZK",
-     "score": 5.615,
-     "px": 0.0063,
-     "atr_pct": 10.77,
+     "ticker": "METUSDT",
+     "symbol": "MET",
+     "score": 3.3106,
+     "px": 0.1563,
+     "atr_pct": 15.02,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -155,7 +155,7 @@
     "mean_ex_best": 4.0526,
     "sim_n": 8,
     "sim_mean": 3.9976,
-    "pending": 3
+    "pending": 4
    },
    "study": {
     "n": 321,
@@ -182,49 +182,49 @@
    "family": "BRK20",
    "kind": "rank",
    "side": "short",
-   "signal_date": "2026-11-29",
-   "valid_from_utc": "2026-11-30T00:00:00Z",
-   "valid_until_utc": "2026-12-01T06:00:00Z",
+   "signal_date": "2026-12-06",
+   "valid_from_utc": "2026-12-07T00:00:00Z",
+   "valid_until_utc": "2026-12-08T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
-     "score": -0.677824,
-     "px": 0.0154,
-     "atr_pct": 23.7,
+     "score": -0.842672,
+     "px": 0.0073,
+     "atr_pct": 58.12,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
-     "ticker": "TRUMPUSDT",
-     "symbol": "TRUMP",
-     "score": -0.378497,
-     "px": 0.711,
-     "atr_pct": 11.28,
+     "ticker": "ZROUSDT",
+     "symbol": "ZRO",
+     "score": -0.524265,
+     "px": 0.696,
+     "atr_pct": 18.46,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
-     "ticker": "ARBUSDT",
-     "symbol": "ARB",
-     "score": -0.369926,
-     "px": 0.1102,
-     "atr_pct": 7.45,
+     "ticker": "FETUSDT",
+     "symbol": "FET",
+     "score": -0.293942,
+     "px": 0.0944,
+     "atr_pct": 12.24,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
    ],
    "forward": {
-    "n": 8,
-    "mean": 1.4103,
-    "t": 1.2,
-    "abs_mean": 8.6218,
-    "stress_mean": 1.1403,
-    "median": 0.3324,
-    "mean_ex_best": 0.6746,
-    "sim_n": 8,
-    "sim_mean": 6.2563,
+    "n": 9,
+    "mean": -1.2221,
+    "t": -0.43,
+    "abs_mean": 6.736,
+    "stress_mean": -1.4921,
+    "median": -0.0386,
+    "mean_ex_best": -2.1949,
+    "sim_n": 9,
+    "sim_mean": 4.1912,
     "pending": 1
    },
    "study": {
@@ -462,49 +462,49 @@
    "family": "LOWVOL",
    "kind": "rank",
    "side": "short",
-   "signal_date": "2026-11-29",
-   "valid_from_utc": "2026-11-30T00:00:00Z",
-   "valid_until_utc": "2026-12-01T06:00:00Z",
+   "signal_date": "2026-12-06",
+   "valid_from_utc": "2026-12-07T00:00:00Z",
+   "valid_until_utc": "2026-12-08T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
+     "ticker": "STRKUSDT",
+     "symbol": "STRK",
+     "score": -0.16703,
+     "px": 0.0584,
+     "atr_pct": 12.53,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
-     "score": -0.073416,
-     "px": 0.0154,
-     "atr_pct": 23.7,
+     "score": -0.085943,
+     "px": 0.0073,
+     "atr_pct": 58.12,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
      "ticker": "ZROUSDT",
      "symbol": "ZRO",
-     "score": -0.060937,
-     "px": 1.14,
-     "atr_pct": 11.73,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "NEARUSDT",
-     "symbol": "NEAR",
-     "score": -0.059584,
-     "px": 2.962,
-     "atr_pct": 9.21,
+     "score": -0.064772,
+     "px": 0.696,
+     "atr_pct": 18.46,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
    ],
    "forward": {
-    "n": 8,
-    "mean": 1.4628,
-    "t": 1.06,
-    "abs_mean": 8.6744,
-    "stress_mean": 1.1928,
-    "median": 1.3173,
-    "mean_ex_best": 0.7117,
-    "sim_n": 8,
-    "sim_mean": 5.2983,
+    "n": 9,
+    "mean": 0.4766,
+    "t": 0.3,
+    "abs_mean": 8.4347,
+    "stress_mean": 0.2066,
+    "median": 0.5623,
+    "mean_ex_best": -0.304,
+    "sim_n": 9,
+    "sim_mean": 5.1174,
     "pending": 1
    },
    "study": {
