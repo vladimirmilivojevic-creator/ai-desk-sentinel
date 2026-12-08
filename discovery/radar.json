@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T08:56:03Z",
+ "generated_utc": "2026-12-08T10:03:49Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -32,11 +32,11 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "CRVUSDT",
-     "symbol": "CRV",
-     "score": -0.042601,
-     "px": 0.1701,
-     "atr_pct": 7.8,
+     "ticker": "WIFUSDT",
+     "symbol": "WIF",
+     "score": -0.040694,
+     "px": 0.1369,
+     "atr_pct": 7.49,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -69,110 +69,6 @@
     "exec_n": 38,
     "exec_mean": -1.7605,
     "exec_t": -0.93
-   }
-  },
-  {
-   "rule": "alts:SPIKE_UP:3d:short",
-   "status": "nagovestaj",
-   "universe": "alts",
-   "family": "SPIKE_UP",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-06",
-   "valid_from_utc": "2026-12-07T00:00:00Z",
-   "valid_until_utc": "2026-12-08T06:00:00Z",
-   "hold_hours": 72,
-   "picks": [
-    {
-     "ticker": "METUSDT",
-     "symbol": "MET",
-     "score": 3.3106,
-     "px": 0.1563,
-     "atr_pct": 15.02,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 9,
-    "mean": 4.9912,
-    "t": 1.06,
-    "abs_mean": 10.4946,
-    "stress_mean": 4.7212,
-    "median": 6.4375,
-    "mean_ex_best": 2.8153,
-    "sim_n": 9,
-    "sim_mean": 2.5918,
-    "pending": 2
-   },
-   "study": {
-    "n": 323,
-    "mean": 1.9631,
-    "median": 2.8266,
-    "mean_ex_best": 1.855,
-    "t": 4.09,
-    "p": 4e-05,
-    "t_train": 4.83,
-    "t_test": 1.21,
-    "recent_mean": 5.0188,
-    "stress_mean": 1.6931,
-    "abs_mean": 2.4795,
-    "fdr": true,
-    "exec_n": 64,
-    "exec_mean": -1.3028,
-    "exec_t": -0.71
-   }
-  },
-  {
-   "rule": "alts:SPIKE_UP:7d:short",
-   "status": "nagovestaj",
-   "universe": "alts",
-   "family": "SPIKE_UP",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-06",
-   "valid_from_utc": "2026-12-07T00:00:00Z",
-   "valid_until_utc": "2026-12-08T06:00:00Z",
-   "hold_hours": 168,
-   "picks": [
-    {
-     "ticker": "METUSDT",
-     "symbol": "MET",
-     "score": 3.3106,
-     "px": 0.1563,
-     "atr_pct": 15.02,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 8,
-    "mean": 7.7076,
-    "t": 1.37,
-    "abs_mean": 15.788,
-    "stress_mean": 7.4376,
-    "median": 2.9527,
-    "mean_ex_best": 4.0526,
-    "sim_n": 8,
-    "sim_mean": 3.9976,
-    "pending": 4
-   },
-   "study": {
-    "n": 321,
-    "mean": 2.019,
-    "median": 3.6526,
-    "mean_ex_best": 1.8897,
-    "t": 3.3,
-    "p": 0.00097,
-    "t_train": 2.52,
-    "t_test": 2.12,
-    "recent_mean": 6.9091,
-    "stress_mean": 1.749,
-    "abs_mean": 2.3283,
-    "fdr": true,
-    "exec_n": 63,
-    "exec_mean": -1.5929,
-    "exec_t": -0.72
    }
   },
   {
