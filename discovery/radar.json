@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T11:58:38Z",
+ "generated_utc": "2026-12-09T17:09:18Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -23,20 +23,20 @@
      "tp_pct": 36.0
     },
     {
+     "ticker": "MORPHOUSDT",
+     "symbol": "MORPHO",
+     "score": -0.039552,
+     "px": 1.532,
+     "atr_pct": 6.91,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "WIFUSDT",
      "symbol": "WIF",
      "score": -0.040694,
      "px": 0.1369,
      "atr_pct": 7.49,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "CRVUSDT",
-     "symbol": "CRV",
-     "score": -0.042601,
-     "px": 0.1701,
-     "atr_pct": 7.8,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -66,9 +66,9 @@
     "stress_mean": 1.8923,
     "abs_mean": 4.5441,
     "fdr": true,
-    "exec_n": 38,
-    "exec_mean": -1.7605,
-    "exec_t": -0.93
+    "exec_n": 5,
+    "exec_mean": -8.5499,
+    "exec_t": -1.2
    }
   },
   {
@@ -125,20 +125,20 @@
    },
    "study": {
     "n": 323,
-    "mean": 1.5486,
+    "mean": 1.5304,
     "median": 1.6532,
-    "mean_ex_best": 1.4723,
-    "t": 5.43,
+    "mean_ex_best": 1.4541,
+    "t": 5.34,
     "p": 0.0,
-    "t_train": 3.42,
-    "t_test": 4.73,
-    "recent_mean": 2.8072,
-    "stress_mean": 1.2786,
-    "abs_mean": 1.6128,
+    "t_train": 3.46,
+    "t_test": 4.46,
+    "recent_mean": 2.5242,
+    "stress_mean": 1.2604,
+    "abs_mean": 1.6378,
     "fdr": true,
     "exec_n": 323,
-    "exec_mean": 0.3727,
-    "exec_t": 1.13
+    "exec_mean": 0.4216,
+    "exec_t": 1.24
    }
   },
   {
@@ -207,8 +207,8 @@
     "abs_mean": 1.5817,
     "fdr": true,
     "exec_n": 161,
-    "exec_mean": 0.2193,
-    "exec_t": 0.28
+    "exec_mean": 0.2146,
+    "exec_t": 0.25
    }
   },
   {
@@ -277,13 +277,13 @@
     "abs_mean": 3.369,
     "fdr": true,
     "exec_n": 161,
-    "exec_mean": 0.9172,
-    "exec_t": 1.38
+    "exec_mean": 1.232,
+    "exec_t": 1.95
    }
   },
   {
    "rule": "crypto:BRK20:4w:short",
-   "status": "nagovestaj",
+   "status": "kandidat",
    "universe": "crypto",
    "family": "BRK20",
    "kind": "rank",
@@ -347,8 +347,8 @@
     "abs_mean": 4.8788,
     "fdr": true,
     "exec_n": 80,
-    "exec_mean": 0.6467,
-    "exec_t": 0.38
+    "exec_mean": 2.349,
+    "exec_t": 1.71
    }
   },
   {
@@ -373,20 +373,20 @@
      "tp_pct": 36.0
     },
     {
+     "ticker": "STRKUSDT",
+     "symbol": "STRK",
+     "score": -0.16703,
+     "px": 0.0584,
+     "atr_pct": 12.53,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
      "score": -0.085943,
      "px": 0.0073,
      "atr_pct": 58.12,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ZROUSDT",
-     "symbol": "ZRO",
-     "score": -0.064772,
-     "px": 0.696,
-     "atr_pct": 18.46,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -404,21 +404,21 @@
     "pending": 1
    },
    "study": {
-    "n": 318,
-    "mean": 1.4051,
-    "median": 1.6011,
-    "mean_ex_best": 1.3367,
-    "t": 3.58,
-    "p": 0.00034,
-    "t_train": 1.5,
-    "t_test": 4.68,
-    "recent_mean": 4.3512,
-    "stress_mean": 1.1351,
-    "abs_mean": 1.3741,
+    "n": 319,
+    "mean": 1.4085,
+    "median": 1.6092,
+    "mean_ex_best": 1.3403,
+    "t": 3.6,
+    "p": 0.00032,
+    "t_train": 1.55,
+    "t_test": 4.63,
+    "recent_mean": 4.3019,
+    "stress_mean": 1.1385,
+    "abs_mean": 1.4212,
     "fdr": true,
     "exec_n": 318,
-    "exec_mean": -0.4915,
-    "exec_t": -1.0
+    "exec_mean": -0.5265,
+    "exec_t": -1.01
    }
   },
   {
@@ -487,8 +487,8 @@
     "abs_mean": 1.3201,
     "fdr": true,
     "exec_n": 159,
-    "exec_mean": -0.0708,
-    "exec_t": -0.1
+    "exec_mean": -0.2784,
+    "exec_t": -0.4
    }
   },
   {
@@ -557,8 +557,8 @@
     "abs_mean": 3.3974,
     "fdr": true,
     "exec_n": 159,
-    "exec_mean": -0.8255,
-    "exec_t": -0.77
+    "exec_mean": -0.5561,
+    "exec_t": -0.51
    }
   },
   {
@@ -627,8 +627,8 @@
     "abs_mean": 3.7698,
     "fdr": true,
     "exec_n": 79,
-    "exec_mean": 1.1046,
-    "exec_t": 0.55
+    "exec_mean": 0.9386,
+    "exec_t": 0.46
    }
   },
   {
@@ -697,8 +697,8 @@
     "abs_mean": 3.5115,
     "fdr": true,
     "exec_n": 79,
-    "exec_mean": -3.3024,
-    "exec_t": -1.14
+    "exec_mean": -2.4368,
+    "exec_t": -1.01
    }
   }
  ]
