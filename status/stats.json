@@ -1,0 +1,448 @@
+{
+ "updated": "2026-12-12T17:55:22Z",
+ "open": 8,
+ "closed": 108,
+ "min_n": 10,
+ "stats": {
+  "EQUITY": {
+   "h4": {
+    "n": 46,
+    "mean_follow": 0.401,
+    "pos_share": 0.61,
+    "enough": true
+   },
+   "h24": {
+    "n": 46,
+    "mean_follow": 0.41,
+    "pos_share": 0.61,
+    "enough": true
+   },
+   "h72": {
+    "n": 41,
+    "mean_follow": 0.477,
+    "pos_share": 0.63,
+    "enough": true
+   }
+  },
+  "EQUITY|potvrdjeno": {
+   "h4": {
+    "n": 32,
+    "mean_follow": 0.28,
+    "pos_share": 0.56,
+    "enough": true
+   },
+   "h24": {
+    "n": 32,
+    "mean_follow": 0.545,
+    "pos_share": 0.62,
+    "enough": true
+   },
+   "h72": {
+    "n": 27,
+    "mean_follow": 1.048,
+    "pos_share": 0.7,
+    "enough": true
+   }
+  },
+  "EQUITY|sa vescu": {
+   "h4": {
+    "n": 16,
+    "mean_follow": 0.268,
+    "pos_share": 0.56,
+    "enough": true
+   },
+   "h24": {
+    "n": 16,
+    "mean_follow": 0.397,
+    "pos_share": 0.5,
+    "enough": true
+   },
+   "h72": {
+    "n": 16,
+    "mean_follow": 0.485,
+    "pos_share": 0.56,
+    "enough": true
+   }
+  },
+  "SVE|sa vescu": {
+   "h4": {
+    "n": 28,
+    "mean_follow": -0.037,
+    "pos_share": 0.43,
+    "enough": true
+   },
+   "h24": {
+    "n": 28,
+    "mean_follow": 0.521,
+    "pos_share": 0.57,
+    "enough": true
+   },
+   "h72": {
+    "n": 28,
+    "mean_follow": 0.767,
+    "pos_share": 0.61,
+    "enough": true
+   }
+  },
+  "SVE": {
+   "h4": {
+    "n": 116,
+    "mean_follow": -0.008,
+    "pos_share": 0.49,
+    "enough": true
+   },
+   "h24": {
+    "n": 116,
+    "mean_follow": 0.382,
+    "pos_share": 0.59,
+    "enough": true
+   },
+   "h72": {
+    "n": 108,
+    "mean_follow": 0.256,
+    "pos_share": 0.56,
+    "enough": true
+   }
+  },
+  "GOLD": {
+   "h4": {
+    "n": 25,
+    "mean_follow": -0.104,
+    "pos_share": 0.4,
+    "enough": true
+   },
+   "h24": {
+    "n": 25,
+    "mean_follow": 0.209,
+    "pos_share": 0.56,
+    "enough": true
+   },
+   "h72": {
+    "n": 22,
+    "mean_follow": 0.362,
+    "pos_share": 0.59,
+    "enough": true
+   }
+  },
+  "GOLD|potvrdjeno": {
+   "h4": {
+    "n": 18,
+    "mean_follow": -0.251,
+    "pos_share": 0.33,
+    "enough": true
+   },
+   "h24": {
+    "n": 18,
+    "mean_follow": -0.133,
+    "pos_share": 0.44,
+    "enough": true
+   },
+   "h72": {
+    "n": 16,
+    "mean_follow": 0.114,
+    "pos_share": 0.56,
+    "enough": true
+   }
+  },
+  "GOLD|bez vesti": {
+   "h4": {
+    "n": 19,
+    "mean_follow": 0.055,
+    "pos_share": 0.53,
+    "enough": true
+   },
+   "h24": {
+    "n": 19,
+    "mean_follow": 0.37,
+    "pos_share": 0.63,
+    "enough": true
+   },
+   "h72": {
+    "n": 16,
+    "mean_follow": 0.73,
+    "pos_share": 0.69,
+    "enough": true
+   }
+  },
+  "SVE|bez vesti": {
+   "h4": {
+    "n": 88,
+    "mean_follow": 0.002,
+    "pos_share": 0.51,
+    "enough": true
+   },
+   "h24": {
+    "n": 88,
+    "mean_follow": 0.338,
+    "pos_share": 0.6,
+    "enough": true
+   },
+   "h72": {
+    "n": 80,
+    "mean_follow": 0.078,
+    "pos_share": 0.55,
+    "enough": true
+   }
+  },
+  "OIL": {
+   "h4": {
+    "n": 17,
+    "mean_follow": 0.017,
+    "pos_share": 0.53,
+    "enough": true
+   },
+   "h24": {
+    "n": 17,
+    "mean_follow": 0.592,
+    "pos_share": 0.59,
+    "enough": true
+   },
+   "h72": {
+    "n": 17,
+    "mean_follow": 0.036,
+    "pos_share": 0.59,
+    "enough": true
+   }
+  },
+  "OIL|potvrdjeno": {
+   "h4": {
+    "n": 12,
+    "mean_follow": 0.072,
+    "pos_share": 0.5,
+    "enough": true
+   },
+   "h24": {
+    "n": 12,
+    "mean_follow": -0.114,
+    "pos_share": 0.5,
+    "enough": true
+   },
+   "h72": {
+    "n": 12,
+    "mean_follow": -1.283,
+    "pos_share": 0.5,
+    "enough": true
+   }
+  },
+  "OIL|sa vescu": {
+   "h4": {
+    "n": 6,
+    "mean_follow": -0.279,
+    "pos_share": 0.5,
+    "enough": false
+   },
+   "h24": {
+    "n": 6,
+    "mean_follow": 1.676,
+    "pos_share": 1.0,
+    "enough": false
+   },
+   "h72": {
+    "n": 6,
+    "mean_follow": 2.904,
+    "pos_share": 1.0,
+    "enough": false
+   }
+  },
+  "EQUITY|nepotvrdjeno": {
+   "h4": {
+    "n": 14,
+    "mean_follow": 0.679,
+    "pos_share": 0.71,
+    "enough": true
+   },
+   "h24": {
+    "n": 14,
+    "mean_follow": 0.102,
+    "pos_share": 0.57,
+    "enough": true
+   },
+   "h72": {
+    "n": 14,
+    "mean_follow": -0.623,
+    "pos_share": 0.5,
+    "enough": true
+   }
+  },
+  "EQUITY|bez vesti": {
+   "h4": {
+    "n": 30,
+    "mean_follow": 0.472,
+    "pos_share": 0.63,
+    "enough": true
+   },
+   "h24": {
+    "n": 30,
+    "mean_follow": 0.418,
+    "pos_share": 0.67,
+    "enough": true
+   },
+   "h72": {
+    "n": 25,
+    "mean_follow": 0.472,
+    "pos_share": 0.68,
+    "enough": true
+   }
+  },
+  "OIL|bez vesti": {
+   "h4": {
+    "n": 11,
+    "mean_follow": 0.178,
+    "pos_share": 0.55,
+    "enough": true
+   },
+   "h24": {
+    "n": 11,
+    "mean_follow": 0.002,
+    "pos_share": 0.36,
+    "enough": true
+   },
+   "h72": {
+    "n": 11,
+    "mean_follow": -1.529,
+    "pos_share": 0.36,
+    "enough": true
+   }
+  },
+  "GOLD|sa vescu": {
+   "h4": {
+    "n": 6,
+    "mean_follow": -0.606,
+    "pos_share": 0.0,
+    "enough": false
+   },
+   "h24": {
+    "n": 6,
+    "mean_follow": -0.302,
+    "pos_share": 0.33,
+    "enough": false
+   },
+   "h72": {
+    "n": 6,
+    "mean_follow": -0.618,
+    "pos_share": 0.33,
+    "enough": false
+   }
+  },
+  "OIL|nepotvrdjeno": {
+   "h4": {
+    "n": 5,
+    "mean_follow": -0.117,
+    "pos_share": 0.6,
+    "enough": false
+   },
+   "h24": {
+    "n": 5,
+    "mean_follow": 2.288,
+    "pos_share": 0.8,
+    "enough": false
+   },
+   "h72": {
+    "n": 5,
+    "mean_follow": 3.2,
+    "pos_share": 0.8,
+    "enough": false
+   }
+  },
+  "GOLD|nepotvrdjeno": {
+   "h4": {
+    "n": 7,
+    "mean_follow": 0.275,
+    "pos_share": 0.57,
+    "enough": false
+   },
+   "h24": {
+    "n": 7,
+    "mean_follow": 1.086,
+    "pos_share": 0.86,
+    "enough": false
+   },
+   "h72": {
+    "n": 6,
+    "mean_follow": 1.022,
+    "pos_share": 0.67,
+    "enough": false
+   }
+  },
+  "CRYPTO": {
+   "h4": {
+    "n": 28,
+    "mean_follow": -0.609,
+    "pos_share": 0.36,
+    "enough": true
+   },
+   "h24": {
+    "n": 28,
+    "mean_follow": 0.362,
+    "pos_share": 0.61,
+    "enough": true
+   },
+   "h72": {
+    "n": 28,
+    "mean_follow": -0.016,
+    "pos_share": 0.43,
+    "enough": true
+   }
+  },
+  "CRYPTO|potvrdjeno": {
+   "h4": {
+    "n": 26,
+    "mean_follow": -0.605,
+    "pos_share": 0.38,
+    "enough": true
+   },
+   "h24": {
+    "n": 26,
+    "mean_follow": 0.123,
+    "pos_share": 0.58,
+    "enough": true
+   },
+   "h72": {
+    "n": 26,
+    "mean_follow": 0.308,
+    "pos_share": 0.46,
+    "enough": true
+   }
+  },
+  "CRYPTO|bez vesti": {
+   "h4": {
+    "n": 28,
+    "mean_follow": -0.609,
+    "pos_share": 0.36,
+    "enough": true
+   },
+   "h24": {
+    "n": 28,
+    "mean_follow": 0.362,
+    "pos_share": 0.61,
+    "enough": true
+   },
+   "h72": {
+    "n": 28,
+    "mean_follow": -0.016,
+    "pos_share": 0.43,
+    "enough": true
+   }
+  },
+  "CRYPTO|nepotvrdjeno": {
+   "h4": {
+    "n": 2,
+    "mean_follow": -0.659,
+    "pos_share": 0.0,
+    "enough": false
+   },
+   "h24": {
+    "n": 2,
+    "mean_follow": 3.473,
+    "pos_share": 1.0,
+    "enough": false
+   },
+   "h72": {
+    "n": 2,
+    "mean_follow": -4.224,
+    "pos_share": 0.0,
+    "enough": false
+   }
+  }
+ }
+}
