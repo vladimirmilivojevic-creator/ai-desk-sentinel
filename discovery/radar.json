@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T13:52:55Z",
+ "generated_utc": "2026-12-13T18:15:08Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -66,14 +66,14 @@
     "stress_mean": 1.8923,
     "abs_mean": 4.5441,
     "fdr": true,
-    "exec_n": 5,
-    "exec_mean": -8.5499,
-    "exec_t": -1.2
+    "exec_n": 4,
+    "exec_mean": -4.2293,
+    "exec_t": -0.69
    }
   },
   {
    "rule": "crypto:BRK20:1w:short",
-   "status": "kandidat",
+   "status": "nagovestaj",
    "universe": "crypto",
    "family": "BRK20",
    "kind": "rank",
@@ -93,20 +93,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "FETUSDT",
-     "symbol": "FET",
-     "score": -0.293942,
-     "px": 0.0944,
-     "atr_pct": 12.24,
+     "ticker": "ZROUSDT",
+     "symbol": "ZRO",
+     "score": -0.524265,
+     "px": 0.696,
+     "atr_pct": 18.46,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
-     "ticker": "BTCUSDT",
-     "symbol": "BTC",
-     "score": -0.285133,
-     "px": 46428.74,
-     "atr_pct": 8.62,
+     "ticker": "ASTERUSDT",
+     "symbol": "ASTER",
+     "score": -0.326962,
+     "px": 0.3944,
+     "atr_pct": 9.02,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -132,13 +132,13 @@
     "p": 0.0,
     "t_train": 3.46,
     "t_test": 4.46,
-    "recent_mean": 2.5242,
+    "recent_mean": 2.6753,
     "stress_mean": 1.2604,
     "abs_mean": 1.6378,
     "fdr": true,
     "exec_n": 323,
-    "exec_mean": 0.4216,
-    "exec_t": 1.24
+    "exec_mean": 0.2955,
+    "exec_t": 0.79
    }
   },
   {
@@ -207,13 +207,13 @@
     "abs_mean": 1.5817,
     "fdr": true,
     "exec_n": 161,
-    "exec_mean": 0.2146,
-    "exec_t": 0.25
+    "exec_mean": 0.0603,
+    "exec_t": 0.07
    }
   },
   {
    "rule": "crypto:BRK20:2w:short",
-   "status": "kandidat",
+   "status": "nagovestaj",
    "universe": "crypto",
    "family": "BRK20",
    "kind": "rank",
@@ -277,8 +277,8 @@
     "abs_mean": 3.369,
     "fdr": true,
     "exec_n": 161,
-    "exec_mean": 1.232,
-    "exec_t": 1.95
+    "exec_mean": 0.4161,
+    "exec_t": 0.48
    }
   },
   {
@@ -347,8 +347,8 @@
     "abs_mean": 4.8788,
     "fdr": true,
     "exec_n": 80,
-    "exec_mean": 2.349,
-    "exec_t": 1.71
+    "exec_mean": 1.526,
+    "exec_t": 1.13
    }
   },
   {
@@ -382,11 +382,11 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "ZECUSDT",
-     "symbol": "ZEC",
-     "score": -0.064533,
-     "px": 818.18,
-     "atr_pct": 13.72,
+     "ticker": "ZROUSDT",
+     "symbol": "ZRO",
+     "score": -0.064772,
+     "px": 0.696,
+     "atr_pct": 18.46,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -404,21 +404,21 @@
     "pending": 1
    },
    "study": {
-    "n": 319,
-    "mean": 1.4085,
-    "median": 1.6092,
-    "mean_ex_best": 1.3403,
-    "t": 3.6,
-    "p": 0.00032,
-    "t_train": 1.55,
+    "n": 318,
+    "mean": 1.4051,
+    "median": 1.6011,
+    "mean_ex_best": 1.3367,
+    "t": 3.58,
+    "p": 0.00034,
+    "t_train": 1.53,
     "t_test": 4.63,
-    "recent_mean": 4.3019,
-    "stress_mean": 1.1385,
-    "abs_mean": 1.4212,
+    "recent_mean": 4.3773,
+    "stress_mean": 1.1351,
+    "abs_mean": 1.3933,
     "fdr": true,
     "exec_n": 318,
-    "exec_mean": -0.5265,
-    "exec_t": -1.01
+    "exec_mean": -0.1188,
+    "exec_t": -0.25
    }
   },
   {
@@ -474,21 +474,21 @@
     "pending": 1
    },
    "study": {
-    "n": 159,
-    "mean": 1.2401,
-    "median": 1.5536,
-    "mean_ex_best": 1.1295,
-    "t": 2.75,
-    "p": 0.00596,
+    "n": 158,
+    "mean": 1.2455,
+    "median": 1.628,
+    "mean_ex_best": 1.1342,
+    "t": 2.74,
+    "p": 0.00614,
     "t_train": 0.69,
     "t_test": 4.3,
     "recent_mean": 2.7405,
-    "stress_mean": 0.9701,
-    "abs_mean": 1.3201,
+    "stress_mean": 0.9755,
+    "abs_mean": 1.3357,
     "fdr": true,
-    "exec_n": 159,
-    "exec_mean": -0.2784,
-    "exec_t": -0.4
+    "exec_n": 158,
+    "exec_mean": -0.4067,
+    "exec_t": -0.57
    }
   },
   {
@@ -513,20 +513,20 @@
      "tp_pct": 36.0
     },
     {
+     "ticker": "ZROUSDT",
+     "symbol": "ZRO",
+     "score": -0.060937,
+     "px": 1.14,
+     "atr_pct": 11.73,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "NEARUSDT",
      "symbol": "NEAR",
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "PUMPUSDT",
-     "symbol": "PUMP",
-     "score": -0.05836,
-     "px": 0.0027,
-     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -544,21 +544,21 @@
     "pending": 1
    },
    "study": {
-    "n": 159,
-    "mean": 3.4774,
-    "median": 3.3845,
-    "mean_ex_best": 3.2821,
-    "t": 4.81,
+    "n": 158,
+    "mean": 3.5329,
+    "median": 3.435,
+    "mean_ex_best": 3.3367,
+    "t": 4.87,
     "p": 0.0,
-    "t_train": 2.45,
+    "t_train": 2.51,
     "t_test": 4.93,
     "recent_mean": 10.0145,
-    "stress_mean": 3.2074,
-    "abs_mean": 3.3974,
+    "stress_mean": 3.2629,
+    "abs_mean": 3.4427,
     "fdr": true,
-    "exec_n": 159,
-    "exec_mean": -0.5561,
-    "exec_t": -0.51
+    "exec_n": 158,
+    "exec_mean": -0.0535,
+    "exec_t": -0.05
    }
   },
   {
@@ -627,8 +627,8 @@
     "abs_mean": 3.7698,
     "fdr": true,
     "exec_n": 79,
-    "exec_mean": 0.9386,
-    "exec_t": 0.46
+    "exec_mean": 0.739,
+    "exec_t": 0.35
    }
   },
   {
@@ -653,20 +653,20 @@
      "tp_pct": 36.0
     },
     {
+     "ticker": "ZROUSDT",
+     "symbol": "ZRO",
+     "score": -0.060937,
+     "px": 1.14,
+     "atr_pct": 11.73,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "NEARUSDT",
      "symbol": "NEAR",
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "PUMPUSDT",
-     "symbol": "PUMP",
-     "score": -0.05836,
-     "px": 0.0027,
-     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -697,8 +697,8 @@
     "abs_mean": 3.5115,
     "fdr": true,
     "exec_n": 79,
-    "exec_mean": -2.4368,
-    "exec_t": -1.01
+    "exec_mean": -1.6315,
+    "exec_t": -0.68
    }
   }
  ]
