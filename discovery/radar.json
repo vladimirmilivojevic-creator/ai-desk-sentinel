@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T15:04:56Z",
+ "generated_utc": "2026-12-13T13:52:55Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -14,20 +14,20 @@
    "hold_hours": 672,
    "picks": [
     {
+     "ticker": "ETCUSDT",
+     "symbol": "ETC",
+     "score": -0.028948,
+     "px": 5.73,
+     "atr_pct": 5.81,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "ALGOUSDT",
      "symbol": "ALGO",
      "score": -0.035353,
      "px": 0.0786,
      "atr_pct": 6.33,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "BABYUSDT",
-     "symbol": "BABY",
-     "score": -0.042034,
-     "px": 0.0093,
-     "atr_pct": 9.36,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -72,110 +72,6 @@
    }
   },
   {
-   "rule": "alts:SPIKE_UP:3d:short",
-   "status": "nagovestaj",
-   "universe": "alts",
-   "family": "SPIKE_UP",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-11",
-   "valid_from_utc": "2026-12-12T00:00:00Z",
-   "valid_until_utc": "2026-12-13T06:00:00Z",
-   "hold_hours": 72,
-   "picks": [
-    {
-     "ticker": "BABYUSDT",
-     "symbol": "BABY",
-     "score": 7.8916,
-     "px": 0.0056,
-     "atr_pct": 16.48,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 9,
-    "mean": 5.8008,
-    "t": 1.34,
-    "abs_mean": 10.2383,
-    "stress_mean": 5.5308,
-    "median": 6.4375,
-    "mean_ex_best": 3.7261,
-    "sim_n": 9,
-    "sim_mean": 1.2897,
-    "pending": 2
-   },
-   "study": {
-    "n": 322,
-    "mean": 1.8916,
-    "median": 2.7414,
-    "mean_ex_best": 1.783,
-    "t": 3.94,
-    "p": 8e-05,
-    "t_train": 4.84,
-    "t_test": 0.99,
-    "recent_mean": 4.5475,
-    "stress_mean": 1.6216,
-    "abs_mean": 2.3477,
-    "fdr": true,
-    "exec_n": 11,
-    "exec_mean": 1.4146,
-    "exec_t": 0.71
-   }
-  },
-  {
-   "rule": "alts:SPIKE_UP:7d:short",
-   "status": "kandidat",
-   "universe": "alts",
-   "family": "SPIKE_UP",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-11",
-   "valid_from_utc": "2026-12-12T00:00:00Z",
-   "valid_until_utc": "2026-12-13T06:00:00Z",
-   "hold_hours": 168,
-   "picks": [
-    {
-     "ticker": "BABYUSDT",
-     "symbol": "BABY",
-     "score": 7.8916,
-     "px": 0.0056,
-     "atr_pct": 16.48,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 9,
-    "mean": 7.5932,
-    "t": 1.53,
-    "abs_mean": 16.0301,
-    "stress_mean": 7.3232,
-    "median": 3.1289,
-    "mean_ex_best": 4.3807,
-    "sim_n": 9,
-    "sim_mean": 4.839,
-    "pending": 4
-   },
-   "study": {
-    "n": 321,
-    "mean": 2.0301,
-    "median": 3.6526,
-    "mean_ex_best": 1.9009,
-    "t": 3.31,
-    "p": 0.00093,
-    "t_train": 2.52,
-    "t_test": 2.15,
-    "recent_mean": 7.0582,
-    "stress_mean": 1.7601,
-    "abs_mean": 2.3704,
-    "fdr": true,
-    "exec_n": 11,
-    "exec_mean": 3.0514,
-    "exec_t": 1.14
-   }
-  },
-  {
    "rule": "crypto:BRK20:1w:short",
    "status": "kandidat",
    "universe": "crypto",
@@ -197,20 +93,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "ZROUSDT",
-     "symbol": "ZRO",
-     "score": -0.524265,
-     "px": 0.696,
-     "atr_pct": 18.46,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "FETUSDT",
      "symbol": "FET",
      "score": -0.293942,
      "px": 0.0944,
      "atr_pct": 12.24,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": -0.285133,
+     "px": 46428.74,
+     "atr_pct": 8.62,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -267,20 +163,20 @@
      "tp_pct": 13.2
     },
     {
-     "ticker": "BCHUSDT",
-     "symbol": "BCH",
-     "score": -0.11814,
-     "px": 210.5,
-     "atr_pct": 5.87,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "XPLUSDT",
      "symbol": "XPL",
      "score": -0.119052,
      "px": 0.0461,
      "atr_pct": 6.79,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "LINKUSDT",
+     "symbol": "LINK",
+     "score": -0.14133,
+     "px": 9.156,
+     "atr_pct": 5.81,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -486,11 +382,11 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "ZROUSDT",
-     "symbol": "ZRO",
-     "score": -0.064772,
-     "px": 0.696,
-     "atr_pct": 18.46,
+     "ticker": "ZECUSDT",
+     "symbol": "ZEC",
+     "score": -0.064533,
+     "px": 818.18,
+     "atr_pct": 13.72,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -617,20 +513,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "ZROUSDT",
-     "symbol": "ZRO",
-     "score": -0.060937,
-     "px": 1.14,
-     "atr_pct": 11.73,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "NEARUSDT",
      "symbol": "NEAR",
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PUMPUSDT",
+     "symbol": "PUMP",
+     "score": -0.05836,
+     "px": 0.0027,
+     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -757,20 +653,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "ZROUSDT",
-     "symbol": "ZRO",
-     "score": -0.060937,
-     "px": 1.14,
-     "atr_pct": 11.73,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "NEARUSDT",
      "symbol": "NEAR",
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PUMPUSDT",
+     "symbol": "PUMP",
+     "score": -0.05836,
+     "px": 0.0027,
+     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
