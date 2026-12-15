@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T14:53:22Z",
+ "generated_utc": "2026-12-15T15:58:03Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -14,20 +14,11 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "ETCUSDT",
-     "symbol": "ETC",
-     "score": -0.028948,
-     "px": 5.73,
-     "atr_pct": 5.81,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "USUALUSDT",
-     "symbol": "USUAL",
-     "score": -0.036284,
-     "px": 0.0115,
-     "atr_pct": 9.79,
+     "ticker": "ALGOUSDT",
+     "symbol": "ALGO",
+     "score": -0.035353,
+     "px": 0.0786,
+     "atr_pct": 6.33,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -37,6 +28,15 @@
      "score": -0.038356,
      "px": 0.632,
      "atr_pct": 6.59,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "WIFUSDT",
+     "symbol": "WIF",
+     "score": -0.040694,
+     "px": 0.1369,
+     "atr_pct": 7.49,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -172,11 +172,11 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "AAVEUSDT",
-     "symbol": "AAVE",
-     "score": -0.073823,
-     "px": 90.08,
-     "atr_pct": 8.74,
+     "ticker": "XLMUSDT",
+     "symbol": "XLM",
+     "score": -0.052227,
+     "px": 0.1234,
+     "atr_pct": 7.0,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
