@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T19:50:30Z",
+ "generated_utc": "2026-12-16T11:55:37Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -172,11 +172,11 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "XLMUSDT",
-     "symbol": "XLM",
-     "score": -0.052227,
-     "px": 0.1234,
-     "atr_pct": 7.0,
+     "ticker": "AAVEUSDT",
+     "symbol": "AAVE",
+     "score": -0.073823,
+     "px": 90.08,
+     "atr_pct": 8.74,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
