@@ -1,11 +1,11 @@
 # Biranje strane prati / suprotno prema nedavnom ucinku
 
-Dogadjaja: 51788 u 191 dana, trosak 0.23%. Fiksno 'prati': -0.2625% (t -3.64); fiksno 'suprotno': -0.1975% (t -1.37). Autokorelacija dnevnog prosecnog 'prati' ishoda (lag 1): -0.009.
+Dogadjaja: 51789 u 191 dana, trosak 0.23%. Fiksno 'prati': -0.2493% (t -3.37); fiksno 'suprotno': -0.2107% (t -1.65). Autokorelacija dnevnog prosecnog 'prati' ishoda (lag 1): -0.008.
 
 | prozor W (dana) | n | neto % | t | udeo 'prati' | nulta srednja % | nulta 95. percentil % | p | prolazi FDR |
 |---|---|---|---|---|---|---|---|---|
-| 3 | 51474 | -0.188 | -2.39 | 0.35 | -0.219 | -0.018 | 0.361 | ne |
-| 5 | 51474 | -0.297 | -3.91 | 0.36 | -0.220 | +0.002 | 0.681 | ne |
-| 7 | 51474 | -0.307 | -3.96 | 0.36 | -0.215 | +0.116 | 0.697 | ne |
-| 10 | 51474 | -0.267 | -2.77 | 0.36 | -0.212 | +0.141 | 0.637 | ne |
-| 14 | 51474 | -0.319 | -3.7 | 0.37 | -0.216 | +0.078 | 0.778 | ne |
+| 3 | 51517 | -0.174 | -2.34 | 0.36 | -0.224 | -0.017 | 0.287 | ne |
+| 5 | 51517 | -0.297 | -4.09 | 0.37 | -0.225 | -0.008 | 0.691 | ne |
+| 7 | 51517 | -0.285 | -4.01 | 0.38 | -0.220 | +0.105 | 0.659 | ne |
+| 10 | 51517 | -0.252 | -2.88 | 0.38 | -0.216 | +0.142 | 0.527 | ne |
+| 14 | 51517 | -0.302 | -3.56 | 0.42 | -0.222 | +0.072 | 0.673 | ne |
