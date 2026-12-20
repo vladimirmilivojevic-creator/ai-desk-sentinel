@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T05:38:46Z",
+ "generated_utc": "2026-12-20T09:40:08Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -32,11 +32,11 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "VIRTUALUSDT",
-     "symbol": "VIRTUAL",
-     "score": -0.039608,
-     "px": 0.3516,
-     "atr_pct": 8.24,
+     "ticker": "EIGENUSDT",
+     "symbol": "EIGEN",
+     "score": -0.046298,
+     "px": 0.1017,
+     "atr_pct": 9.54,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -62,18 +62,18 @@
     "p": 0.00288,
     "t_train": 2.6,
     "t_test": 1.58,
-    "recent_mean": -0.4649,
+    "recent_mean": -0.5127,
     "stress_mean": 1.8923,
     "abs_mean": 4.5441,
     "fdr": true,
-    "exec_n": 26,
-    "exec_mean": 1.9293,
-    "exec_t": 0.47
+    "exec_n": 1,
+    "exec_mean": null,
+    "exec_t": null
    }
   },
   {
    "rule": "crypto:BRK20:1w:short",
-   "status": "nagovestaj",
+   "status": "kandidat",
    "universe": "crypto",
    "family": "BRK20",
    "kind": "rank",
@@ -132,13 +132,13 @@
     "p": 0.0,
     "t_train": 3.43,
     "t_test": 4.43,
-    "recent_mean": 2.5956,
+    "recent_mean": 2.4457,
     "stress_mean": 1.247,
     "abs_mean": 1.6117,
     "fdr": true,
-    "exec_n": 323,
-    "exec_mean": 0.3295,
-    "exec_t": 0.99
+    "exec_n": 306,
+    "exec_mean": 0.4203,
+    "exec_t": 1.25
    }
   },
   {
@@ -202,13 +202,13 @@
     "p": 0.00339,
     "t_train": 2.69,
     "t_test": 1.24,
-    "recent_mean": 0.421,
+    "recent_mean": 0.3601,
     "stress_mean": 1.3932,
     "abs_mean": 1.4169,
     "fdr": true,
-    "exec_n": 161,
-    "exec_mean": 0.2556,
-    "exec_t": 0.31
+    "exec_n": 152,
+    "exec_mean": -0.2101,
+    "exec_t": -0.31
    }
   },
   {
@@ -272,13 +272,13 @@
     "p": 0.0,
     "t_train": 3.6,
     "t_test": 4.99,
-    "recent_mean": 5.2472,
+    "recent_mean": 5.1408,
     "stress_mean": 2.8841,
     "abs_mean": 3.4004,
     "fdr": true,
-    "exec_n": 161,
-    "exec_mean": 0.6921,
-    "exec_t": 0.81
+    "exec_n": 152,
+    "exec_mean": 0.3324,
+    "exec_t": 0.42
    }
   },
   {
@@ -342,13 +342,83 @@
     "p": 1e-05,
     "t_train": 2.05,
     "t_test": 4.97,
-    "recent_mean": 8.7846,
+    "recent_mean": 9.3799,
     "stress_mean": 4.8563,
     "abs_mean": 4.8788,
     "fdr": true,
-    "exec_n": 80,
-    "exec_mean": 2.7662,
-    "exec_t": 1.96
+    "exec_n": 75,
+    "exec_mean": 1.7623,
+    "exec_t": 1.31
+   }
+  },
+  {
+   "rule": "crypto:LOWVOL:1w:long",
+   "status": "nagovestaj",
+   "universe": "crypto",
+   "family": "LOWVOL",
+   "kind": "rank",
+   "side": "long",
+   "signal_date": "2026-12-13",
+   "valid_from_utc": "2026-12-14T00:00:00Z",
+   "valid_until_utc": "2026-12-15T06:00:00Z",
+   "hold_hours": 168,
+   "picks": [
+    {
+     "ticker": "ETHUSDT",
+     "symbol": "ETH",
+     "score": -0.033131,
+     "px": 1469.86,
+     "atr_pct": 7.54,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "XRPUSDT",
+     "symbol": "XRP",
+     "score": -0.033287,
+     "px": 0.7858,
+     "atr_pct": 6.94,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": -0.033301,
+     "px": 47601.21,
+     "atr_pct": 8.13,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 9,
+    "mean": 2.5081,
+    "t": 2.15,
+    "abs_mean": -5.45,
+    "stress_mean": 2.2381,
+    "median": 2.8166,
+    "mean_ex_best": 1.8525,
+    "sim_n": 9,
+    "sim_mean": -5.2101,
+    "pending": 1
+   },
+   "study": {
+    "n": 318,
+    "mean": 0.53,
+    "median": 0.5916,
+    "mean_ex_best": 0.4483,
+    "t": 1.96,
+    "p": 0.05,
+    "t_train": 0.7,
+    "t_test": 2.43,
+    "recent_mean": 0.9469,
+    "stress_mean": 0.26,
+    "abs_mean": 0.5127,
+    "fdr": false,
+    "exec_n": 303,
+    "exec_mean": -0.4208,
+    "exec_t": -1.33
    }
   },
   {
@@ -373,20 +443,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "STRKUSDT",
-     "symbol": "STRK",
-     "score": -0.146732,
-     "px": 0.0384,
-     "atr_pct": 29.25,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
      "score": -0.086918,
      "px": 0.0063,
      "atr_pct": 27.1,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "XPLUSDT",
+     "symbol": "XPL",
+     "score": -0.068311,
+     "px": 0.0263,
+     "atr_pct": 18.34,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -404,21 +474,21 @@
     "pending": 1
    },
    "study": {
-    "n": 319,
-    "mean": 1.397,
-    "median": 1.593,
-    "mean_ex_best": 1.3288,
-    "t": 3.57,
-    "p": 0.00036,
-    "t_train": 1.45,
+    "n": 318,
+    "mean": 1.4358,
+    "median": 1.6011,
+    "mean_ex_best": 1.3675,
+    "t": 3.67,
+    "p": 0.00024,
+    "t_train": 1.56,
     "t_test": 4.81,
-    "recent_mean": 4.231,
-    "stress_mean": 1.127,
-    "abs_mean": 1.3895,
+    "recent_mean": 4.1648,
+    "stress_mean": 1.1658,
+    "abs_mean": 1.4531,
     "fdr": true,
-    "exec_n": 318,
-    "exec_mean": -0.6067,
-    "exec_t": -1.28
+    "exec_n": 303,
+    "exec_mean": -0.5129,
+    "exec_t": -0.99
    }
   },
   {
@@ -434,15 +504,6 @@
    "hold_hours": 336,
    "picks": [
     {
-     "ticker": "TRXUSDT",
-     "symbol": "TRX",
-     "score": -0.021291,
-     "px": 0.2765,
-     "atr_pct": 2.75,
-     "stop_pct": 6.87,
-     "tp_pct": 20.61
-    },
-    {
      "ticker": "ETHUSDT",
      "symbol": "ETH",
      "score": -0.033131,
@@ -457,6 +518,15 @@
      "score": -0.033287,
      "px": 0.7858,
      "atr_pct": 6.94,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": -0.033301,
+     "px": 47601.21,
+     "atr_pct": 8.13,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -482,13 +552,13 @@
     "p": 0.00633,
     "t_train": 0.75,
     "t_test": 4.15,
-    "recent_mean": 2.5564,
+    "recent_mean": 2.5454,
     "stress_mean": 0.9629,
     "abs_mean": 1.2389,
     "fdr": true,
-    "exec_n": 159,
-    "exec_mean": -0.2568,
-    "exec_t": -0.37
+    "exec_n": 151,
+    "exec_mean": -0.6847,
+    "exec_t": -1.08
    }
   },
   {
@@ -513,20 +583,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "STRKUSDT",
-     "symbol": "STRK",
-     "score": -0.146732,
-     "px": 0.0384,
-     "atr_pct": 29.25,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
      "score": -0.086918,
      "px": 0.0063,
      "atr_pct": 27.1,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "XPLUSDT",
+     "symbol": "XPL",
+     "score": -0.068311,
+     "px": 0.0263,
+     "atr_pct": 18.34,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -552,13 +622,13 @@
     "p": 0.0,
     "t_train": 2.51,
     "t_test": 4.88,
-    "recent_mean": 9.338,
+    "recent_mean": 9.438,
     "stress_mean": 3.2228,
     "abs_mean": 3.4869,
     "fdr": true,
-    "exec_n": 159,
-    "exec_mean": -0.8809,
-    "exec_t": -0.77
+    "exec_n": 151,
+    "exec_mean": -0.5044,
+    "exec_t": -0.51
    }
   },
   {
@@ -573,15 +643,6 @@
    "valid_until_utc": "2026-12-01T06:00:00Z",
    "hold_hours": 672,
    "picks": [
-    {
-     "ticker": "TRXUSDT",
-     "symbol": "TRX",
-     "score": -0.017756,
-     "px": 0.2984,
-     "atr_pct": 1.76,
-     "stop_pct": 4.4,
-     "tp_pct": 13.2
-    },
     {
      "ticker": "BTCUSDT",
      "symbol": "BTC",
@@ -599,6 +660,15 @@
      "atr_pct": 4.6,
      "stop_pct": 11.49,
      "tp_pct": 34.47
+    },
+    {
+     "ticker": "ETHUSDT",
+     "symbol": "ETH",
+     "score": -0.026609,
+     "px": 1656.21,
+     "atr_pct": 6.01,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
     }
    ],
    "forward": {
@@ -622,13 +692,13 @@
     "p": 0.01779,
     "t_train": 0.55,
     "t_test": 4.39,
-    "recent_mean": 3.6244,
+    "recent_mean": 3.5724,
     "stress_mean": 2.6132,
     "abs_mean": 3.7698,
     "fdr": true,
-    "exec_n": 79,
-    "exec_mean": 0.7729,
-    "exec_t": 0.37
+    "exec_n": 74,
+    "exec_mean": -0.1603,
+    "exec_t": -0.09
    }
   },
   {
@@ -692,13 +762,13 @@
     "p": 0.00261,
     "t_train": 1.07,
     "t_test": 4.37,
-    "recent_mean": 13.252,
+    "recent_mean": 13.7685,
     "stress_mean": 4.1282,
     "abs_mean": 3.5115,
     "fdr": true,
-    "exec_n": 79,
-    "exec_mean": -3.1173,
-    "exec_t": -1.2
+    "exec_n": 74,
+    "exec_mean": -1.3515,
+    "exec_t": -0.61
    }
   },
   {
@@ -740,17 +810,17 @@
     "pending": 2
    },
    "study": {
-    "n": 97,
-    "mean": 5.1734,
-    "median": 1.4249,
-    "mean_ex_best": 3.9973,
-    "t": 2.88,
-    "p": 0.00398,
-    "t_train": 2.27,
+    "n": 96,
+    "mean": 4.9818,
+    "median": 1.519,
+    "mean_ex_best": 3.7886,
+    "t": 2.76,
+    "p": 0.00578,
+    "t_train": 2.1,
     "t_test": 1.76,
-    "recent_mean": -1.6836,
-    "stress_mean": 4.9034,
-    "abs_mean": 7.0227,
+    "recent_mean": -1.7664,
+    "stress_mean": 4.7118,
+    "abs_mean": 6.7353,
     "fdr": true,
     "exec_n": null,
     "exec_mean": null,
