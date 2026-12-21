@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T09:40:08Z",
+ "generated_utc": "2026-12-21T06:18:55Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -23,11 +23,11 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "MORPHOUSDT",
-     "symbol": "MORPHO",
-     "score": -0.039552,
-     "px": 1.532,
-     "atr_pct": 6.91,
+     "ticker": "CRVUSDT",
+     "symbol": "CRV",
+     "score": -0.042601,
+     "px": 0.1701,
+     "atr_pct": 7.8,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -72,55 +72,159 @@
    }
   },
   {
-   "rule": "crypto:BRK20:1w:short",
+   "rule": "alts:SPIKE_UP:3d:short",
    "status": "kandidat",
-   "universe": "crypto",
-   "family": "BRK20",
-   "kind": "rank",
+   "universe": "alts",
+   "family": "SPIKE_UP",
+   "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-13",
-   "valid_from_utc": "2026-12-14T00:00:00Z",
-   "valid_until_utc": "2026-12-15T06:00:00Z",
+   "signal_date": "2026-12-20",
+   "valid_from_utc": "2026-12-21T00:00:00Z",
+   "valid_until_utc": "2026-12-22T06:00:00Z",
+   "hold_hours": 72,
+   "picks": [
+    {
+     "ticker": "RESOLVUSDT",
+     "symbol": "RESOLV",
+     "score": 24.2232,
+     "px": 0.0114,
+     "atr_pct": 9.32,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 11,
+    "mean": 6.4785,
+    "t": 1.82,
+    "abs_mean": 9.9727,
+    "stress_mean": 6.2085,
+    "median": 7.5859,
+    "mean_ex_best": 4.8865,
+    "sim_n": 11,
+    "sim_mean": 1.0699,
+    "pending": 1
+   },
+   "study": {
+    "n": 322,
+    "mean": 1.9465,
+    "median": 2.8237,
+    "mean_ex_best": 1.838,
+    "t": 4.04,
+    "p": 5e-05,
+    "t_train": 4.75,
+    "t_test": 1.19,
+    "recent_mean": 5.1443,
+    "stress_mean": 1.6765,
+    "abs_mean": 2.3723,
+    "fdr": true,
+    "exec_n": 2,
+    "exec_mean": null,
+    "exec_t": null
+   }
+  },
+  {
+   "rule": "alts:SPIKE_UP:7d:short",
+   "status": "kandidat",
+   "universe": "alts",
+   "family": "SPIKE_UP",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-12-20",
+   "valid_from_utc": "2026-12-21T00:00:00Z",
+   "valid_until_utc": "2026-12-22T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.852113,
-     "px": 0.0063,
-     "atr_pct": 27.1,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "XPLUSDT",
-     "symbol": "XPL",
-     "score": -0.449591,
-     "px": 0.0263,
-     "atr_pct": 18.34,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ZROUSDT",
-     "symbol": "ZRO",
-     "score": -0.447346,
-     "px": 0.635,
-     "atr_pct": 14.81,
+     "ticker": "RESOLVUSDT",
+     "symbol": "RESOLV",
+     "score": 24.2232,
+     "px": 0.0114,
+     "atr_pct": 9.32,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 10,
-    "mean": -0.2303,
-    "t": -0.08,
-    "abs_mean": 7.0683,
-    "stress_mean": -0.5003,
-    "median": 0.3324,
-    "mean_ex_best": -1.2221,
+    "mean": 7.7556,
+    "t": 1.75,
+    "abs_mean": 14.9204,
+    "stress_mean": 7.4856,
+    "median": 5.5345,
+    "mean_ex_best": 4.9182,
     "sim_n": 10,
-    "sim_mean": 4.778,
+    "sim_mean": 2.6056,
+    "pending": 3
+   },
+   "study": {
+    "n": 320,
+    "mean": 2.0501,
+    "median": 3.6966,
+    "mean_ex_best": 1.9204,
+    "t": 3.34,
+    "p": 0.00084,
+    "t_train": 2.48,
+    "t_test": 2.22,
+    "recent_mean": 7.2373,
+    "stress_mean": 1.7801,
+    "abs_mean": 2.3481,
+    "fdr": true,
+    "exec_n": 2,
+    "exec_mean": null,
+    "exec_t": null
+   }
+  },
+  {
+   "rule": "crypto:BRK20:1w:short",
+   "status": "kandidat",
+   "universe": "crypto",
+   "family": "BRK20",
+   "kind": "rank",
+   "side": "short",
+   "signal_date": "2026-12-20",
+   "valid_from_utc": "2026-12-21T00:00:00Z",
+   "valid_until_utc": "2026-12-22T06:00:00Z",
+   "hold_hours": 168,
+   "picks": [
+    {
+     "ticker": "WLFIUSDT",
+     "symbol": "WLFI",
+     "score": -0.528169,
+     "px": 0.0067,
+     "atr_pct": 9.7,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "XPLUSDT",
+     "symbol": "XPL",
+     "score": -0.478472,
+     "px": 0.0247,
+     "atr_pct": 10.77,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "FETUSDT",
+     "symbol": "FET",
+     "score": -0.348214,
+     "px": 0.0803,
+     "atr_pct": 8.88,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 11,
+    "mean": 0.0044,
+    "t": 0.0,
+    "abs_mean": 6.1304,
+    "stress_mean": -0.2656,
+    "median": 0.7035,
+    "mean_ex_best": -0.8647,
+    "sim_n": 11,
+    "sim_mean": 3.7663,
     "pending": 1
    },
    "study": {
@@ -358,49 +462,49 @@
    "family": "LOWVOL",
    "kind": "rank",
    "side": "long",
-   "signal_date": "2026-12-13",
-   "valid_from_utc": "2026-12-14T00:00:00Z",
-   "valid_until_utc": "2026-12-15T06:00:00Z",
+   "signal_date": "2026-12-20",
+   "valid_from_utc": "2026-12-21T00:00:00Z",
+   "valid_until_utc": "2026-12-22T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "ETHUSDT",
-     "symbol": "ETH",
-     "score": -0.033131,
-     "px": 1469.86,
-     "atr_pct": 7.54,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "XRPUSDT",
-     "symbol": "XRP",
-     "score": -0.033287,
-     "px": 0.7858,
-     "atr_pct": 6.94,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
+     "ticker": "TRXUSDT",
+     "symbol": "TRX",
+     "score": -0.021415,
+     "px": 0.2802,
+     "atr_pct": 1.41,
+     "stop_pct": 3.53,
+     "tp_pct": 10.59
     },
     {
      "ticker": "BTCUSDT",
      "symbol": "BTC",
-     "score": -0.033301,
-     "px": 47601.21,
-     "atr_pct": 8.13,
+     "score": -0.034017,
+     "px": 46442.97,
+     "atr_pct": 5.24,
      "stop_pct": 12.0,
      "tp_pct": 36.0
+    },
+    {
+     "ticker": "BNBUSDT",
+     "symbol": "BNB",
+     "score": -0.034081,
+     "px": 451.3,
+     "atr_pct": 4.06,
+     "stop_pct": 10.15,
+     "tp_pct": 30.45
     }
    ],
    "forward": {
-    "n": 9,
-    "mean": 2.5081,
-    "t": 2.15,
-    "abs_mean": -5.45,
-    "stress_mean": 2.2381,
-    "median": 2.8166,
-    "mean_ex_best": 1.8525,
-    "sim_n": 9,
-    "sim_mean": -5.2101,
+    "n": 10,
+    "mean": 1.7139,
+    "t": 1.31,
+    "abs_mean": -4.8883,
+    "stress_mean": 1.4439,
+    "median": 2.0476,
+    "mean_ex_best": 1.0429,
+    "sim_n": 10,
+    "sim_mean": -4.6724,
     "pending": 1
    },
    "study": {
@@ -428,49 +532,49 @@
    "family": "LOWVOL",
    "kind": "rank",
    "side": "short",
-   "signal_date": "2026-12-13",
-   "valid_from_utc": "2026-12-14T00:00:00Z",
-   "valid_until_utc": "2026-12-15T06:00:00Z",
+   "signal_date": "2026-12-20",
+   "valid_from_utc": "2026-12-21T00:00:00Z",
+   "valid_until_utc": "2026-12-22T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
      "ticker": "INITUSDT",
      "symbol": "INIT",
-     "score": -0.175958,
-     "px": 0.1622,
-     "atr_pct": 16.76,
+     "score": -0.181919,
+     "px": 0.3355,
+     "atr_pct": 15.97,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "STRKUSDT",
+     "symbol": "STRK",
+     "score": -0.147658,
+     "px": 0.054,
+     "atr_pct": 16.21,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
-     "score": -0.086918,
-     "px": 0.0063,
-     "atr_pct": 27.1,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "XPLUSDT",
-     "symbol": "XPL",
-     "score": -0.068311,
-     "px": 0.0263,
-     "atr_pct": 18.34,
+     "score": -0.087832,
+     "px": 0.0067,
+     "atr_pct": 9.7,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
    ],
    "forward": {
-    "n": 10,
-    "mean": 2.1485,
-    "t": 0.99,
-    "abs_mean": 9.4472,
-    "stress_mean": 1.8785,
-    "median": 1.3173,
-    "mean_ex_best": 0.4766,
-    "sim_n": 10,
-    "sim_mean": 4.9214,
+    "n": 11,
+    "mean": -2.2173,
+    "t": -0.46,
+    "abs_mean": 3.9087,
+    "stress_mean": -2.4873,
+    "median": 0.5623,
+    "mean_ex_best": -4.1586,
+    "sim_n": 11,
+    "sim_mean": 3.3531,
     "pending": 1
    },
    "study": {
@@ -504,6 +608,15 @@
    "hold_hours": 336,
    "picks": [
     {
+     "ticker": "TRXUSDT",
+     "symbol": "TRX",
+     "score": -0.021291,
+     "px": 0.2765,
+     "atr_pct": 2.75,
+     "stop_pct": 6.87,
+     "tp_pct": 20.61
+    },
+    {
      "ticker": "ETHUSDT",
      "symbol": "ETH",
      "score": -0.033131,
@@ -518,15 +631,6 @@
      "score": -0.033287,
      "px": 0.7858,
      "atr_pct": 6.94,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "BTCUSDT",
-     "symbol": "BTC",
-     "score": -0.033301,
-     "px": 47601.21,
-     "atr_pct": 8.13,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -583,20 +687,20 @@
      "tp_pct": 36.0
     },
     {
+     "ticker": "STRKUSDT",
+     "symbol": "STRK",
+     "score": -0.146732,
+     "px": 0.0384,
+     "atr_pct": 29.25,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
      "score": -0.086918,
      "px": 0.0063,
      "atr_pct": 27.1,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "XPLUSDT",
-     "symbol": "XPL",
-     "score": -0.068311,
-     "px": 0.0263,
-     "atr_pct": 18.34,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -644,6 +748,15 @@
    "hold_hours": 672,
    "picks": [
     {
+     "ticker": "TRXUSDT",
+     "symbol": "TRX",
+     "score": -0.017756,
+     "px": 0.2984,
+     "atr_pct": 1.76,
+     "stop_pct": 4.4,
+     "tp_pct": 13.2
+    },
+    {
      "ticker": "BTCUSDT",
      "symbol": "BTC",
      "score": -0.019698,
@@ -660,15 +773,6 @@
      "atr_pct": 4.6,
      "stop_pct": 11.49,
      "tp_pct": 34.47
-    },
-    {
-     "ticker": "ETHUSDT",
-     "symbol": "ETH",
-     "score": -0.026609,
-     "px": 1656.21,
-     "atr_pct": 6.01,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
     }
    ],
    "forward": {
@@ -769,6 +873,162 @@
     "exec_n": 74,
     "exec_mean": -1.3515,
     "exec_t": -0.61
+   }
+  },
+  {
+   "rule": "crypto:SPIKE_DN:14d:short",
+   "status": "kandidat",
+   "universe": "crypto",
+   "family": "SPIKE_DN",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-12-20",
+   "valid_from_utc": "2026-12-21T00:00:00Z",
+   "valid_until_utc": "2026-12-22T06:00:00Z",
+   "hold_hours": 336,
+   "picks": [
+    {
+     "ticker": "ONDOUSDT",
+     "symbol": "ONDO",
+     "score": 3.6161,
+     "px": 0.1883,
+     "atr_pct": 7.58,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 4,
+    "mean": 13.5745,
+    "t": 1.52,
+    "abs_mean": 23.068,
+    "stress_mean": 13.3045,
+    "median": 12.012,
+    "mean_ex_best": null,
+    "sim_n": 4,
+    "sim_mean": 0.4364,
+    "pending": 1
+   },
+   "study": {
+    "n": 70,
+    "mean": 10.2163,
+    "median": 12.058,
+    "mean_ex_best": 9.2638,
+    "t": 3.84,
+    "p": 0.00012,
+    "t_train": 1.56,
+    "t_test": 4.81,
+    "recent_mean": 18.8683,
+    "stress_mean": 9.9463,
+    "abs_mean": 9.4453,
+    "fdr": true,
+    "exec_n": 26,
+    "exec_mean": 3.0015,
+    "exec_t": 0.86
+   }
+  },
+  {
+   "rule": "crypto:SPIKE_DN:28d:short",
+   "status": "nagovestaj",
+   "universe": "crypto",
+   "family": "SPIKE_DN",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-12-20",
+   "valid_from_utc": "2026-12-21T00:00:00Z",
+   "valid_until_utc": "2026-12-22T06:00:00Z",
+   "hold_hours": 672,
+   "picks": [
+    {
+     "ticker": "ONDOUSDT",
+     "symbol": "ONDO",
+     "score": 3.6161,
+     "px": 0.1883,
+     "atr_pct": 7.58,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 1,
+    "mean": 11.5706,
+    "t": null,
+    "abs_mean": 25.3681,
+    "stress_mean": 11.3006,
+    "median": 11.5706,
+    "mean_ex_best": null,
+    "sim_n": 1,
+    "sim_mean": 25.3681,
+    "pending": 4
+   },
+   "study": {
+    "n": 36,
+    "mean": 17.8236,
+    "median": 19.6162,
+    "mean_ex_best": 16.3448,
+    "t": 3.33,
+    "p": 0.00087,
+    "t_train": 1.66,
+    "t_test": 4.21,
+    "recent_mean": 24.031,
+    "stress_mean": 17.5536,
+    "abs_mean": 10.3585,
+    "fdr": true,
+    "exec_n": 11,
+    "exec_mean": 4.7873,
+    "exec_t": 1.43
+   }
+  },
+  {
+   "rule": "crypto:SPIKE_DN:7d:short",
+   "status": "nagovestaj",
+   "universe": "crypto",
+   "family": "SPIKE_DN",
+   "kind": "event",
+   "side": "short",
+   "signal_date": "2026-12-20",
+   "valid_from_utc": "2026-12-21T00:00:00Z",
+   "valid_until_utc": "2026-12-22T06:00:00Z",
+   "hold_hours": 168,
+   "picks": [
+    {
+     "ticker": "ONDOUSDT",
+     "symbol": "ONDO",
+     "score": 3.6161,
+     "px": 0.1883,
+     "atr_pct": 7.58,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 5,
+    "mean": 7.1261,
+    "t": 1.22,
+    "abs_mean": 15.82,
+    "stress_mean": 6.8561,
+    "median": 2.0948,
+    "mean_ex_best": 1.8954,
+    "sim_n": 5,
+    "sim_mean": 0.5936,
+    "pending": 1
+   },
+   "study": {
+    "n": 130,
+    "mean": 4.9674,
+    "median": 6.3693,
+    "mean_ex_best": 4.452,
+    "t": 2.48,
+    "p": 0.01314,
+    "t_train": 0.82,
+    "t_test": 2.68,
+    "recent_mean": 9.8787,
+    "stress_mean": 4.6974,
+    "abs_mean": 4.0457,
+    "fdr": true,
+    "exec_n": 44,
+    "exec_mean": -2.7848,
+    "exec_t": -0.76
    }
   },
   {
