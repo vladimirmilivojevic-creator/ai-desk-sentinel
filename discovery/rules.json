@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T07:01:26Z",
+ "updated_utc": "2026-12-23T06:32:18Z",
  "rules": {
   "stocks:SPIKE_UP:10d:long": {
    "universe": "stocks",
@@ -44,11 +44,11 @@
    ],
    "forward": {
     "n": 1,
-    "mean": 5.2438,
+    "mean": 5.2456,
     "t": null,
     "abs_mean": 3.5974,
-    "stress_mean": 4.9738,
-    "median": 5.2438,
+    "stress_mean": 4.9756,
+    "median": 5.2456,
     "mean_ex_best": null,
     "sim_n": 1,
     "sim_mean": 3.5974,
@@ -1108,7 +1108,7 @@
     "mean_ex_best": 16.457,
     "sim_n": 7,
     "sim_mean": 25.4192,
-    "pending": 0
+    "pending": 1
    }
   },
   "crypto:SPIKE_UP:7d:short": {
