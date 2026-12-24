@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T10:38:45Z",
+ "generated_utc": "2026-12-24T06:42:49Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -23,20 +23,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "WIFUSDT",
-     "symbol": "WIF",
-     "score": -0.040694,
-     "px": 0.1369,
-     "atr_pct": 7.49,
+     "ticker": "CRVUSDT",
+     "symbol": "CRV",
+     "score": -0.042601,
+     "px": 0.1701,
+     "atr_pct": 7.8,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
-     "ticker": "ATOMUSDT",
-     "symbol": "ATOM",
-     "score": -0.041318,
-     "px": 1.161,
-     "atr_pct": 6.48,
+     "ticker": "ICPUSDT",
+     "symbol": "ICP",
+     "score": -0.047001,
+     "px": 1.921,
+     "atr_pct": 9.04,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
