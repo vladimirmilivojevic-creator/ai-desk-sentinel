@@ -34,6 +34,11 @@ jobs:
       - name: Vrati stanje (grana state)
         run: bash scripts/restore_state.sh
 
+      - name: Oporavak istorije obrisane 2026-12-19 (jednokratno, posle toga ne radi nista)
+        continue-on-error: true
+        timeout-minutes: 3
+        run: bash scripts/oporavi_stanje.sh
+
       - name: Krug straze
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}

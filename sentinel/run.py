@@ -378,6 +378,8 @@ def _ts(s):
 
 
 def summary(psigs, themes, head, movers, offi, cross, flags, deg, new_events, log, now):
+    if hasattr(sys.stdout, "reconfigure"):  # Windows konzola (cp1252) inace pukne na nasa slova i obori ceo krug
+        sys.stdout.reconfigure(errors="replace")
     print("== straza", iso(now))
     for p in psigs:
         if p.get("stale"):
