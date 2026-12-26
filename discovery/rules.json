@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-25T06:57:24Z",
+ "updated_utc": "2026-12-26T06:38:30Z",
  "rules": {
   "stocks:SPIKE_UP:10d:long": {
    "universe": "stocks",
@@ -44,11 +44,11 @@
    ],
    "forward": {
     "n": 1,
-    "mean": 5.3188,
+    "mean": 5.4372,
     "t": null,
     "abs_mean": 3.5974,
-    "stress_mean": 5.0488,
-    "median": 5.3188,
+    "stress_mean": 5.1672,
+    "median": 5.4372,
     "mean_ex_best": null,
     "sim_n": 1,
     "sim_mean": 3.5974,
