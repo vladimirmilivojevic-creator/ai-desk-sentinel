@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T06:33:13Z",
+ "generated_utc": "2026-12-27T10:38:17Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -13,6 +13,15 @@
    "valid_until_utc": "2026-12-01T06:00:00Z",
    "hold_hours": 672,
    "picks": [
+    {
+     "ticker": "SHIBUSDT",
+     "symbol": "kSHIB",
+     "score": -0.026555,
+     "px": 0.0,
+     "atr_pct": 5.44,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
     {
      "ticker": "CRVUSDT",
      "symbol": "CRV",
@@ -30,15 +39,6 @@
      "atr_pct": 9.04,
      "stop_pct": 12.0,
      "tp_pct": 36.0
-    },
-    {
-     "ticker": "CHIPUSDT",
-     "symbol": "CHIP",
-     "score": -0.075914,
-     "px": 0.0278,
-     "atr_pct": 10.53,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
     }
    ],
    "forward": {
@@ -54,26 +54,26 @@
     "pending": 1
    },
    "study": {
-    "n": 79,
-    "mean": 2.1665,
-    "median": 1.0111,
-    "mean_ex_best": 1.7893,
-    "t": 2.99,
-    "p": 0.00279,
-    "t_train": 2.6,
+    "n": 78,
+    "mean": 2.139,
+    "median": 1.0016,
+    "mean_ex_best": 1.7566,
+    "t": 2.91,
+    "p": 0.00361,
+    "t_train": 2.5,
     "t_test": 1.59,
     "recent_mean": -0.4717,
-    "stress_mean": 1.8965,
-    "abs_mean": 4.5441,
+    "stress_mean": 1.869,
+    "abs_mean": 4.2613,
     "fdr": true,
-    "exec_n": 26,
-    "exec_mean": 0.8466,
-    "exec_t": 0.2
+    "exec_n": 0,
+    "exec_mean": null,
+    "exec_t": null
    }
   },
   {
    "rule": "crypto:BRK20:1w:short",
-   "status": "nagovestaj",
+   "status": "kandidat",
    "universe": "crypto",
    "family": "BRK20",
    "kind": "rank",
@@ -132,13 +132,13 @@
     "p": 0.0,
     "t_train": 3.4,
     "t_test": 4.24,
-    "recent_mean": 2.3149,
+    "recent_mean": 2.3499,
     "stress_mean": 1.2039,
     "abs_mean": 1.5565,
     "fdr": true,
-    "exec_n": 319,
-    "exec_mean": 0.0503,
-    "exec_t": 0.14
+    "exec_n": 275,
+    "exec_mean": 0.6101,
+    "exec_t": 1.92
    }
   },
   {
@@ -206,14 +206,14 @@
     "stress_mean": 1.3914,
     "abs_mean": 1.4169,
     "fdr": true,
-    "exec_n": 159,
-    "exec_mean": -0.3506,
-    "exec_t": -0.55
+    "exec_n": 137,
+    "exec_mean": 0.5495,
+    "exec_t": 0.73
    }
   },
   {
    "rule": "crypto:BRK20:2w:short",
-   "status": "nagovestaj",
+   "status": "kandidat",
    "universe": "crypto",
    "family": "BRK20",
    "kind": "rank",
@@ -276,9 +276,9 @@
     "stress_mean": 2.8859,
     "abs_mean": 3.4004,
     "fdr": true,
-    "exec_n": 159,
-    "exec_mean": 0.0051,
-    "exec_t": 0.01
+    "exec_n": 137,
+    "exec_mean": 0.9556,
+    "exec_t": 1.51
    }
   },
   {
@@ -346,9 +346,79 @@
     "stress_mean": 4.8563,
     "abs_mean": 4.8788,
     "fdr": true,
-    "exec_n": 79,
-    "exec_mean": 2.1546,
+    "exec_n": 67,
+    "exec_mean": 1.7464,
     "exec_t": 1.21
+   }
+  },
+  {
+   "rule": "crypto:LOWVOL:1w:long",
+   "status": "nagovestaj",
+   "universe": "crypto",
+   "family": "LOWVOL",
+   "kind": "rank",
+   "side": "long",
+   "signal_date": "2026-12-20",
+   "valid_from_utc": "2026-12-21T00:00:00Z",
+   "valid_until_utc": "2026-12-22T06:00:00Z",
+   "hold_hours": 168,
+   "picks": [
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": -0.034017,
+     "px": 46442.97,
+     "atr_pct": 5.24,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "BNBUSDT",
+     "symbol": "BNB",
+     "score": -0.034081,
+     "px": 451.3,
+     "atr_pct": 4.06,
+     "stop_pct": 10.15,
+     "tp_pct": 30.45
+    },
+    {
+     "ticker": "XRPUSDT",
+     "symbol": "XRP",
+     "score": -0.034128,
+     "px": 0.7783,
+     "atr_pct": 4.71,
+     "stop_pct": 11.77,
+     "tp_pct": 35.31
+    }
+   ],
+   "forward": {
+    "n": 10,
+    "mean": 1.5625,
+    "t": 1.12,
+    "abs_mean": -4.8883,
+    "stress_mean": 1.2925,
+    "median": 2.0476,
+    "mean_ex_best": 0.8746,
+    "sim_n": 10,
+    "sim_mean": -4.6724,
+    "pending": 1
+   },
+   "study": {
+    "n": 318,
+    "mean": 0.5311,
+    "median": 0.5916,
+    "mean_ex_best": 0.4494,
+    "t": 1.97,
+    "p": 0.04884,
+    "t_train": 0.86,
+    "t_test": 2.21,
+    "recent_mean": 0.8113,
+    "stress_mean": 0.2611,
+    "abs_mean": 0.5209,
+    "fdr": false,
+    "exec_n": 270,
+    "exec_mean": -0.307,
+    "exec_t": -0.96
    }
   },
   {
@@ -404,21 +474,21 @@
     "pending": 1
    },
    "study": {
-    "n": 319,
-    "mean": 1.4017,
-    "median": 1.5752,
-    "mean_ex_best": 1.3335,
-    "t": 3.58,
-    "p": 0.00034,
-    "t_train": 1.6,
+    "n": 318,
+    "mean": 1.4679,
+    "median": 1.5841,
+    "mean_ex_best": 1.3997,
+    "t": 3.79,
+    "p": 0.00015,
+    "t_train": 1.82,
     "t_test": 4.48,
-    "recent_mean": 3.8072,
-    "stress_mean": 1.1317,
-    "abs_mean": 1.3975,
+    "recent_mean": 3.9229,
+    "stress_mean": 1.1979,
+    "abs_mean": 1.4782,
     "fdr": true,
-    "exec_n": 314,
-    "exec_mean": -0.4961,
-    "exec_t": -0.96
+    "exec_n": 270,
+    "exec_mean": -0.0451,
+    "exec_t": -0.11
    }
   },
   {
@@ -474,21 +544,21 @@
     "pending": 1
    },
    "study": {
-    "n": 159,
-    "mean": 1.2311,
-    "median": 1.5536,
-    "mean_ex_best": 1.1204,
-    "t": 2.72,
-    "p": 0.00653,
-    "t_train": 0.75,
+    "n": 158,
+    "mean": 1.2705,
+    "median": 1.628,
+    "mean_ex_best": 1.1593,
+    "t": 2.8,
+    "p": 0.00511,
+    "t_train": 0.84,
     "t_test": 4.14,
     "recent_mean": 2.5292,
-    "stress_mean": 0.9611,
-    "abs_mean": 1.2389,
+    "stress_mean": 1.0005,
+    "abs_mean": 1.0979,
     "fdr": true,
-    "exec_n": 157,
-    "exec_mean": 0.0243,
-    "exec_t": 0.04
+    "exec_n": 134,
+    "exec_mean": -0.2648,
+    "exec_t": -0.5
    }
   },
   {
@@ -544,21 +614,21 @@
     "pending": 1
    },
    "study": {
-    "n": 159,
-    "mean": 3.4855,
-    "median": 3.3845,
-    "mean_ex_best": 3.2902,
-    "t": 4.82,
+    "n": 158,
+    "mean": 3.675,
+    "median": 3.435,
+    "mean_ex_best": 3.4797,
+    "t": 5.24,
     "p": 0.0,
-    "t_train": 2.51,
+    "t_train": 2.94,
     "t_test": 4.85,
     "recent_mean": 9.373,
-    "stress_mean": 3.2155,
-    "abs_mean": 3.4777,
+    "stress_mean": 3.405,
+    "abs_mean": 3.8475,
     "fdr": true,
-    "exec_n": 157,
-    "exec_mean": -0.0014,
-    "exec_t": -0.0
+    "exec_n": 134,
+    "exec_mean": 0.2463,
+    "exec_t": 0.28
    }
   },
   {
@@ -614,21 +684,21 @@
     "pending": 1
    },
    "study": {
-    "n": 79,
-    "mean": 2.8832,
-    "median": 4.1021,
-    "mean_ex_best": 2.5695,
+    "n": 78,
+    "mean": 2.9209,
+    "median": 4.3158,
+    "mean_ex_best": 2.6037,
     "t": 2.37,
     "p": 0.01779,
     "t_train": 0.55,
     "t_test": 4.39,
     "recent_mean": 3.5724,
-    "stress_mean": 2.6132,
-    "abs_mean": 3.7698,
+    "stress_mean": 2.6509,
+    "abs_mean": 3.3389,
     "fdr": true,
-    "exec_n": 78,
-    "exec_mean": 1.6096,
-    "exec_t": 0.8
+    "exec_n": 66,
+    "exec_mean": 0.2951,
+    "exec_t": 0.28
    }
   },
   {
@@ -684,21 +754,21 @@
     "pending": 1
    },
    "study": {
-    "n": 79,
-    "mean": 4.3982,
-    "median": 4.7955,
-    "mean_ex_best": 3.9258,
-    "t": 3.01,
-    "p": 0.00261,
-    "t_train": 1.07,
+    "n": 78,
+    "mean": 4.739,
+    "median": 5.1876,
+    "mean_ex_best": 4.2649,
+    "t": 3.3,
+    "p": 0.00097,
+    "t_train": 1.33,
     "t_test": 4.37,
     "recent_mean": 13.7685,
-    "stress_mean": 4.1282,
-    "abs_mean": 3.5115,
+    "stress_mean": 4.469,
+    "abs_mean": 4.3211,
     "fdr": true,
-    "exec_n": 78,
-    "exec_mean": -0.3895,
-    "exec_t": -0.19
+    "exec_n": 66,
+    "exec_mean": -0.3365,
+    "exec_t": -0.18
    }
   }
  ]
