@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-26T06:38:30Z",
+ "generated_utc": "2026-12-27T06:33:13Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -14,29 +14,29 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "ALGOUSDT",
-     "symbol": "ALGO",
-     "score": -0.035353,
-     "px": 0.0786,
-     "atr_pct": 6.33,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "PENDLEUSDT",
-     "symbol": "PENDLE",
-     "score": -0.036187,
-     "px": 1.173,
-     "atr_pct": 8.05,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "CRVUSDT",
      "symbol": "CRV",
      "score": -0.042601,
      "px": 0.1701,
      "atr_pct": 7.8,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "ICPUSDT",
+     "symbol": "ICP",
+     "score": -0.047001,
+     "px": 1.921,
+     "atr_pct": 9.04,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "CHIPUSDT",
+     "symbol": "CHIP",
+     "score": -0.075914,
+     "px": 0.0278,
+     "atr_pct": 10.53,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -84,15 +84,6 @@
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.528169,
-     "px": 0.0067,
-     "atr_pct": 9.7,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "XPLUSDT",
      "symbol": "XPL",
      "score": -0.478472,
@@ -102,11 +93,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "ZROUSDT",
-     "symbol": "ZRO",
-     "score": -0.392763,
-     "px": 0.688,
-     "atr_pct": 8.85,
+     "ticker": "NEARUSDT",
+     "symbol": "NEAR",
+     "score": -0.334766,
+     "px": 2.321,
+     "atr_pct": 8.22,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "ONDOUSDT",
+     "symbol": "ONDO",
+     "score": -0.329177,
+     "px": 0.1883,
+     "atr_pct": 7.58,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -154,6 +154,15 @@
    "hold_hours": 336,
    "picks": [
     {
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": 0.062132,
+     "px": 0.1622,
+     "atr_pct": 16.76,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "PEPEUSDT",
      "symbol": "kPEPE",
      "score": -0.021622,
@@ -168,15 +177,6 @@
      "score": -0.073823,
      "px": 90.08,
      "atr_pct": 8.74,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ENAUSDT",
-     "symbol": "ENA",
-     "score": -0.081056,
-     "px": 0.1009,
-     "atr_pct": 11.43,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -224,15 +224,6 @@
    "hold_hours": 336,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.852113,
-     "px": 0.0063,
-     "atr_pct": 27.1,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "XPLUSDT",
      "symbol": "XPL",
      "score": -0.449591,
@@ -242,11 +233,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "ZROUSDT",
-     "symbol": "ZRO",
-     "score": -0.447346,
-     "px": 0.635,
-     "atr_pct": 14.81,
+     "ticker": "STRKUSDT",
+     "symbol": "STRK",
+     "score": -0.395945,
+     "px": 0.0384,
+     "atr_pct": 29.25,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "NEARUSDT",
+     "symbol": "NEAR",
+     "score": -0.281169,
+     "px": 2.508,
+     "atr_pct": 12.32,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -294,29 +294,29 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.677824,
-     "px": 0.0154,
-     "atr_pct": 23.7,
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": -0.666861,
+     "px": 0.0916,
+     "atr_pct": 23.59,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
-     "ticker": "TRUMPUSDT",
-     "symbol": "TRUMP",
-     "score": -0.378497,
-     "px": 0.711,
-     "atr_pct": 11.28,
+     "ticker": "PEPEUSDT",
+     "symbol": "kPEPE",
+     "score": -0.355019,
+     "px": 0.0,
+     "atr_pct": 8.62,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
     {
-     "ticker": "ARBUSDT",
-     "symbol": "ARB",
-     "score": -0.369926,
-     "px": 0.1102,
-     "atr_pct": 7.45,
+     "ticker": "ZECUSDT",
+     "symbol": "ZEC",
+     "score": -0.354279,
+     "px": 751.58,
+     "atr_pct": 12.53,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -364,20 +364,20 @@
    "hold_hours": 168,
    "picks": [
     {
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": -0.181919,
+     "px": 0.3355,
+     "atr_pct": 15.97,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "STRKUSDT",
      "symbol": "STRK",
      "score": -0.147658,
      "px": 0.054,
      "atr_pct": 16.21,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.087832,
-     "px": 0.0067,
-     "atr_pct": 9.7,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -434,15 +434,6 @@
    "hold_hours": 336,
    "picks": [
     {
-     "ticker": "TRXUSDT",
-     "symbol": "TRX",
-     "score": -0.021291,
-     "px": 0.2765,
-     "atr_pct": 2.75,
-     "stop_pct": 6.87,
-     "tp_pct": 20.61
-    },
-    {
      "ticker": "ETHUSDT",
      "symbol": "ETH",
      "score": -0.033131,
@@ -457,6 +448,15 @@
      "score": -0.033287,
      "px": 0.7858,
      "atr_pct": 6.94,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": -0.033301,
+     "px": 47601.21,
+     "atr_pct": 8.13,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -504,20 +504,20 @@
    "hold_hours": 336,
    "picks": [
     {
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": -0.175958,
+     "px": 0.1622,
+     "atr_pct": 16.76,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "STRKUSDT",
      "symbol": "STRK",
      "score": -0.146732,
      "px": 0.0384,
      "atr_pct": 29.25,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.086918,
-     "px": 0.0063,
-     "atr_pct": 27.1,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -574,15 +574,6 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "TRXUSDT",
-     "symbol": "TRX",
-     "score": -0.017756,
-     "px": 0.2984,
-     "atr_pct": 1.76,
-     "stop_pct": 4.4,
-     "tp_pct": 13.2
-    },
-    {
      "ticker": "BTCUSDT",
      "symbol": "BTC",
      "score": -0.019698,
@@ -599,6 +590,15 @@
      "atr_pct": 4.6,
      "stop_pct": 11.49,
      "tp_pct": 34.47
+    },
+    {
+     "ticker": "ETHUSDT",
+     "symbol": "ETH",
+     "score": -0.026609,
+     "px": 1656.21,
+     "atr_pct": 6.01,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
     }
    ],
    "forward": {
@@ -644,20 +644,11 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "WLFIUSDT",
-     "symbol": "WLFI",
-     "score": -0.073416,
-     "px": 0.0154,
-     "atr_pct": 23.7,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ZROUSDT",
-     "symbol": "ZRO",
-     "score": -0.060937,
-     "px": 1.14,
-     "atr_pct": 11.73,
+     "ticker": "INITUSDT",
+     "symbol": "INIT",
+     "score": -0.171809,
+     "px": 0.0916,
+     "atr_pct": 23.59,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -667,6 +658,15 @@
      "score": -0.059584,
      "px": 2.962,
      "atr_pct": 9.21,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PUMPUSDT",
+     "symbol": "PUMP",
+     "score": -0.05836,
+     "px": 0.0027,
+     "atr_pct": 9.28,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
