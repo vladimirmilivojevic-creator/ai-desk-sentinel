@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T03:55:31Z",
+ "mode": "live",
+ "fire_enabled": true,
+ "instruments": [
+  {
+   "key": "BRENT",
+   "name": "Brent",
+   "px": 88.947,
+   "ch24": 0.8698117486958479,
+   "m60": 0.11255304062041116,
+   "m240": 1.0210339814646474,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "WTI",
+   "name": "WTI",
+   "px": 80.811,
+   "ch24": -0.21239025474482087,
+   "m60": -0.016084331386700956,
+   "m240": 0.8624563155267051,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "GOLD",
+   "name": "Zlato",
+   "px": 3615.8,
+   "ch24": 0.7439190883508529,
+   "m60": 0.12183640693359532,
+   "m240": 0.2801120448179262,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "SP500",
+   "name": "SP500",
+   "px": 7418.1,
+   "ch24": 0.12687785981346789,
+   "m60": 0.07689817063301074,
+   "m240": 0.031014860163436353,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "NASDAQ",
+   "name": "Nasdaq",
+   "px": 27963.0,
+   "ch24": 0.39132620090471804,
+   "m60": 0.17912800487227543,
+   "m240": 0.13966480446927498,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "BTC",
+   "name": "BTC",
+   "px": 49136.0,
+   "ch24": 1.1403400436375666,
+   "m60": 0.5772301142178637,
+   "m240": 0.14674710582096573,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "ETH",
+   "name": "ETH",
+   "px": 1583.0,
+   "ch24": 1.1760194298862325,
+   "m60": 0.725375413591256,
+   "m240": 0.5398539218799625,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "VIX",
+   "name": "VIX",
+   "px": 20.0,
+   "ch24": 0.0,
+   "m60": 0.0,
+   "m240": 0.0,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-bafer"
+  },
+  {
+   "key": "DXY",
+   "name": "DXY",
+   "px": 106.45999908447266,
+   "ch24": null,
+   "m60": 0.04510442416254534,
+   "m240": 0.03570879630745427,
+   "stale": false,
+   "hot": false,
+   "provider": "yahoo"
+  },
+  {
+   "key": "OVX",
+   "name": "OVX",
+   "px": 37.470001220703125,
+   "ch24": null,
+   "m60": null,
+   "m240": null,
+   "stale": true,
+   "hot": false,
+   "provider": "yahoo"
+  },
+  {
+   "key": "GVZ",
+   "name": "GVZ",
+   "px": 26.649999618530273,
+   "ch24": null,
+   "m60": null,
+   "m240": null,
+   "stale": true,
+   "hot": false,
+   "provider": "yahoo"
+  }
+ ],
+ "themes": {
+  "CRYPTO": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "EQUITY": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "GOLD": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "OIL": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  }
+ },
+ "scheduled": [],
+ "degraded": [
+  "official_EIA"
+ ],
+ "headlines_scored": 3,
+ "heartbeat": {
+  "ts": "2026-12-29T03:55:31Z",
+  "interval_min": 5
+ },
+ "events": [],
+ "signals": {
+  "open": 0,
+  "closed": 120
+ },
+ "sources_ok": 44,
+ "sources_total": 45
+}
