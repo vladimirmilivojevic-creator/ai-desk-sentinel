@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T07:23:19Z",
+ "generated_utc": "2026-12-29T07:39:47Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -14,15 +14,6 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "SHIBUSDT",
-     "symbol": "kSHIB",
-     "score": -0.034199,
-     "px": 0.0,
-     "atr_pct": 4.97,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
      "ticker": "CRVUSDT",
      "symbol": "CRV",
      "score": -0.044096,
@@ -32,11 +23,20 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "BONKUSDT",
-     "symbol": "kBONK",
-     "score": -0.045828,
-     "px": 0.0,
-     "atr_pct": 5.98,
+     "ticker": "WIFUSDT",
+     "symbol": "WIF",
+     "score": -0.045039,
+     "px": 0.111,
+     "atr_pct": 8.05,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
+     "ticker": "PENDLEUSDT",
+     "symbol": "PENDLE",
+     "score": -0.045484,
+     "px": 0.945,
+     "atr_pct": 7.2,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -78,17 +78,17 @@
    "family": "SPIKE_UP",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-27",
-   "valid_from_utc": "2026-12-28T00:00:00Z",
-   "valid_until_utc": "2026-12-29T06:00:00Z",
+   "signal_date": "2026-12-28",
+   "valid_from_utc": "2026-12-29T00:00:00Z",
+   "valid_until_utc": "2026-12-30T06:00:00Z",
    "hold_hours": 72,
    "picks": [
     {
-     "ticker": "BIGTIMEUSDT",
-     "symbol": "BIGTIME",
-     "score": 21.1166,
-     "px": 0.0048,
-     "atr_pct": 14.23,
+     "ticker": "FOGOUSDT",
+     "symbol": "FOGO",
+     "score": 3.2702,
+     "px": 0.0014,
+     "atr_pct": 10.71,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -103,7 +103,7 @@
     "mean_ex_best": 5.6508,
     "sim_n": 12,
     "sim_mean": 2.5008,
-    "pending": 1
+    "pending": 2
    },
    "study": {
     "n": 323,
@@ -130,17 +130,17 @@
    "family": "SPIKE_UP",
    "kind": "event",
    "side": "short",
-   "signal_date": "2026-12-27",
-   "valid_from_utc": "2026-12-28T00:00:00Z",
-   "valid_until_utc": "2026-12-29T06:00:00Z",
+   "signal_date": "2026-12-28",
+   "valid_from_utc": "2026-12-29T00:00:00Z",
+   "valid_until_utc": "2026-12-30T06:00:00Z",
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "BIGTIMEUSDT",
-     "symbol": "BIGTIME",
-     "score": 21.1166,
-     "px": 0.0048,
-     "atr_pct": 14.23,
+     "ticker": "FOGOUSDT",
+     "symbol": "FOGO",
+     "score": 3.2702,
+     "px": 0.0014,
+     "atr_pct": 10.71,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -155,7 +155,7 @@
     "mean_ex_best": 6.188,
     "sim_n": 11,
     "sim_mean": 3.8421,
-    "pending": 2
+    "pending": 3
    },
    "study": {
     "n": 321,
@@ -873,6 +873,58 @@
     "exec_n": 66,
     "exec_mean": -0.3365,
     "exec_t": -0.18
+   }
+  },
+  {
+   "rule": "stocks:SPIKE_UP:10d:long",
+   "status": "nagovestaj",
+   "universe": "stocks",
+   "family": "SPIKE_UP",
+   "kind": "event",
+   "side": "long",
+   "signal_date": "2026-12-28",
+   "valid_from_utc": "2026-12-29T14:30:00Z",
+   "valid_until_utc": "2026-12-30T20:30:00Z",
+   "hold_hours": 336,
+   "picks": [
+    {
+     "ticker": "USAR",
+     "symbol": "xyz:USAR",
+     "score": 4.3013,
+     "px": 6.895,
+     "atr_pct": 11.03,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    }
+   ],
+   "forward": {
+    "n": 1,
+    "mean": 5.5341,
+    "t": null,
+    "abs_mean": 3.5974,
+    "stress_mean": 5.2641,
+    "median": 5.5341,
+    "mean_ex_best": null,
+    "sim_n": 1,
+    "sim_mean": 3.5974,
+    "pending": 3
+   },
+   "study": {
+    "n": 96,
+    "mean": 5.0057,
+    "median": 0.8848,
+    "mean_ex_best": 3.8082,
+    "t": 2.77,
+    "p": 0.00561,
+    "t_train": 2.13,
+    "t_test": 1.74,
+    "recent_mean": -1.5915,
+    "stress_mean": 4.7357,
+    "abs_mean": 6.6649,
+    "fdr": true,
+    "exec_n": null,
+    "exec_mean": null,
+    "exec_t": null
    }
   }
  ]
