@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29T07:39:47Z",
+ "updated_utc": "2026-12-30T07:16:30Z",
  "rules": {
   "stocks:SPIKE_UP:10d:long": {
    "universe": "stocks",
