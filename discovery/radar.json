@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T07:20:26Z",
+ "generated_utc": "2027-01-01T07:38:20Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -14,11 +14,11 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "SHIBUSDT",
-     "symbol": "kSHIB",
-     "score": -0.034199,
-     "px": 0.0,
-     "atr_pct": 4.97,
+     "ticker": "ATOMUSDT",
+     "symbol": "ATOM",
+     "score": -0.03959,
+     "px": 0.92,
+     "atr_pct": 5.24,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -32,22 +32,22 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "WIFUSDT",
-     "symbol": "WIF",
-     "score": -0.045039,
-     "px": 0.111,
-     "atr_pct": 8.05,
+     "ticker": "DASHUSDT",
+     "symbol": "DASH",
+     "score": -0.045772,
+     "px": 29.36,
+     "atr_pct": 6.08,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 3,
-    "mean": 1.4202,
+    "mean": 1.4126,
     "t": 0.17,
     "abs_mean": -19.6508,
-    "stress_mean": 1.1502,
-    "median": 2.6731,
+    "stress_mean": 1.1426,
+    "median": 2.9659,
     "mean_ex_best": null,
     "sim_n": 3,
     "sim_mean": -6.8966,
@@ -69,110 +69,6 @@
     "exec_n": 10,
     "exec_mean": -9.1442,
     "exec_t": -1.96
-   }
-  },
-  {
-   "rule": "alts:SPIKE_UP:3d:short",
-   "status": "kandidat",
-   "universe": "alts",
-   "family": "SPIKE_UP",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-30",
-   "valid_from_utc": "2026-12-31T00:00:00Z",
-   "valid_until_utc": "2027-01-01T06:00:00Z",
-   "hold_hours": 72,
-   "picks": [
-    {
-     "ticker": "DASHUSDT",
-     "symbol": "DASH",
-     "score": 5.3461,
-     "px": 34.23,
-     "atr_pct": 5.8,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 12,
-    "mean": 7.2536,
-    "t": 2.14,
-    "abs_mean": 10.7507,
-    "stress_mean": 6.9836,
-    "median": 7.5755,
-    "mean_ex_best": 5.8782,
-    "sim_n": 12,
-    "sim_mean": 2.5898,
-    "pending": 2
-   },
-   "study": {
-    "n": 322,
-    "mean": 1.9204,
-    "median": 2.7414,
-    "mean_ex_best": 1.8119,
-    "t": 3.99,
-    "p": 7e-05,
-    "t_train": 4.47,
-    "t_test": 1.33,
-    "recent_mean": 5.7469,
-    "stress_mean": 1.6504,
-    "abs_mean": 2.3689,
-    "fdr": true,
-    "exec_n": 22,
-    "exec_mean": -3.2798,
-    "exec_t": -0.87
-   }
-  },
-  {
-   "rule": "alts:SPIKE_UP:7d:short",
-   "status": "kandidat",
-   "universe": "alts",
-   "family": "SPIKE_UP",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-30",
-   "valid_from_utc": "2026-12-31T00:00:00Z",
-   "valid_until_utc": "2027-01-01T06:00:00Z",
-   "hold_hours": 168,
-   "picks": [
-    {
-     "ticker": "DASHUSDT",
-     "symbol": "DASH",
-     "score": 5.3461,
-     "px": 34.23,
-     "atr_pct": 5.8,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 11,
-    "mean": 8.671,
-    "t": 2.09,
-    "abs_mean": 15.0557,
-    "stress_mean": 8.401,
-    "median": 7.8864,
-    "mean_ex_best": 6.188,
-    "sim_n": 11,
-    "sim_mean": 3.8421,
-    "pending": 4
-   },
-   "study": {
-    "n": 321,
-    "mean": 1.9817,
-    "median": 3.695,
-    "mean_ex_best": 1.8523,
-    "t": 3.2,
-    "p": 0.00137,
-    "t_train": 2.23,
-    "t_test": 2.3,
-    "recent_mean": 6.7332,
-    "stress_mean": 1.7117,
-    "abs_mean": 2.2631,
-    "fdr": true,
-    "exec_n": 22,
-    "exec_mean": -2.9517,
-    "exec_t": -0.59
    }
   },
   {
@@ -217,12 +113,12 @@
    ],
    "forward": {
     "n": 12,
-    "mean": 0.2772,
-    "t": 0.12,
+    "mean": 0.2209,
+    "t": 0.1,
     "abs_mean": 5.9261,
-    "stress_mean": 0.0072,
+    "stress_mean": -0.0491,
     "median": 1.3614,
-    "mean_ex_best": -0.4648,
+    "mean_ex_best": -0.5262,
     "sim_n": 12,
     "sim_mean": 3.7591,
     "pending": 1
@@ -267,15 +163,6 @@
      "tp_pct": 36.0
     },
     {
-     "ticker": "TRXUSDT",
-     "symbol": "TRX",
-     "score": 0.001048,
-     "px": 0.2866,
-     "atr_pct": 1.18,
-     "stop_pct": 3.0,
-     "tp_pct": 9.0
-    },
-    {
      "ticker": "UNIUSDT",
      "symbol": "UNI",
      "score": -0.001097,
@@ -283,16 +170,25 @@
      "atr_pct": 6.26,
      "stop_pct": 12.0,
      "tp_pct": 36.0
+    },
+    {
+     "ticker": "ETHUSDT",
+     "symbol": "ETH",
+     "score": -0.006456,
+     "px": 1578.97,
+     "atr_pct": 5.71,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 6,
-    "mean": -0.9746,
-    "t": -0.25,
+    "mean": -0.9012,
+    "t": -0.23,
     "abs_mean": -11.2974,
-    "stress_mean": -1.2446,
-    "median": -2.5905,
-    "mean_ex_best": -4.3681,
+    "stress_mean": -1.1712,
+    "median": -2.248,
+    "mean_ex_best": -4.2801,
     "sim_n": 6,
     "sim_mean": -7.9088,
     "pending": 1
@@ -357,12 +253,12 @@
    ],
    "forward": {
     "n": 6,
-    "mean": -2.489,
-    "t": -0.36,
+    "mean": -2.5624,
+    "t": -0.37,
     "abs_mean": 7.8337,
-    "stress_mean": -2.759,
+    "stress_mean": -2.8324,
     "median": 1.8491,
-    "mean_ex_best": -4.8039,
+    "mean_ex_best": -4.8919,
     "sim_n": 6,
     "sim_mean": 6.3846,
     "pending": 1
@@ -427,11 +323,11 @@
    ],
    "forward": {
     "n": 3,
-    "mean": -21.4251,
+    "mean": -21.4079,
     "t": -0.97,
     "abs_mean": -2.3861,
-    "stress_mean": -21.6951,
-    "median": -1.6911,
+    "stress_mean": -21.6779,
+    "median": -1.6396,
     "mean_ex_best": null,
     "sim_n": 3,
     "sim_mean": 13.1595,
@@ -468,15 +364,6 @@
    "hold_hours": 168,
    "picks": [
     {
-     "ticker": "TRXUSDT",
-     "symbol": "TRX",
-     "score": -0.021606,
-     "px": 0.2866,
-     "atr_pct": 1.18,
-     "stop_pct": 3.0,
-     "tp_pct": 9.0
-    },
-    {
      "ticker": "BNBUSDT",
      "symbol": "BNB",
      "score": -0.034694,
@@ -493,16 +380,25 @@
      "atr_pct": 4.87,
      "stop_pct": 12.0,
      "tp_pct": 36.0
+    },
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": -0.036037,
+     "px": 49282.2,
+     "atr_pct": 4.83,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 11,
-    "mean": 1.8842,
+    "mean": 1.8564,
     "t": 1.44,
     "abs_mean": -4.131,
-    "stress_mean": 1.6142,
+    "stress_mean": 1.5864,
     "median": 2.8166,
-    "mean_ex_best": 1.2973,
+    "mean_ex_best": 1.308,
     "sim_n": 11,
     "sim_mean": -3.9347,
     "pending": 1
@@ -538,6 +434,15 @@
    "hold_hours": 168,
    "picks": [
     {
+     "ticker": "STRKUSDT",
+     "symbol": "STRK",
+     "score": -0.15126,
+     "px": 0.0587,
+     "atr_pct": 13.75,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
      "score": -0.089619,
@@ -554,25 +459,16 @@
      "atr_pct": 9.85,
      "stop_pct": 12.0,
      "tp_pct": 36.0
-    },
-    {
-     "ticker": "XPLUSDT",
-     "symbol": "XPL",
-     "score": -0.069066,
-     "px": 0.0237,
-     "atr_pct": 8.83,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 12,
-    "mean": -1.5321,
+    "mean": -1.5066,
     "t": -0.35,
     "abs_mean": 4.1169,
-    "stress_mean": -1.8021,
-    "median": 1.3173,
-    "mean_ex_best": -3.2114,
+    "stress_mean": -1.7766,
+    "median": 1.4442,
+    "mean_ex_best": -3.1836,
     "sim_n": 12,
     "sim_mean": 3.8354,
     "pending": 1
@@ -608,15 +504,6 @@
    "hold_hours": 336,
    "picks": [
     {
-     "ticker": "TRXUSDT",
-     "symbol": "TRX",
-     "score": -0.021606,
-     "px": 0.2866,
-     "atr_pct": 1.18,
-     "stop_pct": 3.0,
-     "tp_pct": 9.0
-    },
-    {
      "ticker": "BNBUSDT",
      "symbol": "BNB",
      "score": -0.034694,
@@ -633,16 +520,25 @@
      "atr_pct": 4.87,
      "stop_pct": 12.0,
      "tp_pct": 36.0
+    },
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": -0.036037,
+     "px": 49282.2,
+     "atr_pct": 4.83,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 6,
-    "mean": 3.4169,
-    "t": 1.6,
+    "mean": 3.3384,
+    "t": 1.61,
     "abs_mean": -6.9058,
-    "stress_mean": 3.1469,
-    "median": 3.323,
-    "mean_ex_best": 2.1981,
+    "stress_mean": 3.0684,
+    "median": 3.4139,
+    "mean_ex_best": 2.2079,
     "sim_n": 6,
     "sim_mean": -4.3573,
     "pending": 1
@@ -678,6 +574,15 @@
    "hold_hours": 336,
    "picks": [
     {
+     "ticker": "STRKUSDT",
+     "symbol": "STRK",
+     "score": -0.15126,
+     "px": 0.0587,
+     "atr_pct": 13.75,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
      "score": -0.089619,
@@ -694,25 +599,16 @@
      "atr_pct": 9.85,
      "stop_pct": 12.0,
      "tp_pct": 36.0
-    },
-    {
-     "ticker": "XPLUSDT",
-     "symbol": "XPL",
-     "score": -0.069066,
-     "px": 0.0237,
-     "atr_pct": 8.83,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 6,
-    "mean": -6.6383,
-    "t": -1.02,
+    "mean": -6.5597,
+    "t": -1.01,
     "abs_mean": 3.6845,
-    "stress_mean": -6.9083,
+    "stress_mean": -6.8297,
     "median": -0.7573,
-    "mean_ex_best": -9.3563,
+    "mean_ex_best": -9.3926,
     "sim_n": 6,
     "sim_mean": 5.7586,
     "pending": 1
@@ -748,15 +644,6 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "TRXUSDT",
-     "symbol": "TRX",
-     "score": -0.021606,
-     "px": 0.2866,
-     "atr_pct": 1.18,
-     "stop_pct": 3.0,
-     "tp_pct": 9.0
-    },
-    {
      "ticker": "BNBUSDT",
      "symbol": "BNB",
      "score": -0.034694,
@@ -773,15 +660,24 @@
      "atr_pct": 4.87,
      "stop_pct": 12.0,
      "tp_pct": 36.0
+    },
+    {
+     "ticker": "BTCUSDT",
+     "symbol": "BTC",
+     "score": -0.036037,
+     "px": 49282.2,
+     "atr_pct": 4.83,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 3,
-    "mean": 5.3622,
-    "t": 0.99,
+    "mean": 5.0867,
+    "t": 0.96,
     "abs_mean": -13.6767,
-    "stress_mean": 5.0922,
-    "median": 10.042,
+    "stress_mean": 4.8167,
+    "median": 9.2153,
     "mean_ex_best": null,
     "sim_n": 3,
     "sim_mean": -7.5181,
@@ -818,6 +714,15 @@
    "hold_hours": 672,
    "picks": [
     {
+     "ticker": "STRKUSDT",
+     "symbol": "STRK",
+     "score": -0.15126,
+     "px": 0.0587,
+     "atr_pct": 13.75,
+     "stop_pct": 12.0,
+     "tp_pct": 36.0
+    },
+    {
      "ticker": "WLFIUSDT",
      "symbol": "WLFI",
      "score": -0.089619,
@@ -834,23 +739,14 @@
      "atr_pct": 9.85,
      "stop_pct": 12.0,
      "tp_pct": 36.0
-    },
-    {
-     "ticker": "XPLUSDT",
-     "symbol": "XPL",
-     "score": -0.069066,
-     "px": 0.0237,
-     "atr_pct": 8.83,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
     }
    ],
    "forward": {
     "n": 3,
-    "mean": -11.4294,
-    "t": -0.73,
+    "mean": -11.1538,
+    "t": -0.7,
     "abs_mean": 7.6096,
-    "stress_mean": -11.6994,
+    "stress_mean": -11.4238,
     "median": 1.3046,
     "mean_ex_best": null,
     "sim_n": 3,
@@ -873,162 +769,6 @@
     "exec_n": 77,
     "exec_mean": -1.3943,
     "exec_t": -0.62
-   }
-  },
-  {
-   "rule": "crypto:SPIKE_DN:14d:short",
-   "status": "kandidat",
-   "universe": "crypto",
-   "family": "SPIKE_DN",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-30",
-   "valid_from_utc": "2026-12-31T00:00:00Z",
-   "valid_until_utc": "2027-01-01T06:00:00Z",
-   "hold_hours": 336,
-   "picks": [
-    {
-     "ticker": "TAOUSDT",
-     "symbol": "TAO",
-     "score": 5.2567,
-     "px": 156.9,
-     "atr_pct": 8.49,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 4,
-    "mean": 13.676,
-    "t": 1.52,
-    "abs_mean": 23.068,
-    "stress_mean": 13.406,
-    "median": 12.2149,
-    "mean_ex_best": null,
-    "sim_n": 4,
-    "sim_mean": 0.4364,
-    "pending": 2
-   },
-   "study": {
-    "n": 70,
-    "mean": 10.5112,
-    "median": 12.4854,
-    "mean_ex_best": 9.5629,
-    "t": 3.95,
-    "p": 8e-05,
-    "t_train": 1.56,
-    "t_test": 5.12,
-    "recent_mean": 19.8468,
-    "stress_mean": 10.2412,
-    "abs_mean": 9.724,
-    "fdr": true,
-    "exec_n": 27,
-    "exec_mean": 5.2783,
-    "exec_t": 1.29
-   }
-  },
-  {
-   "rule": "crypto:SPIKE_DN:28d:short",
-   "status": "nagovestaj",
-   "universe": "crypto",
-   "family": "SPIKE_DN",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-30",
-   "valid_from_utc": "2026-12-31T00:00:00Z",
-   "valid_until_utc": "2027-01-01T06:00:00Z",
-   "hold_hours": 672,
-   "picks": [
-    {
-     "ticker": "TAOUSDT",
-     "symbol": "TAO",
-     "score": 5.2567,
-     "px": 156.9,
-     "atr_pct": 8.49,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 2,
-    "mean": 18.0005,
-    "t": null,
-    "abs_mean": 27.97,
-    "stress_mean": 17.7305,
-    "median": 18.0005,
-    "mean_ex_best": null,
-    "sim_n": 2,
-    "sim_mean": 18.5191,
-    "pending": 4
-   },
-   "study": {
-    "n": 37,
-    "mean": 18.0021,
-    "median": 22.4138,
-    "mean_ex_best": 16.5694,
-    "t": 3.45,
-    "p": 0.00056,
-    "t_train": 1.83,
-    "t_test": 4.15,
-    "recent_mean": 24.0881,
-    "stress_mean": 17.7321,
-    "abs_mean": 10.9048,
-    "fdr": true,
-    "exec_n": 13,
-    "exec_mean": 2.0246,
-    "exec_t": 0.22
-   }
-  },
-  {
-   "rule": "crypto:SPIKE_DN:7d:short",
-   "status": "nagovestaj",
-   "universe": "crypto",
-   "family": "SPIKE_DN",
-   "kind": "event",
-   "side": "short",
-   "signal_date": "2026-12-30",
-   "valid_from_utc": "2026-12-31T00:00:00Z",
-   "valid_until_utc": "2027-01-01T06:00:00Z",
-   "hold_hours": 168,
-   "picks": [
-    {
-     "ticker": "TAOUSDT",
-     "symbol": "TAO",
-     "score": 5.2567,
-     "px": 156.9,
-     "atr_pct": 8.49,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    }
-   ],
-   "forward": {
-    "n": 6,
-    "mean": 8.7303,
-    "t": 1.7,
-    "abs_mean": 16.3855,
-    "stress_mean": 8.4603,
-    "median": 6.3175,
-    "mean_ex_best": 4.8666,
-    "sim_n": 6,
-    "sim_mean": 3.6969,
-    "pending": 1
-   },
-   "study": {
-    "n": 131,
-    "mean": 5.0907,
-    "median": 6.3793,
-    "mean_ex_best": 4.5803,
-    "t": 2.55,
-    "p": 0.01077,
-    "t_train": 0.82,
-    "t_test": 2.79,
-    "recent_mean": 9.7643,
-    "stress_mean": 4.8207,
-    "abs_mean": 4.2555,
-    "fdr": true,
-    "exec_n": 50,
-    "exec_mean": 0.8654,
-    "exec_t": 0.24
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T07:20:26Z",
+ "updated_utc": "2027-01-01T07:38:20Z",
  "rules": {
   "stocks:SPIKE_UP:10d:long": {
    "universe": "stocks",
@@ -126,12 +126,12 @@
    ],
    "forward": {
     "n": 12,
-    "mean": 0.2772,
-    "t": 0.12,
+    "mean": 0.2209,
+    "t": 0.1,
     "abs_mean": 5.9261,
-    "stress_mean": 0.0072,
+    "stress_mean": -0.0491,
     "median": 1.3614,
-    "mean_ex_best": -0.4648,
+    "mean_ex_best": -0.5262,
     "sim_n": 12,
     "sim_mean": 3.7591,
     "pending": 1
@@ -200,12 +200,12 @@
    ],
    "forward": {
     "n": 6,
-    "mean": -0.9746,
-    "t": -0.25,
+    "mean": -0.9012,
+    "t": -0.23,
     "abs_mean": -11.2974,
-    "stress_mean": -1.2446,
-    "median": -2.5905,
-    "mean_ex_best": -4.3681,
+    "stress_mean": -1.1712,
+    "median": -2.248,
+    "mean_ex_best": -4.2801,
     "sim_n": 6,
     "sim_mean": -7.9088,
     "pending": 1
@@ -278,12 +278,12 @@
    ],
    "forward": {
     "n": 6,
-    "mean": -2.489,
-    "t": -0.36,
+    "mean": -2.5624,
+    "t": -0.37,
     "abs_mean": 7.8337,
-    "stress_mean": -2.759,
+    "stress_mean": -2.8324,
     "median": 1.8491,
-    "mean_ex_best": -4.8039,
+    "mean_ex_best": -4.8919,
     "sim_n": 6,
     "sim_mean": 6.3846,
     "pending": 1
@@ -356,11 +356,11 @@
    ],
    "forward": {
     "n": 3,
-    "mean": -21.4251,
+    "mean": -21.4079,
     "t": -0.97,
     "abs_mean": -2.3861,
-    "stress_mean": -21.6951,
-    "median": -1.6911,
+    "stress_mean": -21.6779,
+    "median": -1.6396,
     "mean_ex_best": null,
     "sim_n": 3,
     "sim_mean": 13.1595,
@@ -418,12 +418,12 @@
    ],
    "forward": {
     "n": 11,
-    "mean": 1.8842,
+    "mean": 1.8564,
     "t": 1.44,
     "abs_mean": -4.131,
-    "stress_mean": 1.6142,
+    "stress_mean": 1.5864,
     "median": 2.8166,
-    "mean_ex_best": 1.2973,
+    "mean_ex_best": 1.308,
     "sim_n": 11,
     "sim_mean": -3.9347,
     "pending": 1
@@ -468,12 +468,12 @@
    ],
    "forward": {
     "n": 12,
-    "mean": -1.5321,
+    "mean": -1.5066,
     "t": -0.35,
     "abs_mean": 4.1169,
-    "stress_mean": -1.8021,
-    "median": 1.3173,
-    "mean_ex_best": -3.2114,
+    "stress_mean": -1.7766,
+    "median": 1.4442,
+    "mean_ex_best": -3.1836,
     "sim_n": 12,
     "sim_mean": 3.8354,
     "pending": 1
@@ -518,12 +518,12 @@
    ],
    "forward": {
     "n": 6,
-    "mean": 3.4169,
-    "t": 1.6,
+    "mean": 3.3384,
+    "t": 1.61,
     "abs_mean": -6.9058,
-    "stress_mean": 3.1469,
-    "median": 3.323,
-    "mean_ex_best": 2.1981,
+    "stress_mean": 3.0684,
+    "median": 3.4139,
+    "mean_ex_best": 2.2079,
     "sim_n": 6,
     "sim_mean": -4.3573,
     "pending": 1
@@ -568,12 +568,12 @@
    ],
    "forward": {
     "n": 6,
-    "mean": -6.6383,
-    "t": -1.02,
+    "mean": -6.5597,
+    "t": -1.01,
     "abs_mean": 3.6845,
-    "stress_mean": -6.9083,
+    "stress_mean": -6.8297,
     "median": -0.7573,
-    "mean_ex_best": -9.3563,
+    "mean_ex_best": -9.3926,
     "sim_n": 6,
     "sim_mean": 5.7586,
     "pending": 1
@@ -618,11 +618,11 @@
    ],
    "forward": {
     "n": 3,
-    "mean": 5.3622,
-    "t": 0.99,
+    "mean": 5.0867,
+    "t": 0.96,
     "abs_mean": -13.6767,
-    "stress_mean": 5.0922,
-    "median": 10.042,
+    "stress_mean": 4.8167,
+    "median": 9.2153,
     "mean_ex_best": null,
     "sim_n": 3,
     "sim_mean": -7.5181,
@@ -668,10 +668,10 @@
    ],
    "forward": {
     "n": 3,
-    "mean": -11.4294,
-    "t": -0.73,
+    "mean": -11.1538,
+    "t": -0.7,
     "abs_mean": 7.6096,
-    "stress_mean": -11.6994,
+    "stress_mean": -11.4238,
     "median": 1.3046,
     "mean_ex_best": null,
     "sim_n": 3,
@@ -718,10 +718,10 @@
    ],
    "forward": {
     "n": 6,
-    "mean": 8.7303,
+    "mean": 8.7585,
     "t": 1.7,
     "abs_mean": 16.3855,
-    "stress_mean": 8.4603,
+    "stress_mean": 8.4885,
     "median": 6.3175,
     "mean_ex_best": 4.8666,
     "sim_n": 6,
@@ -764,10 +764,10 @@
    ],
    "forward": {
     "n": 4,
-    "mean": 13.676,
+    "mean": 13.6735,
     "t": 1.52,
     "abs_mean": 23.068,
-    "stress_mean": 13.406,
+    "stress_mean": 13.4035,
     "median": 12.2149,
     "mean_ex_best": null,
     "sim_n": 4,
@@ -818,7 +818,7 @@
     "mean_ex_best": null,
     "sim_n": 2,
     "sim_mean": 18.5191,
-    "pending": 4
+    "pending": 3
    }
   },
   "alts:LOWVOL:4w:long": {
@@ -856,11 +856,11 @@
    ],
    "forward": {
     "n": 3,
-    "mean": 1.4202,
+    "mean": 1.4126,
     "t": 0.17,
     "abs_mean": -19.6508,
-    "stress_mean": 1.1502,
-    "median": 2.6731,
+    "stress_mean": 1.1426,
+    "median": 2.9659,
     "mean_ex_best": null,
     "sim_n": 3,
     "sim_mean": -6.8966,
@@ -906,11 +906,11 @@
    ],
    "forward": {
     "n": 2,
-    "mean": 0.8177,
+    "mean": 0.6784,
     "t": null,
     "abs_mean": 25.8067,
-    "stress_mean": 0.5477,
-    "median": 0.8177,
+    "stress_mean": 0.4084,
+    "median": 0.6784,
     "mean_ex_best": null,
     "sim_n": 2,
     "sim_mean": 10.5746,
@@ -995,16 +995,16 @@
     ]
    ],
    "forward": {
-    "n": 12,
-    "mean": 7.2536,
-    "t": 2.14,
-    "abs_mean": 10.7507,
-    "stress_mean": 6.9836,
-    "median": 7.5755,
-    "mean_ex_best": 5.8782,
-    "sim_n": 12,
-    "sim_mean": 2.5898,
-    "pending": 2
+    "n": 13,
+    "mean": 7.6352,
+    "t": 2.43,
+    "abs_mean": 10.8796,
+    "stress_mean": 7.3652,
+    "median": 7.5933,
+    "mean_ex_best": 6.4097,
+    "sim_n": 13,
+    "sim_mean": 1.4344,
+    "pending": 1
    }
   },
   "alts:SPIKE_UP:7d:short": {
@@ -1093,16 +1093,16 @@
     ]
    ],
    "forward": {
-    "n": 11,
-    "mean": 8.671,
-    "t": 2.09,
-    "abs_mean": 15.0557,
-    "stress_mean": 8.401,
-    "median": 7.8864,
-    "mean_ex_best": 6.188,
-    "sim_n": 11,
-    "sim_mean": 3.8421,
-    "pending": 4
+    "n": 12,
+    "mean": 8.6991,
+    "t": 2.28,
+    "abs_mean": 14.8095,
+    "stress_mean": 8.4291,
+    "median": 8.0335,
+    "mean_ex_best": 6.4105,
+    "sim_n": 12,
+    "sim_mean": 4.5304,
+    "pending": 3
    }
   },
   "alts:SPIKE_DN:7d:short": {
@@ -1144,12 +1144,12 @@
    ],
    "forward": {
     "n": 8,
-    "mean": 20.5981,
+    "mean": 20.6075,
     "t": 6.14,
     "abs_mean": 28.542,
-    "stress_mean": 20.3281,
-    "median": 17.2633,
-    "mean_ex_best": 18.5166,
+    "stress_mean": 20.3375,
+    "median": 17.2666,
+    "mean_ex_best": 18.509,
     "sim_n": 8,
     "sim_mean": 25.7576,
     "pending": 0
