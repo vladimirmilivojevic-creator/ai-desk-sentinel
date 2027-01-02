@@ -1,0 +1,403 @@
+{
+ "v": 1,
+ "updated": "2027-01-02T03:55:25Z",
+ "mode": "live",
+ "fire_enabled": true,
+ "instruments": [
+  {
+   "key": "BRENT",
+   "name": "Brent",
+   "px": 95.247,
+   "ch24": 5.6117357461246575,
+   "m60": -0.6094061420625962,
+   "m240": 1.9644157067614465,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "WTI",
+   "name": "WTI",
+   "px": 86.214,
+   "ch24": 6.78110950098465,
+   "m60": -0.36634269799263874,
+   "m240": 1.3447748912660318,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "GOLD",
+   "name": "Zlato",
+   "px": 3554.3,
+   "ch24": -0.7151037738484245,
+   "m60": 0.05348496790902324,
+   "m240": -0.42861945316000627,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "SP500",
+   "name": "SP500",
+   "px": 7192.8,
+   "ch24": -0.8628056344240131,
+   "m60": -0.12774229380727586,
+   "m240": -0.06252344629236184,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "NASDAQ",
+   "name": "Nasdaq",
+   "px": 26885.0,
+   "ch24": -1.3864945163775122,
+   "m60": -0.3188609988506119,
+   "m240": -0.29298323690847283,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "BTC",
+   "name": "BTC",
+   "px": 47263.0,
+   "ch24": -3.9408967115157956,
+   "m60": 0.08046585494971836,
+   "m240": -0.20481418918918415,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "ETH",
+   "name": "ETH",
+   "px": 1542.8,
+   "ch24": -3.1026252983293645,
+   "m60": -0.03887521057406307,
+   "m240": -0.4131164471985582,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-sveće"
+  },
+  {
+   "key": "VIX",
+   "name": "VIX",
+   "px": 20.0,
+   "ch24": 0.0,
+   "m60": 0.0,
+   "m240": 0.0,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-bafer"
+  },
+  {
+   "key": "DXY",
+   "name": "DXY",
+   "px": 97.15,
+   "ch24": 0.0,
+   "m60": 0.0,
+   "m240": 0.0,
+   "stale": false,
+   "hot": false,
+   "provider": "hl-bafer"
+  },
+  {
+   "key": "OVX",
+   "name": "OVX",
+   "px": 44.849998474121094,
+   "ch24": null,
+   "m60": null,
+   "m240": null,
+   "stale": true,
+   "hot": false,
+   "provider": "yahoo"
+  },
+  {
+   "key": "GVZ",
+   "name": "GVZ",
+   "px": 28.3700008392334,
+   "ch24": null,
+   "m60": null,
+   "m240": null,
+   "stale": true,
+   "hot": false,
+   "provider": "yahoo"
+  }
+ ],
+ "themes": {
+  "CRYPTO": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "EQUITY": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "GOLD": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  },
+  "OIL": {
+   "tier": null,
+   "score": 0,
+   "families": []
+  }
+ },
+ "events": [
+  {
+   "id": "EV-20270101T2310Z-OIL",
+   "ts": "2027-01-01T23:10:32Z",
+   "theme": "OIL",
+   "tier": "N2",
+   "text": "N2 OIL | WTI +2,8%/60m | ocena 4,0 (P 1,0, X 1,5, M 1,5) | mozak okinut",
+   "scheduled": false
+  }
+ ],
+ "sources": {
+  "hl_ctx_main": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:25Z"
+  },
+  "hl_ctx_xyz": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:25Z"
+  },
+  "hl_candles_BRENT": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:25Z"
+  },
+  "yahoo_BRENT": {
+   "ok": false,
+   "fails": 723,
+   "last_ok": "2026-12-30T16:15:42Z"
+  },
+  "hl_candles_WTI": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:25Z"
+  },
+  "yahoo_WTI": {
+   "ok": false,
+   "fails": 723,
+   "last_ok": "2026-12-30T16:15:42Z"
+  },
+  "hl_candles_GOLD": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:25Z"
+  },
+  "yahoo_GOLD": {
+   "ok": false,
+   "fails": 723,
+   "last_ok": "2026-12-30T16:15:42Z"
+  },
+  "hl_candles_SP500": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:25Z"
+  },
+  "yahoo_SP500": {
+   "ok": false,
+   "fails": 723,
+   "last_ok": "2026-12-30T16:15:42Z"
+  },
+  "hl_candles_NASDAQ": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:25Z"
+  },
+  "yahoo_NASDAQ": {
+   "ok": false,
+   "fails": 723,
+   "last_ok": "2026-12-30T16:15:42Z"
+  },
+  "hl_candles_BTC": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "yahoo_BTC": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "hl_candles_ETH": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "yahoo_ETH": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "yahoo_VIX": {
+   "ok": false,
+   "fails": 243,
+   "last_ok": "2027-01-01T07:55:30Z"
+  },
+  "yahoo_DXY": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "yahoo_OVX": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "yahoo_GVZ": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "gnews_0": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "gnews_1": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "gnews_2": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "gnews_3": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "rss_BBC": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "rss_Al Jazeera": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "rss_Guardian": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "rss_France 24": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "rss_CNBC": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "rss_OilPrice": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "rss_NPR": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "rss_Kyiv Independent": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "rss_MarketWatch": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "official_Federal Reserve": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "official_EIA": {
+   "ok": false,
+   "fails": 4126,
+   "last_ok": null
+  },
+  "official_State Department": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "official_Bank of England": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:26Z"
+  },
+  "polymarket": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T03:55:27Z"
+  },
+  "hl_vol_BRENT": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T01:05:33Z"
+  },
+  "hl_vol_WTI": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T01:05:33Z"
+  },
+  "hl_vol_GOLD": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T01:05:33Z"
+  },
+  "hl_vol_SP500": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T01:05:33Z"
+  },
+  "hl_vol_NASDAQ": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T01:05:33Z"
+  },
+  "hl_vol_BTC": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T01:05:33Z"
+  },
+  "hl_vol_ETH": {
+   "ok": true,
+   "fails": 0,
+   "last_ok": "2027-01-02T01:05:33Z"
+  }
+ },
+ "heartbeat": {
+  "ts": "2027-01-02T03:55:25Z",
+  "interval_min": 5
+ },
+ "scheduled": [],
+ "degraded": [
+  "official_EIA",
+  "yahoo_BRENT",
+  "yahoo_GOLD",
+  "yahoo_NASDAQ",
+  "yahoo_SP500",
+  "yahoo_VIX",
+  "yahoo_WTI"
+ ],
+ "headlines_scored": 4
+}
