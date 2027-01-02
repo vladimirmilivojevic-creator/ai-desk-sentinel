@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T07:38:20Z",
+ "generated_utc": "2027-01-02T07:07:12Z",
  "rules": [
   {
    "rule": "alts:LOWVOL:4w:long",
@@ -14,11 +14,11 @@
    "hold_hours": 672,
    "picks": [
     {
-     "ticker": "ATOMUSDT",
-     "symbol": "ATOM",
-     "score": -0.03959,
-     "px": 0.92,
-     "atr_pct": 5.24,
+     "ticker": "SHIBUSDT",
+     "symbol": "kSHIB",
+     "score": -0.034199,
+     "px": 0.0,
+     "atr_pct": 4.97,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     },
@@ -163,20 +163,20 @@
      "tp_pct": 36.0
     },
     {
+     "ticker": "TRXUSDT",
+     "symbol": "TRX",
+     "score": 0.001048,
+     "px": 0.2866,
+     "atr_pct": 1.18,
+     "stop_pct": 3.0,
+     "tp_pct": 9.0
+    },
+    {
      "ticker": "UNIUSDT",
      "symbol": "UNI",
      "score": -0.001097,
      "px": 4.553,
      "atr_pct": 6.26,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "ETHUSDT",
-     "symbol": "ETH",
-     "score": -0.006456,
-     "px": 1578.97,
-     "atr_pct": 5.71,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -364,6 +364,15 @@
    "hold_hours": 168,
    "picks": [
     {
+     "ticker": "TRXUSDT",
+     "symbol": "TRX",
+     "score": -0.021606,
+     "px": 0.2866,
+     "atr_pct": 1.18,
+     "stop_pct": 3.0,
+     "tp_pct": 9.0
+    },
+    {
      "ticker": "BNBUSDT",
      "symbol": "BNB",
      "score": -0.034694,
@@ -378,15 +387,6 @@
      "score": -0.034973,
      "px": 0.7895,
      "atr_pct": 4.87,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "BTCUSDT",
-     "symbol": "BTC",
-     "score": -0.036037,
-     "px": 49282.2,
-     "atr_pct": 4.83,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -504,6 +504,15 @@
    "hold_hours": 336,
    "picks": [
     {
+     "ticker": "TRXUSDT",
+     "symbol": "TRX",
+     "score": -0.021606,
+     "px": 0.2866,
+     "atr_pct": 1.18,
+     "stop_pct": 3.0,
+     "tp_pct": 9.0
+    },
+    {
      "ticker": "BNBUSDT",
      "symbol": "BNB",
      "score": -0.034694,
@@ -518,15 +527,6 @@
      "score": -0.034973,
      "px": 0.7895,
      "atr_pct": 4.87,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "BTCUSDT",
-     "symbol": "BTC",
-     "score": -0.036037,
-     "px": 49282.2,
-     "atr_pct": 4.83,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }
@@ -644,6 +644,15 @@
    "hold_hours": 672,
    "picks": [
     {
+     "ticker": "TRXUSDT",
+     "symbol": "TRX",
+     "score": -0.021606,
+     "px": 0.2866,
+     "atr_pct": 1.18,
+     "stop_pct": 3.0,
+     "tp_pct": 9.0
+    },
+    {
      "ticker": "BNBUSDT",
      "symbol": "BNB",
      "score": -0.034694,
@@ -658,15 +667,6 @@
      "score": -0.034973,
      "px": 0.7895,
      "atr_pct": 4.87,
-     "stop_pct": 12.0,
-     "tp_pct": 36.0
-    },
-    {
-     "ticker": "BTCUSDT",
-     "symbol": "BTC",
-     "score": -0.036037,
-     "px": 49282.2,
-     "atr_pct": 4.83,
      "stop_pct": 12.0,
      "tp_pct": 36.0
     }

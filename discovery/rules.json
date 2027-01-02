@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01T07:38:20Z",
+ "updated_utc": "2027-01-02T07:07:12Z",
  "rules": {
   "stocks:SPIKE_UP:10d:long": {
    "universe": "stocks",
@@ -818,7 +818,7 @@
     "mean_ex_best": null,
     "sim_n": 2,
     "sim_mean": 18.5191,
-    "pending": 3
+    "pending": 2
    }
   },
   "alts:LOWVOL:4w:long": {
